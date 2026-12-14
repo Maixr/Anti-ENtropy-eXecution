@@ -3337,6 +3337,78 @@ file = "kubejs/assets/ae2tsc/lang/zh_cn.json"
 hash = "dda205eb4c26ec055fba19bd97a2e635bf6648d6afa6f3f94db03fde17fe6a53"
 
 [[files]]
+file = "kubejs/assets/aenx/lang/en_us.json"
+hash = "cab4c46bd39971a8370af104b577c22adcc4253af286187e4c325fb06c8a698b"
+
+[[files]]
+file = "kubejs/assets/aenx/lang/zh_cn.json"
+hash = "e517aafd21fe7ee03706fefd0b56b653d39a4c893ede644c1db2db3e96114c84"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/block/super_silicon_block.png"
+hash = "026cce77febabbbf4b8ef770f6f9f220ddc91dd54be3f4b655585ea0af2c91c9"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/abundant_endless_aualloy_ingot.png"
+hash = "403e43b93856a2b4b54fbe85051f6584944973fa22362f8de00a71fc7b5a83c3"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/anti_silicon_ingot.png"
+hash = "7949c0e00df1868b30fe5afd3e646ab68c44883384bd8684d5b3d52aacd7d419"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/aukien_ingot.png"
+hash = "9785cf25aab888a094009a8b9f7d10bbfa069fd145245da44220a52de6e7df8b"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/aukien_silicon_twin_ingot.png"
+hash = "ec4e55f2ac1ab3b46fdfde1d3f7cb1b880d70802d26afaa146046bbd6502bdaa"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/aukien_symbiotic_ingot.png"
+hash = "0d6ca387edc8d9bd81bc6a7c0946f37020a8a2f4c7fa0dfb0d0b27b1db67566b"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/meteoritic_critical_constrained_aukien_ingot.png"
+hash = "80a4be66fe8d9c83b18d3f4a6ef1a1a8f4a6da76ccc99ef46e94de6ddc45c5fd"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/neutron_constrained_aukien_ingot.png"
+hash = "b7e3cd275b1efc4e68ba742b022d23d3e82f286f823da65014fb213530018731"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/neutron_rich_aukien_ingot.png"
+hash = "b62011d6b81bb6c44c61b25983156f915983705091f818cd59178c435f02f544"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/neutron_rich_aukien_ingot.png.mcmeta"
+hash = "2c1452368e8787cf19b1e814e1ec1592c6a7fb3bb5a79964f8e0b163ff9fdd3b"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/overloaded_aukien_ingot.png"
+hash = "fc1ad19af6759478d1b2923b3842f3274035c3b4dfba959fc0abcb912474fda0"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/plasma_aukien_ingot.png"
+hash = "2d930df4747602012d1af9476eafbb09ebce25ad9993dfa208101030934d53e2"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/star_aukien_ingot.png"
+hash = "8aab28d47723cb929fd2002f010674c92471f0e8656bee20b695d4ceeb302e68"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/star_silicon_ingot.png"
+hash = "58b970b18296c1d63c8a5c2a6fa0284dbf779daac2f8242750488660eda5fb84"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/super_silicon_ingot.png"
+hash = "026cce77febabbbf4b8ef770f6f9f220ddc91dd54be3f4b655585ea0af2c91c9"
+
+[[files]]
+file = "kubejs/assets/aenx/textures/item/ultimate_silicon_ingot.png"
+hash = "de48a5e886189748aa8c362d183b7fb2c7dc0337bae5b586356dc8ab1f98738c"
+
+[[files]]
 file = "kubejs/assets/balm/lang/zh_cn.json"
 hash = "fdadb8cef0f4e5702eabd32c6926645998e0918ed8afc13f1296243e542aa60f"
 
@@ -3473,6 +3545,14 @@ file = "kubejs/assets/minecraft/atlases/blocks.json"
 hash = "57b10b512a93075a559be072bc140ada1dfbcd321e8b06a6c67a122587c76984"
 
 [[files]]
+file = "kubejs/assets/mmcr/lang/en_us.json"
+hash = "ad95c30a7d63ededb1a2ee57ae7a93d409e26491980d19bc748484f8c7b17f7c"
+
+[[files]]
+file = "kubejs/assets/mmcr/lang/zh_cn.json"
+hash = "b08181edf53df5653373b14f87df0a63f6e0af29a5332ef088f87f9831cb6272"
+
+[[files]]
 file = "kubejs/assets/mwgr/lang/zh_cn.json"
 hash = "ef8de4a121b71fde8c1df76c6602f9d3091827d85ec1e2cf719c700702748a33"
 
@@ -3537,6 +3617,10 @@ file = "kubejs/assets/yungsapi/lang/zh_cn.json"
 hash = "6d68ad5aa0c1b54cc1ba21c5cb4abe7ecf30f02897a8300ddac6b3233b6eb78f"
 
 [[files]]
+file = "kubejs/client_scripts/aenx_ingots_tooltip.js"
+hash = "f6b32f7bf38374624b08eb9f1e380be35874d59f3428b61a8b42419864e71f9d"
+
+[[files]]
 file = "kubejs/client_scripts/jei_hide.js"
 hash = "68fc73d5557755e20e3054d7b931ca38fff0ab368b59e609ae4e4dfc1638f9eb"
 
@@ -3546,7 +3630,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/more_formula_tiers.js"
-hash = "e6e027c69646f409dae0b88906d5badcefb9b381bb1602cc2daa239d445ff80b"
+hash = "712ba9846d5a4ad4341d3ce9e28918a909ef2faa571c70fb5cc124dc26a8c353"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -3557,12 +3641,128 @@ file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
+file = "kubejs/config/packicon.png"
+hash = "bdae6e48b562fd22a7523ae66b0931865f5b733f3f8c9004fd8e8d99f6ac95b2"
+
+[[files]]
 file = "kubejs/config/probe-settings.json"
-hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
+hash = "d5c22062cc5d1e9e5d67bb483cfc538756869e7e9aab04993d5a97e10683a4a3"
 
 [[files]]
 file = "kubejs/config/web_server.json"
-hash = "17d764ed323c838452fa903b221d81b789a0890e85e2c8feea2837d2521748d9"
+hash = "f3c69fc1e6120e9e8300413deec933482ded751436ec93707b220780cead784b"
+
+[[files]]
+file = "kubejs/data/ae2lt/recipe/lightning_assembly/advanced_wireless_overloaded_controller.json"
+hash = "bff5e95eca0337868d0b76eeadd18bebf28cda9b128683b9a7e87f5bc0336d69"
+
+[[files]]
+file = "kubejs/data/ae2lt/recipe/lightning_assembly/advanced_wireless_overloaded_controller_without_appflux.json"
+hash = "c616462fd8cc7ae9e8b3ea0451c4062515132744b558afef418b1c090d9faee1"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/blaze_rod_from_26.json"
+hash = "127ee1c9b5b1f72527f6586a2d768780fc390ebb040f29ceb673da8d25b389bd"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/breeze_rod_from_27.json"
+hash = "53bbe50fb98b75d2a3e906ee41cbf3aa87e0ec46937b4e3fd8bdf57f90025800"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/dragon_egg.json"
+hash = "a99e0f7c23dc04b37d9e317532ca4cb90873654770cfa94d824e2f043d1dc197"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/dragon_head.json"
+hash = "2beb28373f25b88d91fe333d66f16c326b5c20963c367bc71d90ae149bbcba71"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/elytra.json"
+hash = "f6fe808c0a924b6434bf5e3e0c88401ce0de35e3d8d7e986d8f6992694f568f2"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/end_portal_frame.json"
+hash = "9f6ed0634b39c09e38dd9532c1eb97b3b5bb1f7a5a9d9fa88310c3d683eceb44"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/matter_ball_block.json"
+hash = "cfbe6e892872473714947d67d9977dad67b75428e36965ad21633b4c1f4a37fd"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/matter_ball_ingot.json"
+hash = "7b9473dcaa43a2b27ed83a0f1b51d811bf24086dd2f46194a1023a2e40e4139d"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/matter_ball_nugget.json"
+hash = "7c56062078a81738119c09c01992499d78d4238bcf368fb3b9634986636e6627"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/netherite_ingot_from_23.json"
+hash = "7380be4f19048ce2dd0789f6d724cddcacd4b30578e409a9de0191a48d77f038"
+
+[[files]]
+file = "kubejs/data/aenx/recipe/ae2mm_fake_exclude/singularity.json"
+hash = "ff4911878cec135439ee337605cda045d597d91bf0e88bf6e37e0c03e17744ec"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/certus_quartz_crystal_to_emerald.json"
+hash = "0ef6648468a191d9131b45d522e4c72fde558c5f24ae4cde6918487b8a9a2e31"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/emerald_to_air_cell_shell.json"
+hash = "a6bfa943e10c6f1589fb0ff05ba4262e5dcd6e63a6179022d0ab5e042dbc0681"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/emerald_to_blank_pattern.json"
+hash = "464d534767b21733a03aa37f9d5f2a632a91cf1abd35e5637f969df3c27fb21a"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/emerald_to_certus_quartz_crystal.json"
+hash = "b0ee44101c2fe375e7292c35c80bc6948fa413bd70f74af161611026a2d7564a"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/emerald_to_fluid_cell_housing.json"
+hash = "ce77fc7d35abb0dce4e49ffeb375d1df7cc4d449396c2d860a8dd171cd081385"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/emerald_to_fluix_crystal.json"
+hash = "2c25bbc937ae2b7c179adf65df5b76648a73b5cece7007dca0819cb730409a88"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/emerald_to_item_cell_housing.json"
+hash = "b0a0806ed5e32c6ff369ae53bdde5c4be13bb878dd54c8c2e0c72e71b9c8f374"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/emerald_to_sky_stone_block.json"
+hash = "440bc39ba6f7c46d4d6fde49738b56ec2a964d132046b8f79ca3f00fdd1c7b17"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/fluix_crystal_to_emerald.json"
+hash = "eb2dbb08583bb5a2ec200dfbf0027463b635f5e93dae04211cd6a7a7305d497a"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/singularity_to_emerald.json"
+hash = "0bce399536910f6145a226fb45c87636f277d981002ccf6092df0b8771e7954a"
+
+[[files]]
+file = "kubejs/data/appliedpneumatics/recipe/amadron/sky_stone_block_to_emerald.json"
+hash = "4bbc318f5ae341e3540ef7ac6a54bf821703944065a3599d821b3dc61fb2a3b6"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts.json"
+hash = "d369baa6e1b3c56cfbb2596e2ebb6de4f94860b1f0598db575eaee2b286b5a40"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts/titanium.json"
+hash = "d369baa6e1b3c56cfbb2596e2ebb6de4f94860b1f0598db575eaee2b286b5a40"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ingots.json"
+hash = "f99a0cc56e66371d38b9ea822a1df4a7980a58fb2e203c78b96556d537d4ce5f"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ingots/titanium.json"
+hash = "f99a0cc56e66371d38b9ea822a1df4a7980a58fb2e203c78b96556d537d4ce5f"
 
 [[files]]
 file = "kubejs/data/endrem/loot_table/minecraft/chests/shipwreck_treasure.json"
@@ -3577,8 +3777,1272 @@ file = "kubejs/data/entropy_tech/recipe/entropy_calc_tablet.json"
 hash = "72a060fad5b05b5544ba66fe95d712e57890a138890ad811a44a59290875f8c2"
 
 [[files]]
+file = "kubejs/data/maixr/tags/item/entity_speed_card.json"
+hash = "34b26ee379314144faa2ca04caa22984d1da7c5075b270f277c78b3d75025362"
+
+[[files]]
 file = "kubejs/data/mekanism_incomparable/recipe/control_circuit/component.json"
 hash = "579604c7cae7b2333bb0a505120a4f84d920881a4537b7eb56c7f43d62c40627"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/calculation_press.json"
+hash = "62e1d7be514b27af5316b134c48b4c9f73c9c5045fc58661b04dcf4983e5835e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/certus_quartz.json"
+hash = "528b513417d341b754fdb64fe31080cc806fdbc0eebc4caa6f9eb1ef448741a3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/certus_quartz_dust.json"
+hash = "e6915450157eba0b65221a0dfe0c363a039317749f3ddc3b71ddd6cf54b0f465"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/engineering_press.json"
+hash = "d1d0d1a3e8eab27081515da5438d8fd9f8ca06ee2e9b5b9ac8939119546e686d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/fluix.json"
+hash = "cc3549aad3a46665eccb7980cb50df671bfc0187e9aa26731ce9d8a380b5f57e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/fluix_dust.json"
+hash = "3c75d0a46d610d3df9d4dcb0604c8df11e788704f2158abc34515df446f9b738"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/logic_press.json"
+hash = "22fd31ee1d0282d854f34df7182289d41156ef6e3c42683ece31451cb77eced4"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/appliedenergistics2/silicon_press.json"
+hash = "5daf68341b92eae24da710eeaaa8f3a4d994124303e9ccf27dba6e7f61447c6d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/astralsorcery/aquamarine.json"
+hash = "ff41fa1da3e68534d2c544e1069c7da134c0408b96f6ba543a84ce3b1f47df8c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/astralsorcery/marble.json"
+hash = "52f577095415d5024bd482821f69594f639a1dab61d42ffcab39f26fdc5b634d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/astralsorcery/rock_crystal.json"
+hash = "a47e0bd70904d0ffa2ccde1999829d8898eb3dcd7c6eeba3d452f4e975065fdc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/astralsorcery/starmetal_ingot.json"
+hash = "28e8fb4c37cc01c6b881af896a928bcfe34a221dd369c63702eb3db60c587a57"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/black_mystical_flower.json"
+hash = "e8b598fe0317f89b80557a59e7b1957a07e5225f01614908d41db8e5e15832f2"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/blue_mystical_flower.json"
+hash = "dd53c4d02188fdaa4628c62ed63521043205f78c915afbc56166eb314e9f4272"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/brown_mystical_flower.json"
+hash = "c59f17652bfa79ff87d5e1e0a6d0111900682504716b72aa1e5162cd29fd9c97"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/cyan_mystical_flower.json"
+hash = "f02adb28347203b32f800d82910d25babce9633146cff3b1190ce53b4d177e80"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/elementium_ingot.json"
+hash = "76f7856b6213b143068b5d43efd60979811d5101b4ecc4577fb146955282996a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/gray_mystical_flower.json"
+hash = "5850a9b624f6db0bc9589ee8db9ec11b3c66c9f639052e10d2a3b9273c3f4b93"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/green_mystical_flower.json"
+hash = "dcd1a0a34541134c7b7af2cec451186645d3afe46958c617b3a7600123f34b88"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/light_blue_mystical_flower.json"
+hash = "a5750768076e4a1b6cfa4b34cca576ceb942578b8b99a400baf61c2a8cbdc120"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/light_gray_mystical_flower.json"
+hash = "2976dd6d7f2e940d579811bb588665ae4dad24d6693217aed483ab37093c8742"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/lime_mystical_flower.json"
+hash = "7c11470d690ae0b4f4a9e4508eb030d9702dbe58c5235b7286779bd6875aae69"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/magenta_mystical_flower.json"
+hash = "484c4a57d3dd0be8b73f5feb58b140f5783d88559888188f6c1c88061da1a4a3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/manasteel_ingot.json"
+hash = "2de9561f457775e483d53e2d09aa283e6dd27cc05a423729d0db62bfc7ee3173"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/orange_mystical_flower.json"
+hash = "7b23487ff741409178b7409ad51c026dfa7f574fb3a5eece9c0a9fee2f940b50"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/pink_mystical_flower.json"
+hash = "5461557fc6aee86bfdad826296272d0a08a2d69ee573dba172fac0f6b91bad0e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/purple_mystical_flower.json"
+hash = "0bd3ed16a3413c4762ce7f39a7486e3a2c97bfe18920aab304aee0f1d7bf1de6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/red_mystical_flower.json"
+hash = "aaeaec2daceaa29d670035e624ae22389bab5b1f66479b973df047459794edd9"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/terrasteel_ingot.json"
+hash = "c25cb76be2f670c7c3f38df1b7da584d0a441927428ecb2b1ff5a142b1e99de6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/white_mystical_flower.json"
+hash = "66522721db53c386553b63c13907816daeb1acfaf2941304b4ef4b0ed96b2cdc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/botania/yellow_mystical_flower.json"
+hash = "7fb99871c123b5cc35f82c48db8c679145df0c112b8bec72d523f439f4761c02"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/aluminum_ingot.json"
+hash = "cf18eefd768834b95dc634e76750db4548062fab08b6da5e599ccbb1199c5e1e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/brass_ingot.json"
+hash = "2c3e4febab005c24a25a784376ce3daab89a3d6ed92f395132e7b6f4b3f30c07"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/bronze_ingot.json"
+hash = "2f4aadf899a9ac9605d0f90a6406a1e80bb29d532ce68dc5642adf408cd4b1cb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/constantan_ingot.json"
+hash = "8f36874f92647654602a0516934c8d09c4c97a26a1676c1dce9595805b5dce2f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/electrum_ingot.json"
+hash = "c02ca4c461db871c028f3f48ac1dd17611be7062731320fe648c01367e817a0d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/graphite_ingot.json"
+hash = "865824e3cba7301df852705bdbe8d6839719e38135939e9e0aa9198ed3a376fd"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/invar_ingot.json"
+hash = "901d74565f2e1af056182e18994935865f919d0f40290be55a8b938a1e2c2ecc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/iridium_ingot.json"
+hash = "77b4a07d7615492c1d35c78f97d82f50e3ec7c3f74ad64f2dcf7f417d33c6a91"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/lead_ingot.json"
+hash = "11d9f3ce1ba1bbaa1b44b1705e338bdab2acdc523d4556a48f14f33815dd153c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/nickel_ingot.json"
+hash = "d4c6649093e3084dd8bb6fb1ae24f6179e61c5f49b46ace4955e4d378b423bac"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/niter.json"
+hash = "bea6321fc351f7b1d80872568a9ddaa6cbabb8aa2a70adbd21f2d26bb8b1201a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/platinum_ingot.json"
+hash = "814b605d117f5edfd6b6d19db3ccfc8561e6fe0df5e586b933585b4bb4a5216a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/rubber.json"
+hash = "553e8f79e914756119d526d7f151790604917daa9ef39ec493d1775262fb3be6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/saltpeter.json"
+hash = "f81b13fcbfd7f4da33d45464ef04f225abbf0bf1a27571a8e6bb5fbc026cb5f5"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/silicon.json"
+hash = "2519b2b8bf879a984810f76e19e3b1675e5120f716504522e4f5899922ef5ac7"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/silver_ingot.json"
+hash = "41ef921b1c436efbe7f24fdf5ec82319301d0417e9e73cdaa3e1ec6ad55db3db"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/steel_ingot.json"
+hash = "f3ed185397858a62577d6075043b8bf8fa8bfb5c2b241bf8503534be69cb0433"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/sulfur.json"
+hash = "029535b1bda2389f78d6706305648f08860e44df154ab3d4e93ac0f3e57121bc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/tin_ingot.json"
+hash = "ed9fbebe78b186f03ad5f4fa8e7df318e0e12c3cb17dc1ccddd818970b2089cc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/uranium_ingot.json"
+hash = "737bddcb459f7a785bbd7c50b8effe4287066b50090a15b7b4c8bdb23aec3a36"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/common/zinc_ingot.json"
+hash = "208ec4c6f40f61d0016125156ba7960919d10eecc6a348706fbeeba47588410a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/create/asurine.json"
+hash = "1a9879f96b2a7fbf54db5ef87152ea59f20dd8ffeb412ec6e85707a117376df5"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/create/crimsite.json"
+hash = "cd2b40fcdab7c7bb716e4f883ecf17d45727b79a8521dc5f685ec67a2249e145"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/create/limestone.json"
+hash = "37b350b5297517f4b99b52e5bc79319f934774d047a868e7d4ec1f6cd96e1d5e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/create/ochrum.json"
+hash = "fa8334a0fd8cb30f8c57edb61265b1f12d1b9ba9b0d17ac29627a60cba3174d0"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/create/veridium.json"
+hash = "677b2c002488db02dc567781a610bd7c9f67e69c879447804117d0adb8694ec3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/draconicevolution/draconium_ingot.json"
+hash = "855ebeb31cdc11bc6cdc028302fc23a9f568b854cd3ab3c903ae6a90e11a3f87"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/conductive_alloy_ingot.json"
+hash = "ad34a12e5b283971bc2cf1389c87351b3bbb92689affac248cc66fab87272a37"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/copper_alloy_ingot.json"
+hash = "cde7a9af3b70a2d3f86f9df9c7cdeb6f22a9ee19acfc4e0e9395411f616a4e7f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/dark_steel_ingot.json"
+hash = "f7c32bc36edd4b50907daa20cf4a28d1695801c5da6262c77777679df790a94d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/end_steel_ingot.json"
+hash = "2ef626b56d7650cdfa74f3baab215cc794e0dfe68ee0450cc3dee148d2a8d7f3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/energetic_alloy_ingot.json"
+hash = "2966f68c7799bd1f1f99459c8a7415548ca7f64d9315bdb9be04b9217d6aa589"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/grains_of_infinity.json"
+hash = "48fa8ee97beeaaec7f01da8ac237cb3c6eb9c2e33eb892db07cfa377400d458d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/pulsating_alloy_ingot.json"
+hash = "5adcb346edc9662b856c2c204b265bd4000d42ef2d211d11e37e9f9c9c641d74"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/redstone_alloy_ingot.json"
+hash = "7e48f65b91202350c2f3a3694ca152379ade478e266380cd8032cccaca5fd35e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/soularium_ingot.json"
+hash = "7c4bf997d7b32c3190c6dd5eab4dd25722311378fbe139ae0b15821996af9d51"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/enderio/vibrant_alloy_ingot.json"
+hash = "46249a485d9d489c4b77b0ac59cc8dabd53fdae28ad759439a296457a273cf07"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/extremereactors2/cyanite_ingot.json"
+hash = "45ab19401cf3b67f3b5f234251683b1a8ddd4dac0337e3ce11f3ac8dcbf51a82"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/extremereactors2/yellorium_ingot.json"
+hash = "b7aa451b263b9b7414dbd98a374d8ec28f45093a3c471ca75ddd13d39a8e2806"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/gems/apatite.json"
+hash = "e7a9bd213070cb4a1bf013324b55de209ce0cd2f3d97ea346211c7becc619057"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/gems/peridot.json"
+hash = "edc8d131ad8e04e265d41af18d16ecbfc40d233fb6fade0438cda41a39f7c560"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/gems/ruby.json"
+hash = "b6af6d5b99940c4d9157575820d123494fe663c859b3c1a58423c3186ee821a6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/gems/sapphire.json"
+hash = "b2d2b05760cfae0a44197917115ca532ae727a44c36b742cc4d6af4ec5b07e3a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/immersiveengineering/hop_graphite_ingot.json"
+hash = "3c8ced0fc222c1585ebc5b9176493e711bb9237e6f3d679f4efe097481a8bf48"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/integrateddynamics/menril_berries.json"
+hash = "aaba9a053c8169d68a29b99dac2006b76e367807b0a8d31f5bf14ebc6c5edb0a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/integrateddynamics/menril_log.json"
+hash = "d21ff0f9a619e8606db0877f15f370f4bd3a25d9ad53b22fbffdd19a6793308c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/integrateddynamics/menril_sapling.json"
+hash = "662fc199a64ae8f0242725109e4df73f50e559866fcf3602507ce0622f8b86b3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/mekanism/fluorite.json"
+hash = "149c7550a59fa100085e3430f4eafda075c2d1f438d602e20ffa4d6080cb3116"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/mekanism/osmium_ingot.json"
+hash = "7fad90266ee11bc77b436ac921db44582527f95cfc57bddd40f1356c7b00419c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/mekanism/refined_glowstone_ingot.json"
+hash = "8b8d5416d26c019ab58f61055f5d0d83f84df2b3a4ab498f11a21e88f740ccb5"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/mekanism/refined_obsidian_ingot.json"
+hash = "83e51d89ea5bc005253ffd5efd44708e45e6374bbc43c4d0c4f0c79342866e70"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/acacia_log.json"
+hash = "0a8c107f0623c3e24be36fff2deb7e50d8d983bddf0d2bdba85e7ac7dff17351"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/acacia_sapling.json"
+hash = "ff323c0b5dc364f2e611af503adf15430c9adb55890fd31655bc691bc76a6daa"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/amethyst.json"
+hash = "08b048e6bbf171c07db61ee2aa987ed7e6557e03762fa6a3330755b69b7a543d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/andesite.json"
+hash = "70e08cc787a47abf4004a025c4df70d82ee2503f6aca8a51c20131f801e89e8b"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/apple.json"
+hash = "fec4f517881e1f16bf1c1e2fbdf9e3a209bb643acb65d9e114bcfff7c943b5c3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/armadillo_scute.json"
+hash = "e5c27dac0aa097e45ec470e37fc4871b7a7252005229d0f67bfcb092a18519f6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/arrow.json"
+hash = "0074c533685c92f2b28fbcb8433e052aa872fcfadb79bbacbd575f8901b82329"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/bamboo.json"
+hash = "e7f7316153feed795839061d75bcd3770455064f3abd0a873364b242552fc3bd"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/basalt.json"
+hash = "d4d4137b0c2610767532b07129a0a6892e39734c51cb7bd373ce4f110338c8f8"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/beef.json"
+hash = "0af80df9eac348481dbd9324f5b2b130a16c1e9527788cc35471d1a6c180034e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/beetroot.json"
+hash = "ee9531b9b27731316e4c0f56151b45a090d1339cce1964ac6843a0edd0c6ff90"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/birch_log.json"
+hash = "7f087d3d0d5230c0f625871251b3b92a5160b1cf200957feacb8dbdc5818cb11"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/birch_sapling.json"
+hash = "01e35e67d354014268b5e47599c4bf5b4b885919edf7649a382278c947313afa"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/black_concrete.json"
+hash = "2f6ea89b114e4713fecb4012e032fab2e8fbda44080dfe2919130b60a848f80a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/black_dye.json"
+hash = "d5a4ec646934e1e7403e37ecb0b8d4f82373b5a244ee79441f97242ccf02e1d1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/blackstone.json"
+hash = "48c31bad95a00d8f83b116c2bc8cbcdccf70cca705ec58bf21272326c9b77a90"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/blaze_rod.json"
+hash = "fa052fdeccc70a9f5bea4aeb77380447f6b588f5a17b0680f5d1c266a6cc7642"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/blue_concrete.json"
+hash = "ef09f990d4d038c992ddce0f023d809f738dbbc518cd6ccd4cdf9a23d37f6b33"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/blue_dye.json"
+hash = "04e1e1dfdbc8a3e80dfa138e296b83226937248f2440092cc082caad7451d46a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/bone.json"
+hash = "15987337ec690279e1d3fd4a649e2020f91ec0d717956ebf378eeb7d37386c8c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/brain_coral.json"
+hash = "a612184f685f9ebf6c292f44656c38bb3d27ca24f73b2561b2f28e5951c7145b"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/brain_coral_block.json"
+hash = "79573f5ebfb27275b3c973d5e43fb75674af9dec9915d88d6f6afc86ea8ec674"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/brain_coral_fan.json"
+hash = "23fa890e315a35ce34d247477058914d0b5d1fee584d47419f9dadefdc90f214"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/breeze_rod.json"
+hash = "2259972ccfe4007c5e5b3f78d9222e80e6fd27ecb1b8a9a0af8388679c66d627"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/brown_concrete.json"
+hash = "49920a799ed787d7ce2fbdacafba82227e5c9a06f60875932f56e54d76297429"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/brown_dye.json"
+hash = "84cebe9e26bee7788b68ce3720d2f4b029386316099b06ca87a456633ee7fef6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/brown_mushroom.json"
+hash = "340562cd16341d4bbb7ab8e47d138781a60397b41420843cb3e3a53fb270cb47"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/bubble_coral.json"
+hash = "12364721a35f74418fbee851a70aae9d6d37161df1c3a43bdae46a0c70b7be2e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/bubble_coral_block.json"
+hash = "e4ec3c08f0afa89a24b3865a107fdab0574f7a339a01429b5a89d47af2133e08"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/bubble_coral_fan.json"
+hash = "869917798b5bb0220799257f44192ce9880d33b3b16cb4590871ce242da40e3d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cactus.json"
+hash = "b797295a13b9533b4ee81d4dbaee4c66865c352071dbb5bd4498580ca6c56cf6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/calcite.json"
+hash = "dbc188e8b8b4e5343981ef670211b2eac4cc8991e5a75b7cf2d2a35b8ae6fa5f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/carrot.json"
+hash = "4ee1cdc79443bd8d3b00479aba083d448857ab09cecb97af26f50ec151509582"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/charcoal.json"
+hash = "5b192e23f4e9acd4bcd0cf8927e8c026c6dcef1b76d107f26747b151d9ca37eb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cherry_log.json"
+hash = "13f787ec2a03b666dfca74c5fee1a32be552b14f88223d9246b79148c3475500"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cherry_sapling.json"
+hash = "4be4f994a170076f5905dc2e923b46784c0841976c645cc5405c328c8750a4cb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/chicken.json"
+hash = "6275c22f0cc7f4760e04402063f347cbf5657a6b22db09032e2f37222de2749c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/chorus_fruit.json"
+hash = "6ae537c7cea4ba0a9dae7dcb868d1328963b7a2ce095a39b7d52203029d69e1e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/clay_ball.json"
+hash = "790f395acbf4adaabb1394847b2a123c55658da83c5c40fc88801b85d4b9dcf4"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/coal.json"
+hash = "5d659f90069cc600db866fa1faf644bde03d76ea87e5b4249623612f84dafd1a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cobbled_deepslate.json"
+hash = "171d6aa1ec3190cdb86be4e327a1944971b67775bb051e8a38302ad7cb1a5b5f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cobblestone.json"
+hash = "29cfd536fd023cc678bf2d39ddd603bfaa28ca748dc333be83738e4ddb9cac17"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cocoa_beans.json"
+hash = "d6ede54f8ba0d78c10bc69efe818d1090eb36bd3e313dc932cb4625bce9b9630"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cod.json"
+hash = "de37f0da1db74717595efb7b44b000bbf84be7f11ea3697876d90606a5b09a64"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/copper_ingot.json"
+hash = "97ace08b392aa7b80c104ae15da48a94bafa53076edd3d8cb2e42af0881ae264"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/creeper_head.json"
+hash = "580305e741e0689a5921193b1206cf8abcec0f0eee2a039c787f342988b47748"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/crimson_fungus.json"
+hash = "288e51fa4e4d3e809da4437c47168bf88455a668bcb98ffa3c1cc3bbef0e80e1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/crimson_nylium.json"
+hash = "4a40d3994476e9380925686049579f6ca4ba15cd155a2c0cdd1c9e60cdf0bdc6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/crimson_stem.json"
+hash = "1c54e33813613496a80cc3f699a42f7764a5e058639ef5c6aadd683d19773b17"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cyan_concrete.json"
+hash = "b9379aa282cef74bf40d60d25f25730673d6faa7acca4dd2cfe42d74c9fdc10a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/cyan_dye.json"
+hash = "3034183ad6bc9ba3cc67790897120407e95929941157a2523fb7434b795f3011"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/dark_oak_log.json"
+hash = "09581a737bd982f19c880c6093cb728b1689b09a13912970e389c15ec405994b"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/dark_oak_sapling.json"
+hash = "b741ae21f3f24e89470f3bc4f9270e774e494718b505566f3fce7831828d17bb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/deepslate.json"
+hash = "2590b9e7f452427f8ae8e7d8be96ceca90a43a6d5f804a71c2f5015a951598c9"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/diamond.json"
+hash = "1e9152632c5d75b78754a358fd318aaf2f99dc145fd3109145dc21eee021d459"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/diorite.json"
+hash = "73d6c91ad7b9c751af4fde121e4806dfd8811a9857c1ad1b518ac0983cb8080a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/dirt.json"
+hash = "8508e94aa1b9471d4e93e46e8c3f4f45eb0d65f3598cf04599d7b81c8348d56e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/dripstone.json"
+hash = "aadbb5b7b1667cd83f44a37e6c448145a9c8e61deb25b339c654a1af75fd203f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/egg.json"
+hash = "bc7a934f54d75db40de9e66b0597d419913b2c5a8557be94321a5888400a7fc6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/emerald.json"
+hash = "450625e84de537bfc056ff353d686b4690b56153c9eefd3056dcfe65ddd5c8cb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/end_stone.json"
+hash = "6a81f125d153ceae92ecb2d916845591a1c9c7c0e4f2066c9d22343da87f22b2"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/ender_eye.json"
+hash = "0301956eff8cbd11f27e1a4a22ee77e8e6c04b839b2adfd4c456cdd100d3b565"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/ender_pearl.json"
+hash = "16654b9748fb3de6cc7322da29f99918eea2832623f1387e1b33527e40ea030d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/experience_droplet.json"
+hash = "2a263178a67bc2096a96bc902dcbdb144de57fe82c2f97f3cc8227a66a3fc54e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/feather.json"
+hash = "66a9154f2efc3ef02a18cbc2e5a1cbec21c069ba12aba596f30ef59f4059b4a8"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/fire_coral.json"
+hash = "a112775b78084d0952f4eb183c1101118c33770d4aac944cdf1429c8c3e746d5"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/fire_coral_block.json"
+hash = "c408b8f8266072818e7572f7d9904a87d30b09d521663319a57785fad05c45bf"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/fire_coral_fan.json"
+hash = "0b6d2ef8556d075de0d3cf5f66c032700d14361832ba408e6772cfa8c4fa8c1d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/flint.json"
+hash = "8d05fa28a8fbad3d313c948a05f9c0f5d3c34d9621ddead4af0978662151ad3b"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/ghast_tear.json"
+hash = "8022151159e61ac51551a390a4798fd0d9736cf6cb0f03123aeda35019381fe1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/glow_ink_sac.json"
+hash = "7eb52c30beb8188061bc2558aa0b7e8b011c255a70f3aab3bad74a7c9c84af1a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/glowstone_dust.json"
+hash = "8396f5a57a190b9d71fd936fd23289d69537852110d886a52ae17208c5dcf887"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/gold_ingot.json"
+hash = "f58412d77a7985ff6f0ff85a8734c4bb78b679779ee836edb01a6d5d4d12ca78"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/granite.json"
+hash = "38b789cdc87585e6cb6062cab664d87d6898d1fdb138f3739a0dd56d66c72edf"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/grass_block.json"
+hash = "d2d5cff211cd542f5fbe61c9587fcb15f0ed9358f486f7e2864cb0aca0b59ad2"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/gravel.json"
+hash = "ba7000cb9be506950ea7447dfa8ad654c6222b8da3042dc0d00ab54d8a158a04"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/gray_concrete.json"
+hash = "c61955ba80a0107e531052be290a4d506cfbca8e7d41e3f879c7a70ae199b4bf"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/gray_dye.json"
+hash = "ffce8f5c74fabec63270e86b9fe7ccdcd8b3bd2250c60195893df8525ab29961"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/green_concrete.json"
+hash = "7cab7e05ce270c00b9726ae564e965a0d06b8b518171334e67194d1e5b892f2f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/green_dye.json"
+hash = "e48b302c493ce48acb72700007e4c1ac275489041e5180a884f3b7f8981b42ba"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/gunpowder.json"
+hash = "d523f025d0f4c12dbed5cdcfc93e44c07917ea4483ab4f689546f82c34498802"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/heart_of_the_sea.json"
+hash = "bd31d718f9a8b78de2f8ea1b49800d937463a192b7eec7149e3b749cfdba47b4"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/honey_bottle.json"
+hash = "4e13a7b61203b5197bf2fb516dd0e8b5c86afa21aa697567313a87ddc6a6786c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/honeycomb.json"
+hash = "f76026f5cb8fe429a1a7aefdd6048418896a7ca709c422ddf27c0f658a41cd0f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/horn_coral.json"
+hash = "8317b35d57ed57e14b2e58e8e125cc0e3ff7952a9cc7e20306a9b4a28820b34f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/horn_coral_block.json"
+hash = "a865f4440af0cd9bbd1932573fa8dbc92bccc2992aa72cec46c504d4ec114eaf"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/horn_coral_fan.json"
+hash = "f5e5fcf96cab84257c7c7220da48672977e0aaf62794e394cca87348150172fd"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/ice.json"
+hash = "e915b180b5a5b3290c8e8fbae90778dd6842a99f7c9fe4bcf79a8e1737089624"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/ink_sac.json"
+hash = "9e994ed108b1e6a7b5bdbbfdf4120f2b79e5d70fca26d706ac3e1d039adf793e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/iron_ingot.json"
+hash = "a9228d23293ed6597398b27834a173ddb92f726809e016c010318023df94b3bf"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/jungle_log.json"
+hash = "f3f2aa198a98ce4ee4f54bf1e7e7be5100525c42c7f4114770e6f857ed762d56"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/jungle_sapling.json"
+hash = "466b8c8d589f8d0d7c2913dff3141eef718527cdb07d3a4db962b2e4bb2c1b31"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/kelp.json"
+hash = "cdea287dffb5e8846e8c5db5bac8dc1ead442fb487aaf909fd17224abb279680"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/lapis_lazuli.json"
+hash = "c224cac85fbbc049e1ff95420c83b0e7f75460aef3c9766f2f5e71df345dc3bc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/lava_bucket.json"
+hash = "c0ca5e05b459011dd428786c4de2ddf4ea7b7c4a9544d924112fa684acb2e56b"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/leather.json"
+hash = "ede76d7d3ca72cb27c5385565cdb0d6ecb34683f6169d528ea79b3d4a00b6f86"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/light_blue_concrete.json"
+hash = "672048a14b442a498e1636d733370b1c2f6c3df5c5ae453c239d494a6118a25d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/light_blue_dye.json"
+hash = "bf695a415acb6057e850ccb9b4485d55d3e82ded38c82bc91d85f1a7a366ddbe"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/light_gray_concrete.json"
+hash = "c344719d9cdff734acd7ffafb59af3501cd4dd9662676c728aca421ff34ab949"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/light_gray_dye.json"
+hash = "340be9f55c0c2b9209091505bc85be591204bc405b59836fa1a028e415e99ab3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/lily_pad.json"
+hash = "c3d1a2cc1a7a445ad2c3c5759ea93275f300bbc1e05be8cacd16237190027460"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/lime_concrete.json"
+hash = "98690d5595cfefc716fdab40b90959f19d2a03c71e91c4ef7d67cd7e82878f13"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/lime_dye.json"
+hash = "76a86903e11cd51b26652b3d5aa84811f677a59fb212cfbfb3829d4ba22bcd9f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/magenta_concrete.json"
+hash = "5a8fd622e8d2edcea8b90db2702b42d03e53b00ee72e3cc0e63058701cf3a5ae"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/magenta_dye.json"
+hash = "ad6954df427abb8b17b0226ebe471f81e576ca26a65e8efa3b4380926ab4c7ee"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/magma_cream.json"
+hash = "55b60c5168dd25cd4d3111226323d383ff938a152fbc71b6a324b3340327698a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/mangrove_log.json"
+hash = "0a97e5b53a020406177f6e55531d60f265e97cfdc58e4a765f19c58e99c655b3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/mangrove_propagule.json"
+hash = "2f2e922d21e259ddc5b776c7510d8ad50c89b28b49db987f3b7e564927a15050"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/melon.json"
+hash = "32ab66ef62e9329df9ccd2e96e628bd20f850c68656ba341da12c2c70fd188be"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/milk_bucket.json"
+hash = "cfe211ff6f43b8d0b9f1e6656737251a33f6193bb7d7ac0a84e1c8f633a12ad7"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/mud.json"
+hash = "eed0bae5826397295e200eed7bbe6bd55105db548ce361a321ceee346541bd3f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_11.json"
+hash = "9fc202739c65410e24b22dc913fa59604688c1cbea24dcc965763d8df9a09576"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_13.json"
+hash = "274b4caf32913c709599273e2fc07095f24313dbe800408d4b713b8a4728e286"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_5.json"
+hash = "2811e037e5e1b8754e8a6e51ee3fdada92b79fb13d167df808c1ac75bccc85ba"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_blocks.json"
+hash = "38b92c8a09a720cc1d8d5fe5d7f7061b0613d867970f263c1d2d806189e43132"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_cat.json"
+hash = "b20fa3275da77dda4eab60e6ee1fa0fcab6a2cf6cdf56da6ac435804c87b896c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_chirp.json"
+hash = "0c9c536c7761aed042e0d16e55efbc486b44cce67cb12f388a044705a742632a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_creator.json"
+hash = "51ab4d1b5a1070d0edbb8ecdd789e803f1ce33a8c1b15de25a0762ba308b8939"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_creator_music_box.json"
+hash = "0d1390d6d83c409142c8abde329967a721dd91dcb1e75eef5ff37104a0c3b0d8"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_far.json"
+hash = "ba84798451558e42890c27362c189a085584d46c1bb45ded5bad7f50f831ee02"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_mall.json"
+hash = "d32220f4e89a9b40abc83b2c62d0d103e74cb78affc3fb64661de65e987480d0"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_mellohi.json"
+hash = "1ae17127aa1c637bd5cfc56cd76782f4047cf077c2d37efed8c4607a426c3965"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_otherside.json"
+hash = "dfd1083deabcf18d410492d1fda80bcf01450270da915cbc71bf05d8371370ee"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_pigstep.json"
+hash = "01480025567ff797737e8eb9be20ccb0f4833fceaf9813f89f91a9a8b91089fd"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_precipice.json"
+hash = "1284687e713d0bd8f3cdbbaf606d03ce1ced5c03791c0473aaf210638ec9f362"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_relic.json"
+hash = "620d47657b3d86e5d96db2d8992a9035f4c453d22908d8f19a8f3aa796cf87c8"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_stal.json"
+hash = "7e506bec2dfb047f7bfad5bceb2b7f6f5acb93bd3ba60c2e8f33a1e812ae2a9c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_strad.json"
+hash = "1aa6a9fafa00bb63a5bebd347f34dfe165fe283d018dcba3bca09ec7147ae091"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_wait.json"
+hash = "c22285921188e4b7e10114d9d8383c76aa4668f5065da789eda8226e2eb68dca"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/music_disc_ward.json"
+hash = "81d611a9f849297182c985e479482c37ebf844ef451492de6a2e7aede01bf01a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/mutton.json"
+hash = "6a048e8a1bd4eec1769160f0f9d7317ca0cea2c5fac22a5b77cd70ae47f175c7"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/mycelium.json"
+hash = "c22637c2d0cf17fa1146e5c0baf9b08351880cdb0d4633442ef59593964126bf"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/nautilus_shell.json"
+hash = "19cc1044c1db3eceffaa4f9cfa4a7e9e2c8c778bf5116ddddd524ba211f307ca"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/nether_bricks.json"
+hash = "78d2a248cf3364a20ed8ee14b8293b69eb97da1ea3510a08d12bc5e8a6e1488f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/nether_wart.json"
+hash = "7f5b88e70dd7c1913bd2d4313d2dbdee92a695cb7bba49c9817f2b8aa039a944"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/netherite_ingot.json"
+hash = "4e9a65bc81d49142c8a7c9a6e75541569a4aa0593ee739fbce30908471c46f0e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/netherrack.json"
+hash = "d48f22009471560fcdad1d7e27c27c7298e85477878fed280dda42e9228615fa"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/oak_log.json"
+hash = "a1632fae36e4b0305b594d0b76a77bbc8fa21b6b3fdcd1ab006e534a87c815ce"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/oak_sapling.json"
+hash = "2323b6cbd7ca3236e13ac535e791c70c552197fb84d1195a92ee9bc121091d78"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/obsidian.json"
+hash = "3a61144151297e3963fbf25a53d37e25b72fd50aa5cc90cd41334c132d6aa6b7"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/orange_concrete.json"
+hash = "bbf97144177c20386f841af594484ce7fb984436e6c3d7c7c238f491ecf33283"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/orange_dye.json"
+hash = "2a0b2cc8f7381a18696567c66d5775918a982294958edd06de66a8bd3aeb0080"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/packed_ice.json"
+hash = "3e00dcadbd6c27edc33040c50ffb659b96e30a9b9312291d19a6b35067221fd3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/phantom_membrane.json"
+hash = "d9211001f3feed5431a309475c85be65131a17f10cc01b2a9fecd761d4aa256e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/pink_concrete.json"
+hash = "c7f561dc8d9a0635f7cb61f5a00263a2240e3883772c6b0b15b38744a25d1d6e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/pink_dye.json"
+hash = "f28ac89003d86ee4c5035604958b9f830d695705a061ed29a3901d05fb62714f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/podzol.json"
+hash = "79b0000d588a10879bbd33bb60b318bcfcb026ae2e53c1015df02ad46271e791"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/pointed_dripstone.json"
+hash = "780a2f913bbde58c1889e828bf50f9aa36dbf021e031f2984fe5c4b756f114ae"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/poisonous_potato.json"
+hash = "9a7f5111d3f71f9c7e9466d6f393c2f40de0f6a3669c50f75f358675246bf580"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/porkchop.json"
+hash = "d7d85b8913f7fdd1f17ee5fed226e119ba9102d870535f7866a615100f4e1bf1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/potato.json"
+hash = "7ffdd4c802fb06a07c38ff5b5d37e65474873b9ce8ca97243958bea6dcc2ce0a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/prismarine_crystals.json"
+hash = "105ae9977cd3f9b900d73e85589a282fdbc28508d9e8eb1b2733ba02b724afd8"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/prismarine_shard.json"
+hash = "0552df3947a0bde356a1a678be6214540abf9c1f6259e152866e5529d319bc2e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/pufferfish.json"
+hash = "25719fb6e42ae1cf0d0c610a0da509a090c9329e8d4c5e893f1a089820402be3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/pumpkin.json"
+hash = "1bebacfc06696e613102b9eaa0a084e5703bc489fcaa6a93b763edb78ba42ec4"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/purple_concrete.json"
+hash = "b9be70c1efcb63a07a8934d92d0f36b77ddb68820267e91e7345b1eea3f001e8"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/purple_dye.json"
+hash = "5ca3e612e3d7e6bda6ce5926b4e7821ba7e34d9af272548d81963d7ab068ed13"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/purpur_block.json"
+hash = "939198307dff36d3fc5027df86397faa36a5b2c828175c38d7dd6d9e8644b027"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/quartz.json"
+hash = "d1663f3a21e2649affa9ee803cb6292759f1cdeebab2a3dca74b5c63a69058dc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/rabbit.json"
+hash = "21799cb54d727178acf3cfffa944aa4e0f0c48d727dcd1094fd0515885250f0d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/rabbit_foot.json"
+hash = "93a1a310a71d73d380264d402c00946969d1c9531526282222886b877860ca09"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/rabbit_hide.json"
+hash = "3bc42dbe42aac9560ed0f24168b857cfcd6a35c8da918cbe9ac0a28a54c7c4af"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/red_concrete.json"
+hash = "005485936b85b1cdbea7f5a3b2e8d8deede0ab7f3f30df3da8eb64153780b0e2"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/red_dye.json"
+hash = "fe60cab9e78a959c8cec9f910668f0389c4ab10228fdcc48b7c3d4affab0045f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/red_mushroom.json"
+hash = "0b8bb277218065b67d056c83b811b223dd7b052be380c2e4e0ebdf8d6831aa4c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/red_sand.json"
+hash = "e6c81e1f4b3f7cf6dd61e7aefe815e5cd16ea384d4bc855bd37e467034afb26f"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/redstone.json"
+hash = "16601248e36ce4f49046c1ea928dee3a9a24117b3cc64c55112877080c8a9de6"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/rotten_flesh.json"
+hash = "4ea04001b4a5fab318f4fa1e8c894245f541f734cd8556ee4ef911ad16c74d20"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/salmon.json"
+hash = "cda4762ecdfbb3017f253ddc3b9398b83e5c7e5dffc2915618cfce528592a4d5"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/sand.json"
+hash = "ba8c71c533e35b26a9c47f8963f619c9e3d52d28fe2890272672c4fbafdaf740"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/sculk.json"
+hash = "1749ebf4af4d1fbab8d6b1687a90f22dc06b1f6e05a6123f67c9422c55845ca3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/sculk_catalyst.json"
+hash = "7ecf9456712cad69282c5300172bf716684e9d8786000fe4015bc045fe012aeb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/sculk_sensor.json"
+hash = "bf8577d99b4f52cfa98b6979bc355e544156b06ce37e380cebbefd08ce38f5c3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/sculk_shrieker.json"
+hash = "40ed79e97fb5e262bd2e9cd628285adc5ca3970629806eb15cb45e4bf5aee877"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/sculk_vein.json"
+hash = "2715c1e1716bd12b52da8dd9bf1f1224c8f22e89d80e09923ee92b5c21d60f8c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/skeleton_skull.json"
+hash = "3721d9c677c303910b7efe68da86caa078dcb0aa14641b6f2a7f4d1e749fb22a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/slime_ball.json"
+hash = "8a30f5cd32e80df7322082e1884a46d099ed3fb4a07599720d033fb03b0f6479"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/snow_block.json"
+hash = "a137bb198142abb059aae10a802ab0141984254b3a2f1e3bc9b31909f9dd9c7b"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/soul_sand.json"
+hash = "eb63784304018ddb202f60e28b0c84518318bc40b592ac8fafc549b0fece0ad2"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/soul_soil.json"
+hash = "6192b5b1d3f7ead0ff6250e22b66240740efda840e37c7ed71aa2288043e92b4"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/spider_eye.json"
+hash = "0240210379bfa71b3337b9c782a73f1d7b3f88125b3d56182913d730e2e46bfc"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/spruce_log.json"
+hash = "323bcb9cb0550717b96fab8400de1608fa43627f540308c79ce1b480e8dcd159"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/spruce_sapling.json"
+hash = "35336fd0e44e5f65be22bcd8dffd1601f993cf52e1ea56dd4c250707dcabea64"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/stone.json"
+hash = "f4f0ef9115546813e9e63c2f40f47f385076fd27f061c75c6df706ce52aa373d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/string.json"
+hash = "7cd73680f6cb407096020857e6955c8e44fa10e6a89aca14bf6d15afcd5c6651"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/sugar_cane.json"
+hash = "051464d3bb5596b0da1d4cb2727d9c885c4aca5c87fcc349ffcbfa2f27d72ae8"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/tropical_fish.json"
+hash = "52e4a2bb6a94c9a75ddaa2ed4992076630593f58bc9db356490209015e903e7c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/tube_coral.json"
+hash = "bae1f7c58e444af922f8ec0ccb584fc3ee91e373581bfd5521da9f3c98aa2b7d"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/tube_coral_block.json"
+hash = "ae7f060821063ee6e1a2a2af34acd2ce67121d1ddd368bac5d822082081f7406"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/tube_coral_fan.json"
+hash = "b60136c440404cd6abae91f4cab6a85d562675602df53f601fd6102465d2d7bb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/tuff.json"
+hash = "d465ef983c730cf295a514546bd5e799ceeef988edc8e7d30072fbfb3e197841"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/turtle_scute.json"
+hash = "7b2c6527928d6376cb0f27df1e7521bdedfad4e3de81139390ab7752547ca516"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/vine.json"
+hash = "3d47b18b83f6a78076f0ce66d69d1beb069a74b0ca6f18c5e208ddd5441a3656"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/warped_fungus.json"
+hash = "5df58398d3116165f4ecc4e1fa7a2011f4bf5e53a578b3bc7c89329a385c2cb1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/warped_nylium.json"
+hash = "c378e20caac55b2d4c60602eb78a63bc34a8d7ef37c74db0e8093ae52477b44b"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/warped_stem.json"
+hash = "2d249a43647f5dd68548f08056b973ffccfe124722cfb6e72a95dfaba5a0e8c4"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/water_bucket.json"
+hash = "67b8076029696a80c6997db4d40578197aea19e2f4259febcd252ef5851a7891"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/wheat.json"
+hash = "6fd12c871ecb82343a79e426983b901777a7a98f31cdb2e95be274ce1edab7b0"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/white_concrete.json"
+hash = "887ca4cce0641d866732af1fdd8b6d71576b1b7ae911545e5fae206ef1c3fea3"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/white_dye.json"
+hash = "7c6016020e199667739dfae52df529c8a092a225970f6323f36790b3b7cbdc42"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/white_wool.json"
+hash = "2536e0a00230f2240dd3fbbdfa174d3819e5a46c0482570f4c44823078d58509"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/wither_skeleton_skull.json"
+hash = "da897370a562d198e82c4097295481710098dfdf77f85bf3c7107887dbfb1558"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/yellow_concrete.json"
+hash = "e55991a1e079d58587a78b7b907bf6d25b35539b15549e0439927f585f68db27"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/yellow_dye.json"
+hash = "0e53a16c2989075c8cc6b13dae3c3674d8d827bf88dd8e613209fd24b9a93126"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/minecraft/zombie_head.json"
+hash = "6aa01e68bd1134af46f18327bad298492b3fd024183927e96a85bd7f17695574"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/mysticalagriculture/soulium_dust.json"
+hash = "8d6e0600b8e327dafc13ba259a2c8f7fffbba1e89a513da555e5afce66c88035"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/pneumaticcraft/compressed_iron_ingot.json"
+hash = "1611d6a90d25da5ba49e621c6efbf49d5b53f1ab270aec6733758b0ede5b474a"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/powah/blazing_crystal.json"
+hash = "3a9ec97ba331de3d6761740d2373fdfaa28ae23376895a20e60f0cb36e410a86"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/powah/energized_steel.json"
+hash = "f23f908467ccd347a5469c5d48bb5e3437a51e06812f061957968950a89b80d2"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/powah/niotic_crystal.json"
+hash = "c46743c6702c56673f802f67e71888195a544c44dedda0e79dd0ce255fd16d62"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/powah/spirited_crystal.json"
+hash = "3f9a0e25b93b68af138ae55bb856ad80e8839d991024e883359612399d3fb4e1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/powah/uraninite.json"
+hash = "52bcd9df686b4edd4dadaffa43b331930036a134e7c1a99b98b709d019628354"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/redstone_arsenal/flux_gem.json"
+hash = "33aab8ddbb74543ad1c77b9bbed7c5435c024262bc84a581ae69b85ed892a896"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/redstone_arsenal/flux_ingot.json"
+hash = "1ac452001bfc6ea7132c49e384bf18c06c8f9775931f0c04a37b6f0231928c2e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/refinedstorage/quartz_enriched_iron_ingot.json"
+hash = "ba2173b729fd90b21733e44eb90943b1e8c361ae0666d820a1b05d509677b580"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/amethyst_bronze_ingot.json"
+hash = "2517e26f9f3212d950670f947e5b6f897ee7b983c3807e0b65dfcff35ae413f0"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/cobalt_ingot.json"
+hash = "b124d4bd2301a6d4e5e7650b3e0b35ef9ef998ac5b9837e4766a6daa66887c57"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/hepatizon_ingot.json"
+hash = "8f222a223f0799f056291ac727fba4a56773123025ac9e6419b8c31e16987583"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/manyullyn_ingot.json"
+hash = "ed1cebbd1907ff745bb40b4164f3755448762a1b6b1f99f439ca4f56cbe0a9db"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/pig_iron_ingot.json"
+hash = "2d9dd1d23c87514abfa3f53e123464888449dcdbe0e472ebf1f9893356def109"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/queens_slime_ingot.json"
+hash = "4a0985cc9b624bc4e235ab6bd5aa51209e5c1fc28ad28902aa91b643fffb03cf"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/rose_gold_ingot.json"
+hash = "40a813b5847fa95325a0a7dfe9981a48290dfc76d9f1ddc47cf942e886c5ead7"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/tconstruct/slimesteel_ingot.json"
+hash = "3ab919bf417f22d5a3905253d608edc8f902df624e4f6a33e5c2428b3736af83"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/thermal/basalz_rod.json"
+hash = "83bcc01991da7075e5de03a72039d5b9fbacde2ad07d43de0b72b033dcd2ff43"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/thermal/blitz_rod.json"
+hash = "95d1abf7574c54d40496a59cb80011dfc77e5a6adbb5ef39878ddc7167b8f038"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/thermal/blizz_rod.json"
+hash = "1edf161aa165122c7408934c58e721bfbe2a8d684b05a757ae5e4440b40763d1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/thermal/enderium_ingot.json"
+hash = "ec768f67a28f3ed369e915370a2ff94193fbd318716810f76da9b33f508e206e"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/thermal/lumium_ingot.json"
+hash = "f4829e28ace6dfa422da432c109da4959eb33f9c997c757ea76de31a3992475c"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/thermal/signalum_ingot.json"
+hash = "7540e10fd903699ab534d6a375b0a2c71b6647aebe92d529583d511da191eac1"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/twilightforest/fiery_ingot.json"
+hash = "9c6b84bc305d208dddd77728bace313adf85479643aca102133043893c0d7926"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/twilightforest/ironwood_ingot.json"
+hash = "7516a318bdaa10fd8601b1269833213ca68af9691a457f7e8b2e44559f190042"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/twilightforest/knightmetal_ingot.json"
+hash = "51c35015502b218cad25822f91b122de97c11cacbce5a5c61a1daed0f5eeaa64"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/recipe/essence/twilightforest/steeleaf_ingot.json"
+hash = "7622bdde3e25755598252739307c96534950814c576aa5e05054022702ae0c59"
 
 [[files]]
 file = "kubejs/data/pasterdream/dimension/dyedream_world.json"
@@ -3597,32 +5061,72 @@ file = "kubejs/data/pasterdream/worldgen/noise_settings/dyedream_world.json"
 hash = "1003e1f71a9a0cb6b2e81e5039610a4bc66a5879836414271b0564c01dc1a9a2"
 
 [[files]]
+file = "kubejs/data/pneumaticcraft/recipe/block_heat_properties/maixr/glowing_netherite_block.json"
+hash = "a02af7f9100d14eea7f716eab923a8e4951c11f336ee379c76253c4d0e61c288"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/recipe/block_heat_properties/maixr/heated_netherite_block.json"
+hash = "4f87f43ff5f7a6246a7de61079c22bfda87621b5a25dd124fac8e46175537dce"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/recipe/block_heat_properties/maixr/incandescent_netherite_block.json"
+hash = "55d57cea872ad09c00fb2cffccc4838794b0c6a7f85f7ea3f2af3e21d4b7105b"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/recipe/block_heat_properties/maixr/overheated_ember_metal_block.json"
+hash = "96209be23a14edc6b1411f8c4995a336210ca0d5bb5bd9a1b92b986d4c4a10b1"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/recipe/block_heat_properties/maixr/redhot_netherite_block.json"
+hash = "642c37633b73c538d791f28ea19f3337b8f33abbe13365141369c406bfcc2c6d"
+
+[[files]]
 file = "kubejs/data/visualworkbench/tags/block/unaltered_workbenches.json"
 hash = "885379890bb637200b02e91fe782dc4104f9f0c3f810c1644c2141bdc8cd3a3b"
 
 [[files]]
 file = "kubejs/server_scripts/JDT.js"
-hash = "368515e637485ade06302b45b5dc53794739929bfa164f81adbc5e69765ad95e"
+hash = "8b7b6599cda35ac9860a4d637a70f469b06fa43108c54014f8c97e04d3769212"
 
 [[files]]
 file = "kubejs/server_scripts/_example_avaritia_tier_tables.js"
 hash = "fb9384b661b87c4a6300da20a9c0a016cf816791a992f440fc6965023c5269ed"
 
 [[files]]
+file = "kubejs/server_scripts/advanced_ae_reaction_scaling.js"
+hash = "6636ef43c2ffd90d1ddf780d867323982a0b9153fc41c59d98cecad07dc7caf7"
+
+[[files]]
 file = "kubejs/server_scripts/ae2.js"
-hash = "6a5e428d7a80673e998d7b8c54d47425fedc781b2f6f67ab0988758b9934707c"
+hash = "ce44ee7a0f4299a3c0827b3a104fb33559980127bdcb40ab08c0ce6cd13531ef"
+
+[[files]]
+file = "kubejs/server_scripts/ae2cs_circuit_etcher_extra.js"
+hash = "2707f93028cf9ffc758ee76f90b94b3ad5c2b6d1ab3881b549502ea41cba259d"
+
+[[files]]
+file = "kubejs/server_scripts/aenx_ingots_tag.js"
+hash = "81310b799e31137e9b8390981c2500bd1b59007363fb6e948036fc7823ecff0a"
 
 [[files]]
 file = "kubejs/server_scripts/anvilcraft.js"
-hash = "1a6e6e8963e7cf12b86a90dd232d0202e0faaf6efe5a349325516f9fe82cdb06"
+hash = "ab70c3f4beb887a6e7b6ea5f329304818b10e53e95dcc3602b8704df74edeaad"
 
 [[files]]
 file = "kubejs/server_scripts/avarita.js"
-hash = "0d70f90ae0a0db222e41f2b2ae521c8138dd06253d0977a5bc262ab192dbbbca"
+hash = "612db8aa6ad6333ecf2f676abffde2eca73924a8fcaa0a25493d622e93e34dbb"
+
+[[files]]
+file = "kubejs/server_scripts/avarita_overload_blank_from_end_table.js"
+hash = "8121bc5b9d2be952af7fecc2873d8ff06e8fc7c4de98522dc4b606456c78d3f0"
 
 [[files]]
 file = "kubejs/server_scripts/avaritia_extreme_table_patch.js"
 hash = "e795cdf25bcf108bb2385db54899cfd7fc487d746f900ee3e68bb3f7947cf0e5"
+
+[[files]]
+file = "kubejs/server_scripts/avaritia_tier4_basic_core.js"
+hash = "074ecd0ad9a780780b8031e361a4a6083a28de344b33b24b7f65091145d4a654"
 
 [[files]]
 file = "kubejs/server_scripts/cobblegengalore.js"
@@ -3630,11 +5134,15 @@ hash = "5e70f3afea596259c6c00dccbe7c4a6dbe5298437160df83a7be1bc369542279"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "7ec3edc69f791fe2725febc1461dd27c81db780d0b4a3449f2502866336b42c1"
+hash = "ef8a452ca7012ec905a0bb09f4ede95c649c7288b0971d9f1dfb87e19d01a068"
 
 [[files]]
 file = "kubejs/server_scripts/create_assembly_100.js"
-hash = "2e070a60a02548995b373e4eb8f0ae10a90b163a72bf4128d4f13da7b9ce991e"
+hash = "6cd480ac684294c267b5ae6492c613f4d9264e9fc833932e3951e34f9358b237"
+
+[[files]]
+file = "kubejs/server_scripts/create_sa_format_fix.js"
+hash = "da249207fa69bfae46a8ea4aaf409c98310599d5d7465d5b0b4616d983160549"
 
 [[files]]
 file = "kubejs/server_scripts/demo_tiers.js"
@@ -3645,8 +5153,16 @@ file = "kubejs/server_scripts/diagmine.js"
 hash = "2979af9a16297abafcda652bc29636a7ad7d05b70082c02011942223105519fd"
 
 [[files]]
+file = "kubejs/server_scripts/emextras_cosmic_dense_chamber.js"
+hash = "27c5bb79c93b3e7fc64ac28933607bbeb94e65ba95e44ba75d316a66e588c21c"
+
+[[files]]
 file = "kubejs/server_scripts/enderIO.js"
 hash = "82c46e7b9c36a068b30f5860b12cf39b63ae87ca8098b8b501d81550cccf1844"
+
+[[files]]
+file = "kubejs/server_scripts/enderio_evo_alloy_cursed_gold.js"
+hash = "92247af33aab60a4a53b2dd6c249c16bfd14b3f02ecc9d369634f8b0a05ff800"
 
 [[files]]
 file = "kubejs/server_scripts/endeys.js"
@@ -3658,7 +5174,7 @@ hash = "cd7a4318cf1d311f3be6412d850c90ac1cf7dfaef6d1172b3f83a0ce72b29f5f"
 
 [[files]]
 file = "kubejs/server_scripts/fix_ban.js"
-hash = "02cd1b240ba038a16a501cc6cead5e96f2309ded48e0bc273a49d370a247ad72"
+hash = "2eab786e4c6dbbb8598376ad0b5e47eb0213bdfef6330c87dac57072cb15c3e1"
 
 [[files]]
 file = "kubejs/server_scripts/fix_pickaxe_tag.js"
@@ -3666,15 +5182,43 @@ hash = "67fc9d7675e53d64ea8a6eab8e17ccfb73b0410bca6e06cecb625cef37872843"
 
 [[files]]
 file = "kubejs/server_scripts/ker.js"
-hash = "94bf19d0e94d38d2c2c64fb3cb3cabcc38e7744ac2cc985be7601861825e9e88"
+hash = "e96b3f19a2f7c3594c777ffe0a1ec935c672c8f8c4d931f431200eefbdb8c8d2"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
-hash = "040ee054b0f21b92eb194bf904baeb92fba4fb2929bde04e798700471bd5eb17"
+hash = "4ca3392ab1c093233cd5c02e71ac8507b42a3081d43d2257eeab750df36964a2"
+
+[[files]]
+file = "kubejs/server_scripts/maixr_data_reassembler.js"
+hash = "68ba213e63791fcd758c2fb97d24c7c4fbb568aee21ee46f76ba518f41c5ae1b"
+
+[[files]]
+file = "kubejs/server_scripts/maixr_meteor_collector.js"
+hash = "4638e16d580b0c58120f194249e31a4a5bf1f5d68224cd5bb93b424c4109a8bb"
+
+[[files]]
+file = "kubejs/server_scripts/maixr_neutron_alloy.js"
+hash = "df5a8143295484d2b3bffd0ae40a72b9bece2cdadb7b54e124dfa06a7dc7382b"
+
+[[files]]
+file = "kubejs/server_scripts/maixr_neutron_control_circuit.js"
+hash = "91ad3018f2bbf2d5d5b08094a8e3f1cd21e3d2023f52cced401812b5aa53ef3c"
+
+[[files]]
+file = "kubejs/server_scripts/maixr_nucleosynthesizing.js"
+hash = "d472fa6de9871054adf1de43714a9d12b4c2cc466f3ee9b7910e93946ab476e5"
+
+[[files]]
+file = "kubejs/server_scripts/maixr_overload_factory.js"
+hash = "22aefef476740ab18277195214d4162987f9a877217ff9f4f9876b1157252630"
+
+[[files]]
+file = "kubejs/server_scripts/maixr_wither_star.js"
+hash = "373e9d6b406ba9af4c2ea97df96b96f6d05974ded89a9fe18e7865b2acfb0e82"
 
 [[files]]
 file = "kubejs/server_scripts/mek.js"
-hash = "065b3af11e881097d0285b249fe4f1ca7ff79bb8dd6b4dc4ce3634bff504baa0"
+hash = "34c747a06c410048513a515024c22cf3dd9bbe8385ac18c3410beebe0573de0a"
 
 [[files]]
 file = "kubejs/server_scripts/mek_control_circuit.js"
@@ -3685,8 +5229,104 @@ file = "kubejs/server_scripts/mekanism_extras_circuit_patch.js"
 hash = "8824af35d5aaff34982ee9813da54cb2d86fbba69e390aa8fc8107b0e3abfaeb"
 
 [[files]]
+file = "kubejs/server_scripts/mekanism_oxidizing_plutonium.js"
+hash = "4d58a00abd355d3620ee5109f9ddf2a7b8c6953f8483dafd84c32d0ccb332139"
+
+[[files]]
+file = "kubejs/server_scripts/mekanism_utilities_xp_rotary.js"
+hash = "7f9f011da01b0eaf3aa2d31b5bae63b541cd36a084bd8c0303a0c1efc9c5e3ba"
+
+[[files]]
+file = "kubejs/server_scripts/mekut_xp_fluid_tags.js"
+hash = "8f87721daa786abf2093c8d7b542b4e839e11f942f0cd060d1f9d73931817708"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/aenxtarget_collider.js"
+hash = "74d4f53a0fef9130e95d1ec0a6b89aa100dafc0bfe934e944a2e128958064536"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/anti_entropy_ide.js"
+hash = "70f5ea4a448c7804a726bd7971b07f01d59bb8587f3e5fc55bf52e94bcc187e8"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/bond_controller.js"
+hash = "094bebaed3884f250568b07537e0695d0da42549826921347d82a6afcc60a65c"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/chemical_manipulator.js"
+hash = "44bf13e477d7e3135ac53b93f24e9ec1e70298d37f4b03d097e9d781670d09e2"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/circuit_assembler.js"
+hash = "90fbb1b1a7efaa6c1caa6f1927fdcd3316974520f879f2e24fd2355ebc39730a"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/flood_eye.js"
+hash = "b0d5872fa290ac3d9224234a70e5c7ff187c44a6daea18a0bb291ac9fd10fdcc"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/gas_catcher.js"
+hash = "879fb41faa17d3a5373c99436cb4ae6c4ea009e85019145bd550baad76fe3e35"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/giant_anvil.js"
+hash = "b94982ac77fbb7a4e8aef7a599012f3071d5860d60cb5a75796b4bf602f9a993"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/meteor_collector.js"
+hash = "55b13eb3d9ed02b9a6e45b9e386b488fd81306744efb27115e23ba3695ed91b3"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/mmcr_recipe.js"
+hash = "dfaebcad93453a5913fe0c129772b2523a24aee67197ebfc373ce20778cc3103"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/nether_well.js"
+hash = "4486c53e4fb936bf2ebcf13c7e6f8495ce310192e5b7aee248f931951bc13866"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/nether_well_sequenced.js"
+hash = "a4d0a6738d835d29ed832b38ec2b72fc0b02d1a4833017d9112bfac7bfd979b4"
+
+[[files]]
+file = "kubejs/server_scripts/mmcr/singualirity_maker.js"
+hash = "818bc4c062f4e7121d88db8a796f7c7dec2fe7b0bc060a66dd81fc1f15f05c78"
+
+[[files]]
 file = "kubejs/server_scripts/neoecoae_l9_extra_inputs.js"
-hash = "f8ab273a3022c111b768e6ed0c40af2e32de50d7adee9d30a4b9fd9abbc49532"
+hash = "28920c1c740629500bb1d2851e9be6c131770609cf0385a2f0c496d3ebe82976"
+
+[[files]]
+file = "kubejs/server_scripts/pal_anvilcraft.js"
+hash = "95dcdf13ef791ac74f24f26a39ea2a5e68cb92ce7781d5267efa4e552fea5639"
+
+[[files]]
+file = "kubejs/server_scripts/pal_pnc_pressure_chamber.js"
+hash = "5646cf659571b818ee5bc3b2d83d026a6610d40b860ddd2d0be790cef8fcd129"
+
+[[files]]
+file = "kubejs/server_scripts/pal_pnc_thermo_plant.js"
+hash = "a11fae56c16ea4a792abe106efd10b6b5ec8dc1e8c4863beda93e7de23836401"
+
+[[files]]
+file = "kubejs/server_scripts/pal_vanilla_crafting.js"
+hash = "e6e8b1d25d92b13276680f037c0d0f65ffb10df22a92b0312e1a14a3468b3ff8"
+
+[[files]]
+file = "kubejs/server_scripts/pneumatic_amadron.js"
+hash = "e2d53b7381a6cf5ba2f3458cb10a92d6103a47ab59f185ca206cc1ac256bb167"
+
+[[files]]
+file = "kubejs/server_scripts/tier7.js"
+hash = "2e9648f5e33ccbdadfdae16f26ad0e909be742a96d83a6d51b50ce6c4045dce3"
+
+[[files]]
+file = "kubejs/server_scripts/ufo_dma_cell_component.js"
+hash = "162cf212e151dfb718caea3785ef198eb7ab30586cff2761f15b633f886ccbd8"
+
+[[files]]
+file = "kubejs/server_scripts/ufo_stellar_cell_mass.js"
+hash = "e9d0dbed15417a31442c7d3d78fa1dc3259944c00e4d28248445234c9f504919"
 
 [[files]]
 file = "kubejs/server_scripts/unify_ores.js"
@@ -3694,15 +5334,35 @@ hash = "8bd53e7e41473571d8051f4017b569827edd645416dede4ab864baab6294c3e1"
 
 [[files]]
 file = "kubejs/server_scripts/yunkuang.js"
-hash = "f5c9d9f682ca41f98ec5f0e71f3919f51040eb8d99acf165b8a24e729eb2a48d"
+hash = "cfc6c04c9806a4605e7f45064798cc92147ff32a23be45c741e986b273f87b36"
 
 [[files]]
 file = "kubejs/server_scripts/zz_simple_controller_multiblock.js"
 hash = "cec9efedeca291647f0bf46e2b05f9c34786d446d940b215acbbf1f6cb16920b"
 
 [[files]]
+file = "kubejs/server_scripts/zzz_maixr_green_crystal_matrix.js"
+hash = "52fefd12c3775e53c41a8027d60b350abf536fd2a6b82c0c884c6b1b7343128e"
+
+[[files]]
+file = "kubejs/server_scripts/zzz_maixr_milk_doll.js"
+hash = "3216a58a6bdedfb59ca3fa37958cb74e4811bd83b1e8240025aebf32a6c3f6d3"
+
+[[files]]
+file = "kubejs/startup_scripts/aenx_aukien_ingots.js"
+hash = "a27344e71b2d7519d20a0e65e0321ebf284b2f205d90590346d0337026c1c5e9"
+
+[[files]]
+file = "kubejs/startup_scripts/aenx_super_silicon_block.js"
+hash = "dfdcd45b7b3384705ff9fc00d881ffff8c1417032ed1654dd721b7103d6dedd5"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "a8c1d6025e2125a4c9f4b96ae89fd425025f398656aedeb178cd84fcab2fd553"
+
+[[files]]
+file = "kubejs/startup_scripts/mmcr_multi.js"
+hash = "c499f0b78767500b376e34861788ae890c6073e6ffaeb649c10bb073e01b4062"
 
 [[files]]
 file = "kubejs/visualworkbench-锻造台劫持说明.md"
