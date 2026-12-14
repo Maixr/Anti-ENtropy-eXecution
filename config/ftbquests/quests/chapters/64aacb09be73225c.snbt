@@ -1,0 +1,20 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "64aacb09be73225c"
+	group: "5D5B5172F1886469"
+	id: "64AACB09BE73225C"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [{
+		id: "4D942D9D3F1387A3"
+		tasks: [{
+			id: "3B9CB1A6826C8331"
+			item: { count: 1, id: "ae2ts:me_time_interface" }
+			type: "item"
+		}]
+		x: -1.0d
+		y: 0.5d
+	}]
+}

@@ -1,0 +1,217 @@
+{
+  "preferences": {
+    "previewPanel": {
+      "position": {
+        "xPercent": 0.7559523809523809,
+        "yPercent": 0.30165289256198347
+      }
+    }
+  },
+  "serverProfiles": {
+    "sha256:1ca48d92607357e0e0c427f7f81111e63211af20d105cc14085b533053289441": {
+      "lastAccessEpochMillis": 1796645646869,
+      "clickStatistics": []
+    },
+    "sha256:264e9685dcd9629fdd3d928f78a6a45838a2f635c6a30fd9258e1e3073c597d8": {
+      "lastAccessEpochMillis": 1794158180990,
+      "clickStatistics": []
+    },
+    "sha256:2980918d0d324ccd5e03b65253677799118c5639be8a68f55b67f1d981c103f5": {
+      "lastAccessEpochMillis": 1795407880554,
+      "clickStatistics": []
+    },
+    "sha256:2a03fc60b9a73dc89c0585e391ab85655329e0c993d4012545deea02918d2730": {
+      "lastAccessEpochMillis": 1794493619454,
+      "clickStatistics": []
+    },
+    "sha256:333fc50687803bee6541e48b5efbc8cc414f70338caa6bed7fccd1fbd976b79e": {
+      "lastAccessEpochMillis": 1793513435027,
+      "clickStatistics": []
+    },
+    "sha256:3903fbb09c0a9a03e4c98cb9cd9caf5f5519e1f906d408ae0fdafd6e366b8bb7": {
+      "lastAccessEpochMillis": 1792827776504,
+      "clickStatistics": []
+    },
+    "sha256:3cf93b0e2fc891b0392c6353d4cd7edee08cdfdfff129f4f90cf2538c56afc5d": {
+      "lastAccessEpochMillis": 1795776151931,
+      "clickStatistics": []
+    },
+    "sha256:4027abaa4dce80e26596659fcf647904bf3b75d889d6df67fa99a3628d5a88ea": {
+      "lastAccessEpochMillis": 1795337862481,
+      "clickStatistics": []
+    },
+    "sha256:4897c589060a4c707cf95dc5aed990945bdc05662e40ba9c35fc21a57cfff482": {
+      "lastAccessEpochMillis": 1793000945188,
+      "clickStatistics": []
+    },
+    "sha256:4e2ed5ce84a838baa620765d151c9784f2da10c2d47a7291a69835e8bc4957d2": {
+      "lastAccessEpochMillis": 1795926197131,
+      "clickStatistics": []
+    },
+    "sha256:539cd72610d8ca0d4b131451cffa51f51437b8f24ea81414e17f2a10a7784001": {
+      "lastAccessEpochMillis": 1795236567592,
+      "clickStatistics": [
+        {
+          "recipeTypeId": "avaritia:extreme_craft",
+          "providerDigest": "sha256:6b3696200b3e8d475a3533e813a4671e29656100a857727d1ae357b2253e903f",
+          "count": 1,
+          "lastUsedEpochMillis": 1794675393778
+        },
+        {
+          "recipeTypeId": "entropy_tech:catalyst_room_rich",
+          "providerDigest": "sha256:f9c46e0c8e3ee526b3e1d5dd87399d4b99380b26a9ff608715a4ae58f7971877",
+          "count": 1,
+          "lastUsedEpochMillis": 1794414016755
+        },
+        {
+          "recipeTypeId": "entropy_tech:meteor_breeding",
+          "providerDigest": "sha256:9d12f89f93294310d0eb574c91852257bd6b6846c8b1d12bee06343283f38697",
+          "count": 1,
+          "lastUsedEpochMillis": 1794414155598
+        },
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:9d12f89f93294310d0eb574c91852257bd6b6846c8b1d12bee06343283f38697",
+          "count": 1,
+          "lastUsedEpochMillis": 1794414212809
+        },
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:ad41ff26ed2f24af9eb9f52f1af8c662f5db7dbb3386c13cd83ad8abb7852f1c",
+          "count": 4,
+          "lastUsedEpochMillis": 1795164972980
+        },
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:c06730d84da83b6acaf8c15474819adae511ab46a6df47713894f69b2fd02d15",
+          "count": 1,
+          "lastUsedEpochMillis": 1794749198102
+        }
+      ]
+    },
+    "sha256:6fac5db81ca46be3e2dc5276ebfa4aec160570e9d8b8479ce10994902cbc1187": {
+      "lastAccessEpochMillis": 1793892825504,
+      "clickStatistics": []
+    },
+    "sha256:770e8c075f6a7d1e56b927c7e2bbce0038b13e25ceb37fef43a8c2b25debd36c": {
+      "lastAccessEpochMillis": 1795601822767,
+      "clickStatistics": []
+    },
+    "sha256:77c449f1e75075c0f26d383b5404446065797495207e9df543b5655ecef7a48e": {
+      "lastAccessEpochMillis": 1795414870509,
+      "clickStatistics": []
+    },
+    "sha256:797fb9c992d897a31e0d4d3368fe2193c09de639624921468bada5573ea0b45f": {
+      "lastAccessEpochMillis": 1793520506196,
+      "clickStatistics": []
+    },
+    "sha256:90e3b36e3bc86ad72e63f420bd60a1b5bb2bbe6111acac1ac5fa4b9e73c1faf6": {
+      "lastAccessEpochMillis": 1796657362058,
+      "clickStatistics": [
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:833614677b1094d13fefa7b93204dbef4168985707b05e0c9ee642cf686aceb6",
+          "count": 1,
+          "lastUsedEpochMillis": 1795779494254
+        }
+      ]
+    },
+    "sha256:9501eb49e2b7b653c72a16aab41af7725f9274df919926dc793efe46bdcd4e72": {
+      "lastAccessEpochMillis": 1792994821317,
+      "clickStatistics": []
+    },
+    "sha256:9690cbcdfdf01c9abb16f2c174e28e7275acfa1c3919c9492ac751343e37ab78": {
+      "lastAccessEpochMillis": 1794493322597,
+      "clickStatistics": []
+    },
+    "sha256:9de0703b0d0beaae5a2ee1a108e6fb8fd0f14eff6256e316947a367253daa083": {
+      "lastAccessEpochMillis": 1796656850609,
+      "clickStatistics": []
+    },
+    "sha256:a15c1db6abc741b96c871fa5af84578c47c272a5593ff24f554d385f1e84fd6e": {
+      "lastAccessEpochMillis": 1793602654721,
+      "clickStatistics": []
+    },
+    "sha256:a735fe9efb1ce575e4f4ff95ab2c44949c7598abb2bc5ab01cd6065ed0b19df8": {
+      "lastAccessEpochMillis": 1793605858295,
+      "clickStatistics": []
+    },
+    "sha256:a89fa2e68b97fea54d38cecd1d565b3a0d028ced246f4c5b7a2a60f379acd866": {
+      "lastAccessEpochMillis": 1792383859257,
+      "clickStatistics": []
+    },
+    "sha256:b536f639c35a187d72e076277d3e2f062b183eb2a3879585a850db909b47401e": {
+      "lastAccessEpochMillis": 1792164887348,
+      "clickStatistics": []
+    },
+    "sha256:be9b5c0d0e58ce3cb0156765998804e929079101a6bf1954ec1cd72a95753498": {
+      "lastAccessEpochMillis": 1792388620003,
+      "clickStatistics": []
+    },
+    "sha256:db0dc0fdff0102d79290e9d5034792aaa292f2f0f182637df164195cca1ba21b": {
+      "lastAccessEpochMillis": 1796563638577,
+      "clickStatistics": []
+    },
+    "sha256:dc013d7327ee0b4e4bbd158d8bda68b6435f3ee094b0c2e8db00b0345412e6be": {
+      "lastAccessEpochMillis": 1795885613372,
+      "clickStatistics": [
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:c46b83fe540d8aa815a7b6ba938db6a47a7aec7a991bcd85a1718405ce280748",
+          "count": 1,
+          "lastUsedEpochMillis": 1795855195294
+        }
+      ]
+    },
+    "sha256:dc4892ba5a96b74b963ffa7234a201da6b232f2fe82aa1194869b654a2fa60d2": {
+      "lastAccessEpochMillis": 1792312973104,
+      "clickStatistics": [
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:b46dfa351b2b98510d7ff926e8210332b1903fda5a78c7dd4735ca8c080278fe",
+          "count": 1,
+          "lastUsedEpochMillis": 1791944427497
+        }
+      ]
+    },
+    "sha256:dd6e473f603e53408d5db7f04108ae0c5f799918bfb74d8d47ca8b91309539e8": {
+      "lastAccessEpochMillis": 1792395119877,
+      "clickStatistics": []
+    },
+    "sha256:e4aae63d8b2770521a99088b249ac6d050474f50eeb77c6e8bfc87bafafa64b5": {
+      "lastAccessEpochMillis": 1795188811929,
+      "clickStatistics": []
+    },
+    "sha256:edfc0d14f8b30a45dba00a5bcca8979d0b1f71ffc6525a7cc727c4c82cec20c1": {
+      "lastAccessEpochMillis": 1796461064029,
+      "clickStatistics": []
+    },
+    "sha256:f547ec10fd22401b198f4106eb6ca8f3049563a53c6f7027ca353bfd5476966c": {
+      "lastAccessEpochMillis": 1792927104020,
+      "clickStatistics": []
+    },
+    "sha256:fbfd77678827cb2cf6ec62fde1923dfccf02b6938caf96faf6eb041e0fa221db": {
+      "lastAccessEpochMillis": 1795413766452,
+      "clickStatistics": [
+        {
+          "recipeTypeId": "mekanism:compressing",
+          "providerDigest": "sha256:0bdc6c37821fa3ea9b43b81fd49b9074067c808a5f98f150c5af891aacd5dd62",
+          "count": 1,
+          "lastUsedEpochMillis": 1795264546763
+        },
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:ac55bf1b8c747b5c49d56870190beb423c2852cd12a95e283a12a50110b4d82e",
+          "count": 5,
+          "lastUsedEpochMillis": 1795272867561
+        },
+        {
+          "recipeTypeId": "minecraft:crafting",
+          "providerDigest": "sha256:c49dc6260e7bef0ca61c176a9a5464358d905c482aff75619b66363121a7c0dd",
+          "count": 1,
+          "lastUsedEpochMillis": 1795254777714
+        }
+      ]
+    }
+  }
+}

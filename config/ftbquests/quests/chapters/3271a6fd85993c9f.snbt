@@ -4,16 +4,48 @@
 	filename: "3271a6fd85993c9f"
 	group: "4B28AF7297340C54"
 	id: "3271A6FD85993C9F"
-	images: [{
-		click_action: "none:"
-		height: 45.0d
-		id: "11908BF6D7FE21E7"
-		image: "maixr:textures/gui/antientropy_bg.png"
-		rotation: 0.0d
-		width: 80.0d
-		x: -47.5d
-		y: -25.0d
-	}]
+	images: [
+		{
+			click_action: "none:"
+			height: 45.0d
+			id: "11908BF6D7FE21E7"
+			image: "maixr:textures/gui/antientropy_bg.png"
+			rotation: 0.0d
+			width: 80.0d
+			x: -44.0d
+			y: -28.5d
+		}
+		{
+			click_action: "none:"
+			height: 6.0d
+			id: "668A71F5E4E2A834"
+			image: "avaritia:item/resource/singularity/eternal_singularity2"
+			rotation: 0.0d
+			width: 6.0d
+			x: -23.0d
+			y: -26.0d
+		}
+		{
+			click_action: "none:"
+			height: 3.0d
+			id: "0EC380C513D3BAEA"
+			image: "avaritia:item/misc/matter_cluster/full_matter_cluster"
+			rotation: 0.0d
+			width: 3.0d
+			x: -33.0d
+			y: -26.0d
+		}
+		{
+			click_action: "none:"
+			height: 2.3d
+			id: "4D76459C6FB438FC"
+			image: "ae2lt:block/lightning_assembler/lights"
+			rotation: 0.0d
+			width: 2.3d
+			x: -37.0d
+			y: -24.0d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -54,6 +86,53 @@
 				"23D5F51570FC6043"
 			]
 			id: "50243041E769A873"
+			rewards: [
+				{
+					id: "48EB50958022FED3"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								mode: { }
+							}
+						}
+						count: 1
+						id: "avaritia:infinity_trident"
+					}
+					type: "item"
+				}
+				{
+					id: "23E1C67760BD2AD9"
+					item: {
+						count: 1
+						id: "avaritia_expand:crystal_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "37E76BB7147D2289"
+					item: {
+						count: 1
+						id: "avaritia_expand:crystal_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "20FB06C4D5FFB196"
+					item: {
+						count: 1
+						id: "avaritia_expand:crystal_boots"
+					}
+					type: "item"
+				}
+				{
+					id: "078B24CDA3DC0C94"
+					item: {
+						count: 1
+						id: "avaritia_expand:crystal_helmet"
+					}
+					type: "item"
+				}
+			]
 			size: 1.4d
 			tasks: [{
 				id: "0168EA792426476B"
@@ -67,10 +146,10 @@
 			dependencies: ["6F4F6151B05C75BC"]
 			id: "360C97CB5F564ECB"
 			rewards: [{
-				id: "4CEE181A079957C9"
+				id: "4C360A395BA593C1"
 				item: {
 					count: 1
-					id: "constructionstick:netherite_stick"
+					id: "avaritia:infinity_catalyst"
 				}
 				type: "item"
 			}]
@@ -206,14 +285,33 @@
 				"778989745EF8EE3B"
 			]
 			id: "6F4F6151B05C75BC"
-			rewards: [{
-				id: "2732E2C44562E270"
-				item: {
-					count: 1
-					id: "ae2lt:overload_alloy"
+			rewards: [
+				{
+					id: "2732E2C44562E270"
+					item: {
+						count: 1
+						id: "ae2lt:overload_alloy"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 8
+					id: "65A0B7B1B7F40E3E"
+					item: {
+						count: 1
+						id: "mekltgt:thunderstorm_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "18B9F1A598F883C2"
+					item: {
+						count: 1
+						id: "mekltgt:rocket_launch_platform"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				count: 4L
 				id: "2BE33154AF233DFA"
@@ -338,8 +436,10 @@
 		}
 		{
 			dependencies: ["52A8381F24C18DF7"]
+			icon_scale: 1.4d
 			id: "4BB68223A8580A55"
-			size: 2.0d
+			shape: "rsquare"
+			size: 1.5d
 			tasks: [{
 				id: "166AD6F8C2609F0A"
 				item: { count: 1, id: "ae2lt:overloaded_controller" }
@@ -623,11 +723,15 @@
 				item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
 				type: "item"
 			}]
-			x: -54.5d
-			y: -21.5d
+			x: -51.5d
+			y: -22.0d
 		}
 		{
-			dependencies: ["074134AD671705E1"]
+			dependencies: [
+				"6D76BA751AD19668"
+				"074134AD671705E1"
+			]
+			dependency_requirement: "one_started"
 			id: "5F9E94690A3F6597"
 			rewards: [{
 				count: 32
@@ -650,11 +754,11 @@
 					type: "item"
 				}
 			]
-			x: -51.5d
-			y: -21.5d
+			x: -43.0d
+			y: -22.0d
 		}
 		{
-			dependencies: ["5F9E94690A3F6597"]
+			dependencies: ["37BC8E6E93614C4A"]
 			id: "2723090C3631C8AA"
 			rewards: [
 				{
@@ -688,8 +792,8 @@
 					type: "item"
 				}
 			]
-			x: -49.0d
-			y: -19.5d
+			x: -34.0d
+			y: -20.0d
 		}
 		{
 			dependencies: [
@@ -697,6 +801,14 @@
 				"6CDBCAC92B760D68"
 			]
 			id: "3DACEFF327493A27"
+			rewards: [{
+				id: "400CDBE01023FDE0"
+				item: {
+					count: 1
+					id: "evolvedmekanism:apt_port"
+				}
+				type: "item"
+			}]
 			tasks: [
 				{
 					id: "6DB70815959A9040"
@@ -709,8 +821,8 @@
 					type: "item"
 				}
 			]
-			x: -49.0d
-			y: -17.5d
+			x: -34.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["5F9E94690A3F6597"]
@@ -720,8 +832,8 @@
 				item: { count: 1, id: "mekanism_utilities:compact_supercritical_phase_shifter" }
 				type: "item"
 			}]
-			x: -51.5d
-			y: -19.5d
+			x: -38.0d
+			y: -22.0d
 		}
 		{
 			dependencies: ["074134AD671705E1"]
@@ -731,30 +843,35 @@
 				item: { count: 1, id: "mekanism_utilities:compact_fusion_reactor" }
 				type: "item"
 			}]
-			x: -54.5d
-			y: -19.5d
+			x: -47.5d
+			y: -22.0d
 		}
 		{
 			dependencies: ["37BC8E6E93614C4A"]
 			id: "7F56E568561EEBAF"
+			size: 0.6d
 			tasks: [{
 				id: "3B4B28C1472F7332"
 				item: { count: 1, id: "mekanism_incomparable:apex_supercritical_phase_shifter" }
 				type: "item"
 			}]
-			x: -51.5d
-			y: -17.5d
+			x: -37.5d
+			y: -21.3d
 		}
 		{
-			dependencies: ["5F9E94690A3F6597"]
+			dependencies: [
+				"37BC8E6E93614C4A"
+				"5F9E94690A3F6597"
+			]
+			dependency_requirement: "one_started"
 			id: "2D33D047A5C82642"
 			tasks: [{
 				id: "3D0CCA020748BCC7"
 				item: { count: 1, id: "mekanism:pellet_antimatter" }
 				type: "item"
 			}]
-			x: -49.0d
-			y: -21.5d
+			x: -34.0d
+			y: -22.0d
 		}
 		{
 			dependencies: ["2D33D047A5C82642"]
@@ -771,19 +888,8 @@
 					type: "item"
 				}
 			]
-			x: -46.5d
-			y: -21.5d
-		}
-		{
-			dependencies: ["170B232FDB92627A"]
-			id: "081DFEDEFB536C0D"
-			tasks: [{
-				id: "5377472570076CDE"
-				item: { count: 1, id: "mekanism_incomparable:antineutronic_existence_transmutator" }
-				type: "item"
-			}]
-			x: -46.5d
-			y: -23.0d
+			x: -31.5d
+			y: -22.0d
 		}
 		{
 			dependencies: ["170B232FDB92627A"]
@@ -801,8 +907,8 @@
 				item: { count: 1, id: "mekmm:uu_matter" }
 				type: "item"
 			}]
-			x: -44.0d
-			y: -21.5d
+			x: -29.0d
+			y: -22.0d
 		}
 		{
 			dependencies: ["4D2A8465A211A861"]
@@ -812,8 +918,8 @@
 				item: { count: 1, id: "mekmm:replicator" }
 				type: "item"
 			}]
-			x: -41.0d
-			y: -22.0d
+			x: -29.0d
+			y: -23.5d
 		}
 		{
 			dependencies: ["4D2A8465A211A861"]
@@ -823,8 +929,8 @@
 				item: { count: 1, id: "mekmm:fluid_replicator" }
 				type: "item"
 			}]
-			x: -42.0d
-			y: -21.5d
+			x: -28.0d
+			y: -23.5d
 		}
 		{
 			dependencies: ["4D2A8465A211A861"]
@@ -834,8 +940,8 @@
 				item: { count: 1, id: "mekmm:chemical_replicator" }
 				type: "item"
 			}]
-			x: -42.0d
-			y: -22.5d
+			x: -30.0d
+			y: -23.5d
 		}
 		{
 			dependencies: ["2D33D047A5C82642"]
@@ -845,8 +951,8 @@
 				item: { count: 1, id: "evolvedmekanism:quantum_control_circuit" }
 				type: "item"
 			}]
-			x: -46.5d
-			y: -19.5d
+			x: -31.5d
+			y: -20.0d
 		}
 		{
 			dependencies: ["6CDBCAC92B760D68"]
@@ -856,12 +962,13 @@
 				item: { count: 1, id: "emextras:supreme_quantum_control_circuit" }
 				type: "item"
 			}]
-			x: -44.0d
-			y: -19.5d
+			x: -29.0d
+			y: -20.0d
 		}
 		{
 			dependencies: [
 				"1A365DC7AF32A401"
+				"4D2A8465A211A861"
 				"512188489F9D2EF4"
 			]
 			id: "73EAD2CCACD8B990"
@@ -870,8 +977,8 @@
 				item: { count: 1, id: "emextras:cosmic_dense_control_circuit" }
 				type: "item"
 			}]
-			x: -44.0d
-			y: -17.5d
+			x: -23.0d
+			y: -20.0d
 		}
 		{
 			dependencies: ["3DACEFF327493A27"]
@@ -881,19 +988,8 @@
 				item: { count: 1, id: "evolvedmekanism:dense_control_circuit" }
 				type: "item"
 			}]
-			x: -46.5d
-			y: -17.5d
-		}
-		{
-			dependencies: ["4D2A8465A211A861"]
-			id: "1C0317F17DA0D85B"
-			tasks: [{
-				id: "71A9802033C9CD0A"
-				item: { count: 1, id: "mekanism_extras:infinite_control_circuit" }
-				type: "item"
-			}]
-			x: -42.0d
-			y: -19.5d
+			x: -29.0d
+			y: -18.0d
 		}
 		{
 			dependencies: ["512188489F9D2EF4"]
@@ -903,53 +999,8 @@
 				item: { count: 1, id: "evolvedmekanism:chemixer" }
 				type: "item"
 			}]
-			x: -44.0d
-			y: -15.5d
-		}
-		{
-			dependencies: ["244ECA494635BAE9"]
-			id: "45D41E5D3EECF667"
-			rewards: [{
-				count: 4
-				id: "52A5D1DA6101194D"
-				item: {
-					count: 1
-					id: "evolvedmekanism:alloy_exoversal"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "2301FF5A6245688D"
-				item: { count: 1, id: "evolvedmekanism:alloy_exoversal" }
-				type: "item"
-			}]
-			x: -42.0d
-			y: -15.5d
-		}
-		{
-			dependencies: ["45D41E5D3EECF667"]
-			id: "39EBF9D83555773D"
-			tasks: [{
-				id: "6E24AF9060461CEE"
-				item: { count: 1, id: "evolvedmekanism:multiversal_control_circuit" }
-				type: "item"
-			}]
-			x: -40.0d
-			y: -15.5d
-		}
-		{
-			dependencies: [
-				"1C0317F17DA0D85B"
-				"39EBF9D83555773D"
-			]
-			id: "4B1151F8BD12D68E"
-			tasks: [{
-				id: "56659113C769F5CF"
-				item: { count: 1, id: "emextras:infinite_multiversal_control_circuit" }
-				type: "item"
-			}]
-			x: -40.0d
-			y: -17.5d
+			x: -29.0d
+			y: -16.0d
 		}
 		{
 			dependencies: ["5C69DB01F70AA788"]
@@ -1031,8 +1082,8 @@
 					type: "item"
 				}
 			]
-			x: -46.5d
-			y: -15.5d
+			x: -31.5d
+			y: -16.0d
 		}
 		{
 			dependencies: ["382CCC5928561AD9"]
@@ -1042,8 +1093,8 @@
 				item: { count: 1, id: "neoecoae:storage_system_l9" }
 				type: "item"
 			}]
-			x: -37.0d
-			y: -27.5d
+			x: -39.0d
+			y: -28.0d
 		}
 		{
 			dependencies: ["382CCC5928561AD9"]
@@ -1053,8 +1104,8 @@
 				item: { count: 1, id: "neoecoae:computation_system_l9" }
 				type: "item"
 			}]
-			x: -37.0d
-			y: -26.5d
+			x: -37.5d
+			y: -28.0d
 		}
 		{
 			dependencies: ["382CCC5928561AD9"]
@@ -1064,8 +1115,8 @@
 				item: { count: 1, id: "neoecoae:crafting_system_l9" }
 				type: "item"
 			}]
-			x: -37.0d
-			y: -25.5d
+			x: -36.5d
+			y: -26.5d
 		}
 		{
 			dependencies: ["4D90D5393FBF97CF"]
@@ -1101,6 +1152,7 @@
 		}
 		{
 			dependencies: ["4BB68223A8580A55"]
+			icon_scale: 1.4d
 			id: "1E321C47C731F99F"
 			rewards: [
 				{
@@ -1120,7 +1172,7 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
+			shape: "none"
 			size: 2.0d
 			tasks: [{
 				id: "4F2ECD815ECEE6FB"
@@ -1175,6 +1227,1500 @@
 			}]
 			x: -41.5d
 			y: -24.5d
+		}
+		{
+			dependencies: ["5C69DB01F70AA788"]
+			id: "0E2C44AB8942DC0E"
+			rewards: [{
+				id: "2DC4D379D18030ED"
+				item: {
+					count: 1
+					id: "molecularmanipulator:primordial_crystal_core"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "28551EB5C29FB2D4"
+				item: { count: 1, id: "ae2_gvt:paradox_crystal_seed" }
+				type: "item"
+			}]
+			x: -47.5d
+			y: -36.5d
+		}
+		{
+			dependencies: ["2EF1799F1F7F3783"]
+			id: "2A33CA58480B18CF"
+			rewards: [{
+				id: "109AF84849ECA5A3"
+				item: {
+					count: 1
+					id: "ae2_gvt:graviton_cell_component_1k"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3850B53347C7549A"
+					item: { count: 1, id: "ae2_gvt:graviton_cell_component_1k" }
+					type: "item"
+				}
+				{
+					id: "25C2CAA2E1A34155"
+					item: { count: 1, id: "ae2_gvt:graviton_cell_housing" }
+					type: "item"
+				}
+			]
+			x: -49.5d
+			y: -32.5d
+		}
+		{
+			dependencies: ["4D90D5393FBF97CF"]
+			id: "4ED892809A43ADC2"
+			tasks: [{
+				id: "4D70269C65578221"
+				item: { count: 1, id: "ae2_gvt:gravity_processing_factory" }
+				type: "item"
+			}]
+			x: -41.5d
+			y: -38.0d
+		}
+		{
+			id: "2A15DBAF068E04B4"
+			size: 0.5d
+			tasks: [{
+				id: "340684F03C8CCE5B"
+				item: { count: 1, id: "nep:fusion_matrix" }
+				type: "item"
+			}]
+			x: -51.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["4ED892809A43ADC2"]
+			id: "3DA7A29DD319713D"
+			rewards: [{
+				id: "071382DD44865249"
+				item: {
+					count: 1
+					id: "ae2_gvt:antigravity_alloy_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C56B66EEFA0B9FA"
+				item: { count: 1, id: "ae2_gvt:antigravity_alloy_ingot" }
+				type: "item"
+			}]
+			x: -40.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["4ED892809A43ADC2"]
+			id: "2921069B5EAECB0C"
+			rewards: [{
+				id: "4A837CF1DC7CF731"
+				item: {
+					count: 1
+					id: "ae2_gvt:gravity_alloy_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7834E30FFEE3E8C7"
+				item: { count: 1, id: "ae2_gvt:gravity_alloy_ingot" }
+				type: "item"
+			}]
+			x: -40.0d
+			y: -38.0d
+		}
+		{
+			dependencies: ["4ED892809A43ADC2"]
+			id: "2AC881BAACFBBD57"
+			rewards: [{
+				id: "4DC9F412E18BF986"
+				item: {
+					count: 1
+					id: "ae2_gvt:paradox_alloy_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "11D3D97CBC2B2B08"
+				item: { count: 1, id: "ae2_gvt:paradox_alloy_ingot" }
+				type: "item"
+			}]
+			x: -40.0d
+			y: -37.0d
+		}
+		{
+			dependencies: ["58A001C3D3589E9D"]
+			id: "68F112BBE18B9F01"
+			rewards: [{
+				count: 3
+				id: "61E77F164A4564BE"
+				item: {
+					count: 1
+					id: "ae2_gvt:graviton_cell_component_1k"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0DF6F3D6C8EE11B4"
+				item: { count: 1, id: "ae2_gvt:graviton_collector" }
+				type: "item"
+			}]
+			x: -40.0d
+			y: -35.5d
+		}
+		{
+			dependencies: ["58A001C3D3589E9D"]
+			id: "354AF89D9E8678F0"
+			rewards: [{
+				count: 8
+				id: "58956EE85114F28F"
+				item: {
+					count: 1
+					id: "ufo:dimensional_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C18A73E924041A9"
+				item: { count: 1, id: "ufo:neutron_star_fragment_ingot" }
+				type: "item"
+			}]
+			x: -39.0d
+			y: -34.0d
+		}
+		{
+			dependencies: ["354AF89D9E8678F0"]
+			id: "0A3A9C6525D6A514"
+			rewards: [{
+				count: 8
+				id: "4E86D7ED48FDACBD"
+				item: {
+					count: 1
+					id: "ufo:dimensional_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "690A75FD76CC438D"
+				item: { count: 1, id: "ufo:proto_matter" }
+				type: "item"
+			}]
+			x: -36.5d
+			y: -36.0d
+		}
+		{
+			dependencies: ["354AF89D9E8678F0"]
+			id: "4FB1E887B7207CA9"
+			rewards: [{
+				count: 8
+				id: "4819D31A4E9BC7E9"
+				item: {
+					count: 1
+					id: "ufo:dimensional_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "27926C2BC9B2FA23"
+				item: { count: 1, id: "ufo:pulsar_fragment_ingot" }
+				type: "item"
+			}]
+			x: -36.5d
+			y: -34.0d
+		}
+		{
+			dependencies: ["4FB1E887B7207CA9"]
+			id: "6D44FC89342AC10C"
+			rewards: [{
+				id: "0124486DDB6B1643"
+				item: {
+					count: 1
+					id: "ufo:pulsar_fragment_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "230D13EE4B1F963D"
+				item: { count: 1, id: "ufo:quantum_anomaly" }
+				type: "item"
+			}]
+			x: -34.0d
+			y: -34.0d
+		}
+		{
+			dependencies: ["0A3A9C6525D6A514"]
+			id: "4F9BEB06CC9404A3"
+			tasks: [{
+				id: "27613B2DF3003055"
+				item: { count: 1, id: "ufo:corporeal_matter" }
+				type: "item"
+			}]
+			x: -34.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["4F9BEB06CC9404A3"]
+			id: "687D32F69D6F7185"
+			tasks: [{
+				id: "23EAE5A9E53C8BDF"
+				item: { count: 1, id: "ufo:white_dwarf_matter" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["4F9BEB06CC9404A3"]
+			id: "2B674FEADA84E3A0"
+			tasks: [{
+				id: "1803C6D69809B59E"
+				item: { count: 1, id: "ufo:neutron_star_matter" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -37.0d
+		}
+		{
+			dependencies: ["4F9BEB06CC9404A3"]
+			id: "6CB935EC30316F61"
+			tasks: [{
+				id: "1D72CF3BBE8C1ADF"
+				item: { count: 1, id: "ufo:pulsar_matter" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -38.0d
+		}
+		{
+			dependencies: [
+				"687D32F69D6F7185"
+				"6D44FC89342AC10C"
+			]
+			id: "26D1EF6C480F7C70"
+			tasks: [{
+				id: "383579DA96480EBF"
+				item: { count: 1, id: "ufo:unstable_white_hole_matter" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -34.0d
+		}
+		{
+			dependencies: [
+				"6CB935EC30316F61"
+				"0DEF633E502E1751"
+				"00A3655BDCB4F152"
+			]
+			id: "7093D82FB10EC447"
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "76817E660D2CA0CA"
+				item: { count: 1, id: "ufo:charged_enriched_neutronium_sphere" }
+				type: "item"
+			}]
+			x: -30.0d
+			y: -38.0d
+		}
+		{
+			dependencies: ["354AF89D9E8678F0"]
+			id: "7D674817E0C25DE2"
+			rewards: [{
+				id: "61293C45645FF4DE"
+				item: {
+					count: 1
+					id: "ufo:neutronium_sphere"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "32D1C9AACD939FFC"
+				item: { count: 1, id: "ufo:neutronium_sphere" }
+				type: "item"
+			}]
+			x: -36.5d
+			y: -32.0d
+		}
+		{
+			dependencies: [
+				"7D674817E0C25DE2"
+				"6D44FC89342AC10C"
+			]
+			id: "0DEF633E502E1751"
+			tasks: [{
+				id: "249E183233D172DD"
+				item: { count: 1, id: "ufo:enriched_neutronium_sphere" }
+				type: "item"
+			}]
+			x: -30.0d
+			y: -32.0d
+		}
+		{
+			dependencies: ["4F9BEB06CC9404A3"]
+			id: "00A3655BDCB4F152"
+			tasks: [{
+				id: "4BCA38FC415072F2"
+				item: { count: 1, id: "ufo:nuclear_star" }
+				type: "item"
+			}]
+			x: -34.0d
+			y: -38.0d
+		}
+		{
+			dependencies: ["7093D82FB10EC447"]
+			id: "352E307B51A17D61"
+			shape: "circle"
+			size: 1.4d
+			tasks: [{
+				id: "125E9820C5ADFF9D"
+				item: { count: 1, id: "ufo:dark_matter" }
+				type: "item"
+			}]
+			x: -26.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["354AF89D9E8678F0"]
+			id: "7CCAA3673868DBF5"
+			tasks: [{
+				id: "7DE680546B95B659"
+				item: { count: 1, id: "ufo:quantum_hyper_mechanical_casing" }
+				type: "item"
+			}]
+			x: -39.0d
+			y: -32.0d
+		}
+		{
+			dependencies: ["58A001C3D3589E9D"]
+			id: "36BDE51318AF07CF"
+			rewards: [{
+				id: "31B4F41E079D9FD8"
+				item: {
+					count: 1
+					id: "ufo:stellar_field_generator_t1"
+				}
+				type: "item"
+			}]
+			size: 0.4d
+			tasks: [{
+				id: "4A7AD36DC4D5D308"
+				item: { count: 1, id: "ufo:stellar_field_generator_t1" }
+				type: "item"
+			}]
+			x: -41.0d
+			y: -33.5d
+		}
+		{
+			dependencies: ["0DEF633E502E1751"]
+			id: "50D72D7EE4C50935"
+			rewards: [{
+				id: "3CE3833CE68B45A3"
+				item: {
+					count: 1
+					id: "ufo:stellar_field_generator_t2"
+				}
+				type: "item"
+			}]
+			size: 0.4d
+			tasks: [{
+				id: "5C09C13A5CF65904"
+				item: { count: 1, id: "ufo:stellar_field_generator_t2" }
+				type: "item"
+			}]
+			x: -29.5d
+			y: -31.5d
+		}
+		{
+			dependencies: ["352E307B51A17D61"]
+			id: "34AEE182EA3DB0A9"
+			rewards: [{
+				id: "555A5281D2F55CC9"
+				item: {
+					count: 1
+					id: "ufo:stellar_field_generator_t3"
+				}
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "220B38C01F0036FD"
+				item: { count: 1, id: "ufo:stellar_field_generator_t3" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -33.5d
+		}
+		{
+			dependencies: ["7CCAA3673868DBF5"]
+			id: "4C3392ED79C345B1"
+			tasks: [{
+				id: "131E637717919E68"
+				item: { count: 1, id: "ufo:quantum_matter_fabricator_controller" }
+				type: "item"
+			}]
+			x: -36.5d
+			y: -30.0d
+		}
+		{
+			dependencies: ["352E307B51A17D61"]
+			id: "0EA01350AEFC756B"
+			shape: "heart"
+			tasks: [{
+				id: "77886D0A132F176E"
+				item: { count: 1, id: "ufo:stellar_nexus_controller" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -35.0d
+		}
+		{
+			dependencies: ["352E307B51A17D61"]
+			id: "0CCC7E453B7FB67A"
+			tasks: [{
+				id: "6D82A97A5758FA41"
+				item: { count: 1, id: "ufo:infinity_fabrication_singularity_controller" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -36.0d
+		}
+		{
+			dependencies: ["4C3392ED79C345B1"]
+			id: "7557DD7B3F4DC943"
+			rewards: [{
+				id: "2B6A10ACA9BAECF8"
+				item: {
+					count: 1
+					id: "ufo:quantum_anomaly"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "71FDC0039CB257FF"
+				item: { count: 1, id: "ufo:quantum_slicer_controller" }
+				type: "item"
+			}]
+			x: -34.0d
+			y: -31.0d
+		}
+		{
+			dependencies: ["4C3392ED79C345B1"]
+			id: "7BDF953FC7A76430"
+			rewards: [{
+				id: "4E2BD7C87D57CBAB"
+				item: {
+					count: 1
+					id: "ufo:quantum_anomaly"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "04639C940A6E4FF3"
+				item: { count: 1, id: "ufo:quantum_processor_assembler_controller" }
+				type: "item"
+			}]
+			x: -34.0d
+			y: -30.0d
+		}
+		{
+			dependencies: ["4C3392ED79C345B1"]
+			id: "01200A04C75844E7"
+			rewards: [{
+				id: "46FA8051A69F4485"
+				item: {
+					count: 1
+					id: "ufo:quantum_anomaly"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "71D1962C67D3C99E"
+				item: { count: 1, id: "ufo:quantum_cryoforge_controller" }
+				type: "item"
+			}]
+			x: -34.0d
+			y: -29.0d
+		}
+		{
+			dependencies: ["4C3392ED79C345B1"]
+			id: "56C465E56FFA5F41"
+			rewards: [{
+				id: "79433A0B39511BDC"
+				item: {
+					count: 1
+					id: "ufo:quantum_anomaly"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "70C13C208613A4B8"
+				item: { count: 1, id: "ufo:quantum_pattern_fabrication_matrix_controller" }
+				type: "item"
+			}]
+			x: -33.0d
+			y: -30.5d
+		}
+		{
+			dependencies: ["4C3392ED79C345B1"]
+			id: "492F1042C3F15791"
+			rewards: [{
+				id: "0DBCDC2CB0E1E15F"
+				item: {
+					count: 1
+					id: "ufo:quantum_anomaly"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5170731DA75EE82C"
+				item: { count: 1, id: "ufo:quantum_computation_nexus_controller" }
+				type: "item"
+			}]
+			x: -33.0d
+			y: -29.5d
+		}
+		{
+			dependencies: ["687D32F69D6F7185"]
+			id: "269395C17D93BDD8"
+			rewards: [{
+				count: 2
+				id: "70121CA57D9E57D1"
+				item: {
+					count: 1
+					id: "ufo:ae_energy_input_hatch"
+				}
+				type: "item"
+			}]
+			size: 0.4d
+			tasks: [{
+				id: "228E4EFFBB6394FA"
+				item: { count: 1, id: "ufo:me_massive_input_hatch" }
+				type: "item"
+			}]
+			x: -31.5d
+			y: -35.5d
+		}
+		{
+			dependencies: ["6CB935EC30316F61"]
+			id: "1F57A8B94256D144"
+			rewards: [{
+				count: 2
+				id: "31A120966D001821"
+				item: {
+					count: 1
+					id: "ufo:ae_energy_input_hatch"
+				}
+				type: "item"
+			}]
+			size: 0.4d
+			tasks: [{
+				id: "7A1DE12F3B46AC0E"
+				item: { count: 1, id: "ufo:me_massive_output_hatch" }
+				type: "item"
+			}]
+			x: -31.5d
+			y: -37.6d
+		}
+		{
+			dependencies: ["2B674FEADA84E3A0"]
+			id: "23DD7760720CE733"
+			rewards: [{
+				count: 2
+				id: "464851517BDE4031"
+				item: {
+					count: 1
+					id: "ufo:ae_energy_input_hatch"
+				}
+				type: "item"
+			}]
+			size: 0.4d
+			tasks: [{
+				id: "2100DEB9C8425547"
+				item: { count: 1, id: "ufo:me_massive_fluid_hatch" }
+				type: "item"
+			}]
+			x: -31.5d
+			y: -36.5d
+		}
+		{
+			dependencies: ["1E321C47C731F99F"]
+			id: "5FA34D01D9D8AD32"
+			tasks: [{
+				id: "0B6AED976CEFCFE5"
+				item: { count: 1, id: "avaritia:neutron_collector" }
+				type: "item"
+			}]
+			x: -30.0d
+			y: -26.0d
+		}
+		{
+			dependencies: ["5FA34D01D9D8AD32"]
+			id: "74A2BF1CE024A859"
+			tasks: [{
+				id: "74F7F0923A76D911"
+				item: { count: 1, id: "avaritia:neutron_ingot" }
+				type: "item"
+			}]
+			x: -28.5d
+			y: -26.0d
+		}
+		{
+			dependencies: ["74A2BF1CE024A859"]
+			id: "2C5067AD07B79CCC"
+			tasks: [{
+				id: "35C7BCECFA8F9299"
+				item: { count: 1, id: "avaritia:dense_neutron_collector" }
+				type: "item"
+			}]
+			x: -27.0d
+			y: -27.0d
+		}
+		{
+			dependencies: ["1F1271984190D9EC"]
+			id: "411E7E5A45140FC4"
+			tasks: [{
+				id: "3CEBAA4258721200"
+				item: { count: 1, id: "avaritia:dense_neutron_compressor" }
+				type: "item"
+			}]
+			x: -25.5d
+			y: -24.0d
+		}
+		{
+			dependencies: ["74A2BF1CE024A859"]
+			id: "1F1271984190D9EC"
+			tasks: [{
+				id: "72CF973DBA7BD91C"
+				item: { count: 1, id: "avaritia:neutron_compressor" }
+				type: "item"
+			}]
+			x: -27.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["2C5067AD07B79CCC"]
+			id: "5F5FB1496922D144"
+			tasks: [{
+				id: "5C363E18FD3F1F74"
+				item: { count: 1, id: "avaritia:denser_neutron_collector" }
+				type: "item"
+			}]
+			x: -25.5d
+			y: -28.0d
+		}
+		{
+			dependencies: ["5F5FB1496922D144"]
+			id: "7ADA559305382B4C"
+			tasks: [{
+				id: "472FEE1F392851B5"
+				item: { count: 1, id: "avaritia:densest_neutron_collector" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: -29.0d
+		}
+		{
+			dependencies: ["411E7E5A45140FC4"]
+			id: "5D690DC7631F4560"
+			tasks: [{
+				id: "1E20DE68010E3955"
+				item: { count: 1, id: "avaritia:densest_neutron_compressor" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: -23.0d
+		}
+		{
+			dependencies: [
+				"74A2BF1CE024A859"
+				"34AEE182EA3DB0A9"
+				"73EAD2CCACD8B990"
+			]
+			id: "35BFA11B5A3A09D0"
+			rewards: [{
+				id: "34D60D24B4FF1872"
+				item: {
+					count: 1
+					id: "ae2lt:wireless_overloaded_controller"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			size: 4.0d
+			tasks: [{
+				count: 4L
+				id: "09F9D412999DEFA0"
+				item: { count: 1, id: "ae2lt:wireless_overloaded_controller" }
+				type: "item"
+			}]
+			x: -23.0d
+			y: -26.0d
+		}
+		{
+			dependencies: ["03D3864E3DF37693"]
+			id: "37E778D874F157E7"
+			tasks: [{
+				id: "78EC26B4451B1FDD"
+				type: "checkmark"
+			}]
+			x: -36.5d
+			y: -38.5d
+		}
+		{
+			dependencies: ["3DA7A29DD319713D"]
+			id: "685F70F1986DF960"
+			tasks: [{
+				id: "6275F630AD01FA71"
+				item: { count: 1, id: "ae2_gvt:white_hole_core" }
+				type: "item"
+			}]
+			x: -39.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["2921069B5EAECB0C"]
+			id: "4710EC7195FDB066"
+			tasks: [{
+				id: "54F0F1C112C42442"
+				item: { count: 1, id: "ae2_gvt:black_hole_core" }
+				type: "item"
+			}]
+			x: -39.0d
+			y: -38.0d
+		}
+		{
+			dependencies: [
+				"685F70F1986DF960"
+				"4710EC7195FDB066"
+			]
+			id: "03D3864E3DF37693"
+			tasks: [{
+				id: "61652E2163D63B10"
+				item: { count: 1, id: "ae2_gvt:twin_star_hub" }
+				type: "item"
+			}]
+			x: -38.0d
+			y: -38.5d
+		}
+		{
+			dependencies: ["460786F9E2A3DD7F"]
+			id: "3878BC15667074FD"
+			tasks: [{
+				id: "7BA2885CB1E6AB43"
+				item: { count: 1, id: "ae2_gvt:singular_computing_unit" }
+				type: "item"
+			}]
+			x: -38.0d
+			y: -41.5d
+		}
+		{
+			dependencies: ["3878BC15667074FD"]
+			id: "204B210FC7CED5AE"
+			tasks: [{
+				id: "7DD9162572622108"
+				item: { count: 1, id: "ae2_gvt:imaginary_computing_unit" }
+				type: "item"
+			}]
+			x: -36.5d
+			y: -41.5d
+		}
+		{
+			dependencies: ["204B210FC7CED5AE"]
+			id: "1F35F4328ACD8A2C"
+			tasks: [{
+				id: "1454F305DE49034C"
+				item: { count: 1, id: "ae2_gvt:paradox_computing_unit" }
+				type: "item"
+			}]
+			x: -35.0d
+			y: -41.5d
+		}
+		{
+			dependencies: ["1F35F4328ACD8A2C"]
+			id: "6A1CE11E2403472E"
+			tasks: [{
+				id: "05945A6EEB4829B7"
+				item: { count: 1, id: "ae2_gvt:planck_computing_unit" }
+				type: "item"
+			}]
+			x: -33.5d
+			y: -41.5d
+		}
+		{
+			dependencies: ["6A1CE11E2403472E"]
+			id: "04DADBAD382F22EB"
+			tasks: [{
+				id: "2B4F38F4FD54D8D3"
+				item: { count: 1, id: "ae2_gvt:white_hole_energy_cell" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -41.5d
+		}
+		{
+			dependencies: ["460786F9E2A3DD7F"]
+			id: "5BDFE8EF2C0244A3"
+			tasks: [{
+				id: "7E4AE517995F148F"
+				item: { count: 1, id: "ae2_gvt:singular_crafting_unit" }
+				type: "item"
+			}]
+			x: -38.0d
+			y: -40.5d
+		}
+		{
+			dependencies: ["5BDFE8EF2C0244A3"]
+			id: "1E224C0216856DFE"
+			tasks: [{
+				id: "2E7204622A579424"
+				item: { count: 1, id: "ae2_gvt:imaginary_crafting_unit" }
+				type: "item"
+			}]
+			x: -36.5d
+			y: -40.5d
+		}
+		{
+			dependencies: ["1E224C0216856DFE"]
+			id: "7B2AFDCB1A07CED0"
+			tasks: [{
+				id: "53151E3DE02EE0B6"
+				item: { count: 1, id: "ae2_gvt:paradox_crafting_unit" }
+				type: "item"
+			}]
+			x: -35.0d
+			y: -40.5d
+		}
+		{
+			dependencies: ["7B2AFDCB1A07CED0"]
+			id: "1152BD8D8F599A03"
+			tasks: [{
+				id: "0CEE0232A488F577"
+				item: { count: 1, id: "ae2_gvt:planck_crafting_unit" }
+				type: "item"
+			}]
+			x: -33.5d
+			y: -40.5d
+		}
+		{
+			dependencies: ["1152BD8D8F599A03"]
+			id: "03DA3744A337F21C"
+			tasks: [{
+				id: "6227D77F16527078"
+				item: { count: 1, id: "ae2_gvt:black_hole_storage_cell" }
+				type: "item"
+			}]
+			x: -32.0d
+			y: -40.5d
+		}
+		{
+			dependencies: [
+				"3DA7A29DD319713D"
+				"2921069B5EAECB0C"
+			]
+			hide_dependency_lines: true
+			id: "460786F9E2A3DD7F"
+			tasks: [{
+				id: "1C334ADFE5D3C2C1"
+				item: { count: 1, id: "ae2_gvt:blank_unit" }
+				type: "item"
+			}]
+			x: -40.0d
+			y: -41.0d
+		}
+		{
+			dependencies: ["46F45E6CF9F60D3E"]
+			id: "4575AE16F5EF34C8"
+			rewards: [{
+				id: "0E055EE83B370FC7"
+				item: {
+					count: 1
+					id: "alexscaves:slam"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "19C92D8864E1B713"
+				item: { count: 1, id: "ae2_gvt:fusion_controller" }
+				type: "item"
+			}]
+			x: -44.0d
+			y: -37.0d
+		}
+		{
+			dependencies: ["2CAB02FD0495B1E5"]
+			id: "46F45E6CF9F60D3E"
+			rewards: [
+				{
+					count: 18
+					id: "3360135C9044305A"
+					item: {
+						count: 1
+						id: "ae2_gvt:structure_frame"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "482B5CE20150BF7E"
+					item: {
+						count: 1
+						id: "ae2_gvt:containment_glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1D1376725170A126"
+					item: { count: 1, id: "ae2_gvt:containment_glass" }
+					type: "item"
+				}
+				{
+					id: "3ED3BBBCEA04B56D"
+					item: { count: 1, id: "ae2_gvt:gravity_constrainer" }
+					type: "item"
+				}
+				{
+					id: "7EA2458641AB1B66"
+					item: { count: 1, id: "ae2_gvt:structure_frame" }
+					type: "item"
+				}
+			]
+			x: -46.0d
+			y: -37.0d
+		}
+		{
+			dependencies: ["382CCC5928561AD9"]
+			id: "78E81796FAE0B9A6"
+			size: 0.65d
+			tasks: [{
+				id: "74AAB3E0F3E57ED3"
+				item: { count: 1, id: "neoecoprototype:migration_drive_6_9" }
+				type: "item"
+			}]
+			x: -38.35d
+			y: -26.000000000000004d
+		}
+		{
+			dependencies: ["352E307B51A17D61"]
+			id: "39531E1F95FB5066"
+			rewards: [{
+				id: "38A1943EE113CFBB"
+				item: {
+					count: 1
+					id: "ufo:cosmic_string_component_matrix"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7200E62868BD937D"
+				item: { count: 1, id: "ufo:cosmic_string_component_matrix" }
+				type: "item"
+			}]
+			x: -26.0d
+			y: -39.0d
+		}
+		{
+			dependencies: ["39531E1F95FB5066"]
+			id: "27F7AC25D2E1A6C1"
+			tasks: [{
+				id: "4A5771E39DC625A8"
+				item: { count: 1, id: "ufo:infinity_glass_cell" }
+				type: "item"
+			}]
+			x: -28.0d
+			y: -40.5d
+		}
+		{
+			dependencies: ["39531E1F95FB5066"]
+			id: "6CE45234A8D14283"
+			tasks: [{
+				id: "5110D1FA2FD4BC5C"
+				item: { count: 1, id: "ufo:infinity_hdpe_pellet_cell" }
+				type: "item"
+			}]
+			x: -27.0d
+			y: -41.5d
+		}
+		{
+			dependencies: ["39531E1F95FB5066"]
+			id: "17F395AC9F9B8EF1"
+			tasks: [{
+				id: "736429EDCE65D4B7"
+				item: { count: 1, id: "ufo:infinity_polonium_pellet_cell" }
+				type: "item"
+			}]
+			x: -26.0d
+			y: -42.0d
+		}
+		{
+			dependencies: ["39531E1F95FB5066"]
+			id: "38A81CBB3DD763E0"
+			tasks: [{
+				id: "02891F6B62989DF9"
+				item: { count: 1, id: "ufo:infinity_plutonium_pellet_cell" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: -40.5d
+		}
+		{
+			dependencies: ["2D33D047A5C82642"]
+			id: "5854825F026CD9CE"
+			tasks: [{
+				id: "3BC455EAEE63C4A6"
+				item: { count: 1, id: "mekltgt:large_lightning_generator" }
+				type: "item"
+			}]
+			x: -33.0d
+			y: -23.5d
+		}
+		{
+			dependencies: ["74A2BF1CE024A859"]
+			id: "6E08F98CB2838B77"
+			tasks: [{
+				id: "58A33ADDAF3C4BD5"
+				item: { count: 1, id: "avaritia_integration:neutron_collector" }
+				type: "item"
+			}]
+			x: -28.5d
+			y: -27.5d
+		}
+		{
+			dependencies: ["39531E1F95FB5066"]
+			id: "71D7D2ADCEE40AE5"
+			tasks: [{
+				id: "770BA00F3E56ACFF"
+				item: { count: 1, id: "ufo:infinity_sky_stone_cell" }
+				type: "item"
+			}]
+			x: -25.0d
+			y: -41.5d
+		}
+		{
+			dependencies: ["360C97CB5F564ECB"]
+			id: "4A4C1F4E3241753D"
+			tasks: [{
+				id: "711141DC6F7A9D99"
+				item: { count: 1, id: "ae2mm:ae_crafting_core" }
+				type: "item"
+			}]
+			x: -51.5d
+			y: -30.5d
+		}
+		{
+			dependencies: ["6D01FAB77C44E429"]
+			id: "57EF78AA5AB71CC3"
+			rewards: [{
+				count: 9
+				id: "7B762A234C195B56"
+				item: {
+					count: 1
+					id: "entropy_tech:negentropy_yunkuang"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "24BE42890F4FDDAA"
+				item: { count: 1, id: "mmcr:singularity_maker_controller" }
+				type: "item"
+			}]
+			x: -50.0d
+			y: -38.0d
+		}
+		{
+			dependencies: ["61937F02D1076C38"]
+			id: "6D01FAB77C44E429"
+			tasks: [{
+				id: "7D778E3392937DAE"
+				item: { count: 1, id: "ae2_gvt:black_hole_core" }
+				type: "item"
+			}]
+			x: -52.0d
+			y: -38.0d
+		}
+		{
+			dependencies: ["06C2455A573E86DA"]
+			hide_dependency_lines: true
+			id: "2AF1DED12D7E3AE8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "00FBD6EA37EEBE73"
+					table_id: 289709801311354444L
+					type: "loot"
+				}
+				{
+					id: "4D143382216E0C88"
+					item: {
+						count: 1
+						id: "ae2ts:time_storage_cell_4k"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "324115BD5BC0D2A6"
+				item: { count: 1, id: "ae2ts:time_engraver" }
+				type: "item"
+			}]
+			x: -62.0d
+			y: -20.5d
+		}
+		{
+			dependencies: ["2AF1DED12D7E3AE8"]
+			id: "4C78C4DCCFC27485"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1C738F70DD71D042"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [
+				{
+					id: "7CC50EE2E9F4B66A"
+					item: { count: 1, id: "ae2ts:shimmering_support" }
+					type: "item"
+				}
+				{
+					id: "3661A88AA5527893"
+					item: { count: 1, id: "ae2ts:gravitational_lens" }
+					type: "item"
+				}
+			]
+			x: -59.5d
+			y: -20.5d
+		}
+		{
+			dependencies: ["4C78C4DCCFC27485"]
+			id: "3200E8F23F8F018E"
+			rewards: [
+				{
+					id: "5C2FFE0F030895C1"
+					item: {
+						count: 1
+						id: "ae2ts:lux_crystal"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CB17AB931576E5D"
+					table_id: 289709801311354444L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "73E9D4DA06F4358F"
+				item: { count: 1, id: "ae2ts:lux_crystal" }
+				type: "item"
+			}]
+			x: -57.0d
+			y: -20.5d
+		}
+		{
+			dependencies: ["3200E8F23F8F018E"]
+			id: "611AC2A72CB917AB"
+			rewards: [
+				{
+					id: "44025D94E828D47B"
+					item: {
+						count: 1
+						id: "ae2ts:lux_crystal_block"
+					}
+					type: "item"
+				}
+				{
+					id: "2DB3DEF8379EEE3A"
+					item: {
+						count: 1
+						id: "ae2ts:structure_scheduler"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "757FDC37B4986110"
+				item: { count: 1, id: "ae2ts:entropy" }
+				type: "item"
+			}]
+			x: -55.0d
+			y: -20.5d
+		}
+		{
+			dependencies: ["611AC2A72CB917AB"]
+			id: "205898DE09F335AC"
+			rewards: [{
+				id: "1C34F3FA70A85D32"
+				item: {
+					count: 1
+					id: "ae2ts:entropy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4EA0484A12252B39"
+				item: { count: 1, id: "ae2ts:gravity_slingshot" }
+				type: "item"
+			}]
+			x: -53.0d
+			y: -20.5d
+		}
+		{
+			dependencies: ["2AF1DED12D7E3AE8"]
+			id: "3222368BB6E1FFBA"
+			tasks: [{
+				id: "2D742262CF5B27C7"
+				item: { count: 1, id: "ae2ts:me_time_interface" }
+				type: "item"
+			}]
+			x: -60.5d
+			y: -18.5d
+		}
+		{
+			dependencies: ["611AC2A72CB917AB"]
+			id: "45E0B39F22276BF3"
+			tasks: [{
+				id: "3CBE46B48ED1EC36"
+				item: { count: 1, id: "ae2ts:me_catchup_interface" }
+				type: "item"
+			}]
+			x: -54.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["205898DE09F335AC"]
+			id: "73402200423CA07E"
+			tasks: [{
+				id: "5A93CEEA94E44E6C"
+				item: { count: 1, id: "ae2ts:spatial_crystal" }
+				type: "item"
+			}]
+			x: -51.0d
+			y: -20.5d
+		}
+		{
+			dependencies: ["2AF1DED12D7E3AE8"]
+			id: "7E74E2E3C38F4137"
+			tasks: [{
+				id: "7DFB1A64E1DF441A"
+				item: { count: 1, id: "ae2ts:spacetime_assembly_unit" }
+				type: "item"
+			}]
+			x: -60.5d
+			y: -22.5d
+		}
+		{
+			dependencies: [
+				"358F3EFD2C83C28D"
+				"611AC2A72CB917AB"
+			]
+			id: "1F35760AA4536805"
+			tasks: [{
+				id: "1E3EA93B1AA39832"
+				item: { count: 1, id: "ae2ts:spacetime_factory_nucleus" }
+				type: "item"
+			}]
+			x: -52.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["3200E8F23F8F018E"]
+			id: "36ECAE17A2E0250E"
+			rewards: [{
+				id: "0F76BC3C4D74EB93"
+				item: {
+					count: 1
+					id: "ae2ts:time_storage_cell_256k"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E16A10FDD56F390"
+				item: { count: 1, id: "ae2ts:extended_conjugate_pattern_provider" }
+				type: "item"
+			}]
+			x: -56.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["36ECAE17A2E0250E"]
+			id: "358F3EFD2C83C28D"
+			tasks: [{
+				id: "6D1D21DBF7930CF8"
+				item: { count: 1, id: "ae2ts:spacetime_pattern_unit" }
+				type: "item"
+			}]
+			x: -55.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["73402200423CA07E"]
+			id: "2B6E8189DED86BE0"
+			tasks: [{
+				id: "3FF842B5849E06F0"
+				item: { count: 1, id: "ae2ts:time_cube_access_port" }
+				type: "item"
+			}]
+			x: -49.0d
+			y: -20.5d
+		}
+		{
+			dependencies: ["2B6E8189DED86BE0"]
+			id: "2CD2870E38BFACB7"
+			tasks: [{
+				id: "326FB197EA21E9F8"
+				item: { count: 1, id: "ae2ts:spatial_geometry_access_port" }
+				type: "item"
+			}]
+			x: -45.5d
+			y: -20.5d
+		}
+		{
+			dependencies: [
+				"1F35760AA4536805"
+				"50E71E653B647B02"
+			]
+			id: "05DFFEF6AE9A3591"
+			tasks: [{
+				id: "158E14503CDD9AB4"
+				item: { count: 1, id: "ae2ts:geometric_deconstruction_dimension_cube" }
+				type: "item"
+			}]
+			x: -47.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["73402200423CA07E"]
+			id: "57DE1F28AA31C648"
+			tasks: [{
+				id: "4FB2DB67BB2ABD9A"
+				item: { count: 1, id: "ae2ts:hyperspacetime_acceleration_card" }
+				type: "item"
+			}]
+			x: -51.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["57DE1F28AA31C648"]
+			id: "50E71E653B647B02"
+			rewards: [{
+				id: "49D2D212BBB28781"
+				item: {
+					count: 1
+					id: "ae2ts:stellar_pulsation"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E200C2BA73B6835"
+				item: { count: 1, id: "ae2ts:stellar_pulsation" }
+				type: "item"
+			}]
+			x: -49.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["79896BECE615CF2D"]
+			id: "2B5FDC25E151A3B8"
+			tasks: [{
+				id: "37A9F9FA0138DB1E"
+				item: { count: 1, id: "ae2ts:instant_execution_unit" }
+				type: "item"
+			}]
+			x: -42.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["05DFFEF6AE9A3591"]
+			id: "79896BECE615CF2D"
+			tasks: [{
+				id: "30013E2DC434A13F"
+				item: { count: 1, id: "ae2ts:me_surpass_interface" }
+				type: "item"
+			}]
+			x: -44.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["05DFFEF6AE9A3591"]
+			id: "319548DC1A59E1FF"
+			tasks: [{
+				id: "643D92E2F1F23017"
+				item: { count: 1, id: "ae2ts:zhongtian_assembly_unit" }
+				type: "item"
+			}]
+			x: -45.5d
+			y: -18.5d
+		}
+		{
+			dependencies: ["3200E8F23F8F018E"]
+			id: "4CCB75BB80176F2F"
+			rewards: [{
+				count: 32
+				id: "12EB08A7E3F6A580"
+				item: {
+					count: 1
+					id: "ae2ts:smart_optical_fiber"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "0FEA239618464D64"
+				item: { count: 1, id: "ae2ts:optical_fiber" }
+				type: "item"
+			}]
+			x: -56.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["4BB68223A8580A55"]
+			id: "679E4BB7602C7EDE"
+			tasks: [{
+				id: "5CAD29065961D4B0"
+				item: { count: 1, id: "ae2mm:ae_factory_controller" }
+				type: "item"
+			}]
+			x: -34.5d
+			y: -24.0d
+		}
+		{
+			dependencies: ["74A2BF1CE024A859"]
+			id: "6A691AE8BAE2819A"
+			rewards: [{
+				count: 4
+				id: "7095EF77070B1C17"
+				item: {
+					count: 1
+					id: "mekanism_extras:upgrade_stack"
+				}
+				type: "item"
+			}]
+			size: 0.6d
+			tasks: [{
+				id: "3CB73E0568DF12FD"
+				item: { count: 1, id: "mekanism_extras:upgrade_stack" }
+				type: "item"
+			}]
+			x: -28.5d
+			y: -25.2d
+		}
+		{
+			id: "1DFB1061CF3F4653"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1E5333506CECC2A1"
+				item: { count: 1, id: "mmcr:chemical_bond_manipulator_controller" }
+				type: "item"
+			}]
+			x: -41.0d
+			y: -20.0d
 		}
 	]
 }

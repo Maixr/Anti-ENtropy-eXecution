@@ -1,0 +1,166 @@
+# BaruSikoZako 进度显示 / Progress display
+# 本文件仅供手动编辑，局内命令不会修改它；修改后重启服务器生效。
+# Edit this file manually; in-game commands never change it. Restart the server to apply.
+# 时间支持 ms、s、m，或直接写毫秒数 / Time accepts ms, s, m, or a bare millisecond value.
+
+# 配置格式版本
+# Configuration schema version
+schema: 3
+
+# 是否启用进度显示
+# Whether progress display is enabled
+enabled: true
+
+# 进度刷新间隔
+# Display refresh interval
+update-interval: 200ms
+
+# 存储大小单位
+# Storage size units
+size:
+  # binary: KiB / MiB / GiB
+  # decimal: KB / MB / GB
+  unit: binary
+  precision: 2
+
+# 文本模板 / Text templates
+# 占位符会按玩家语言输出已翻译文字，空值会自动省略相邻分隔符。
+# Placeholders render translated text per player; empty values drop the adjacent separator.
+# 过程占位符 / Progress placeholders:
+#   {action}     阶段「执行中」/ translated stage
+#   {percent}    42%
+#   {progress}   1.20 GiB / 2.00 GiB
+#   {progress_simple}  0.20 / 2.00 GiB（与总量同单位 / same unit as total）
+#   {speed}      120.00 MiB/s
+#   {elapsed}    耗时 1m 05s / elapsed 1m 05s
+#   {remaining}  剩余约 30s / ~30s left
+# 原始值占位符不含任何翻译文字 / Raw placeholders contain no translated words:
+#   {action_raw} {percent_raw} {progress_raw} {progress_simple_raw} {speed_raw} {elapsed_raw} {remaining_raw}
+# 结果占位符 / Result placeholders:
+#   {result} {original} {archive} {saved} {entries} {verified} {elapsed}
+#   {result_raw} {original_raw} {archive_raw} {saved_raw} {saved_percent_raw}
+#   {entries_raw} {verified_raw} {elapsed_raw}
+# 备份与校验各自使用独立模板 / Backup and verification use separate templates
+template:
+  backup:
+    bossbar: "{action} {percent} · {progress} {speed} · {elapsed_raw} ~{remaining_raw}"
+    success: "{result} · {original} → {archive} {saved} · {entries} · {verified} · {elapsed}"
+    failure: "{result}"
+    cancelled: "{result}"
+  verify:
+    bossbar: "{action} {percent} · {progress} {speed} · {elapsed_raw} ~{remaining_raw}"
+    success: "{result} · {entries} · {verified} · {elapsed}"
+    failure: "{result}"
+    cancelled: "{result}"
+
+# 备份进度 / Backup progress
+backup:
+  # 主动发起的备份：只对发起者本人显示
+  # Backups started by the viewing player
+  initiated:
+    # bossbar / none
+    display: bossbar
+
+  # 非主动发起的备份：定时备份、其他玩家、控制台及第三方 API
+  # 默认向所有管理员展示进度
+  # Backups not started by the viewing player: scheduled, other players, console, third-party API
+  # Progress is shown to all administrators by default
+  non-initiated:
+    # bossbar / none
+    display: bossbar
+
+    # all / operators / none
+    audience: operators
+
+  # 原版 BossBar 样式
+  # Vanilla BossBar style
+  bossbar:
+    # progress / notched_6 / notched_10 / notched_12 / notched_20
+    style: progress
+
+    # 标题文字颜色，支持 HEX
+    # Title color, HEX supported
+    text-color: "#FFFFFF"
+
+  # 备份过程信息
+  # Backup Progress text
+  progress:
+    show-stage: true
+    show-percentage: true
+    show-processed-size: true
+    show-total-size: true
+    show-speed: true
+    show-elapsed-time: true
+    show-estimated-time: true
+
+  # 任务结束后的结果展示
+  # Completion display
+  completion:
+    enabled: true
+
+    # 结果停留时间
+    # How long the result stays visible
+    duration: 10s
+
+    show-original-size: true
+    show-backup-size: true
+    show-saved-space: true
+    show-saved-percentage: true
+    show-elapsed-time: true
+
+  # 阶段颜色 / Stage colors
+  # white / pink / blue / red / green / yellow / purple
+  colors:
+    preparing: white
+    running: green
+    success: green
+    failure: red
+    uncertain: yellow
+
+# 校验进度
+# Verification progress
+verify:
+  initiated:
+    # bossbar / none
+    display: bossbar
+
+  non-initiated:
+    # bossbar / none
+    display: none
+
+    # all / operators / none
+    audience: all
+
+  bossbar:
+    # progress / notched_6 / notched_10 / notched_12 / notched_20
+    style: progress
+
+    text-color: "#FFFFFF"
+
+  progress:
+    show-stage: true
+    show-percentage: true
+    show-processed-size: true
+    show-total-size: true
+    show-speed: true
+    show-elapsed-time: true
+    show-estimated-time: true
+
+  completion:
+    enabled: true
+    duration: 10s
+
+    show-original-size: true
+    show-backup-size: true
+    show-saved-space: true
+    show-saved-percentage: true
+    show-elapsed-time: true
+
+  # 阶段颜色 / Stage colors
+  # white / pink / blue / red / green / yellow / purple
+  colors:
+    preparing: white
+    running: purple
+    success: green
+    failure: red
+    uncertain: yellow

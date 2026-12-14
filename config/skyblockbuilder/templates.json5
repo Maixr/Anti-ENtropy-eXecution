@@ -14,7 +14,15 @@
   //     "offset": [ 0, 0, 0 ],
   //     "surroundingBlocks": "default"
   // }
-  "mainSpawnIsland": null,
+  "mainSpawnIsland": {
+    "name": "default",
+    "desc": "",
+    "file": "default.nbt",
+    "spawns": "default",
+    "offset": [ 0, 0, 0 ],
+    "surroundingBlocks": "default",
+    "spreads": "default"
+  },
   
   // A list of spreads to place around the nether portal on a team's first nether visit.
   // Requires to_nether.[s]nbt to be configured.

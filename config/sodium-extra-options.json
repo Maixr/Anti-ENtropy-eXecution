@@ -13,7 +13,13 @@
     "rain_splash": true,
     "block_break": true,
     "block_breaking": true,
-    "other": {}
+    "other": {
+      "create:soul_expanding_perimeter": false,
+      "pasterdream:dreamfertiliter_particle": false,
+      "pasterdream:feather_white_particle": false,
+      "pasterdream:terrasword_wave_particle": false,
+      "sophisticatedstorage:terrain_particle": false
+    }
   },
   "detail_settings": {
     "sky": true,

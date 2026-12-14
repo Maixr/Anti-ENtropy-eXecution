@@ -13,17 +13,17 @@
 			order: -1
 			rotation: 0.0d
 			width: 90.0d
-			x: 2.0d
-			y: 8.5d
+			x: 15.5d
+			y: 6.0d
 		}
 		{
 			click_action: "none:"
-			height: 2.0d
+			height: 3.0d
 			id: "4E44CE3B09190152"
 			image: "pasterdream:block/dyedreamcrack"
 			rotation: 0.0d
-			width: 2.0d
-			x: 16.0d
+			width: 3.0d
+			x: 23.5d
 			y: 7.5d
 		}
 		{
@@ -33,7 +33,7 @@
 			image: "anvilcraft:block/celestial_body/white_hole"
 			rotation: 0.0d
 			width: 3.0d
-			x: 1.0d
+			x: 8.5d
 			y: 7.5d
 		}
 		{
@@ -43,7 +43,7 @@
 			image: "ftbquests:block/barrier"
 			rotation: 0.0d
 			width: 1.3d
-			x: 5.0d
+			x: 12.5d
 			y: 7.5d
 		}
 	]
@@ -77,7 +77,7 @@
 				item: { count: 1, id: "laowu:cat_ingot" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: 3.5d
 			y: -1.5d
 		}
 		{
@@ -88,7 +88,7 @@
 				item: { count: 1, id: "laowu:liquid_cat_bucket" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: 5.0d
 			y: -3.5d
 		}
 		{
@@ -99,7 +99,7 @@
 				item: { count: 1, id: "laowu:cat_fur" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: 5.0d
 			y: -6.0d
 		}
 		{
@@ -110,7 +110,7 @@
 				item: { count: 1, id: "laowu:hissing_gas_bucket" }
 				type: "item"
 			}]
-			x: -5.5d
+			x: 2.0d
 			y: -3.5d
 		}
 		{
@@ -130,7 +130,7 @@
 				item: { count: 1, id: "laowu:cat_carrier" }
 				type: "item"
 			}]
-			x: -5.5d
+			x: 2.0d
 			y: -6.0d
 		}
 		{
@@ -149,7 +149,7 @@
 				item: { count: 1, id: "laowu:cat_sheet" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: 5.5d
 			y: 0.5d
 		}
 		{
@@ -168,7 +168,7 @@
 				item: { count: 1, id: "laowu:cat_strip" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: 1.5d
 			y: 0.5d
 		}
 		{
@@ -187,7 +187,7 @@
 				item: { count: 1, id: "laowu:cat_spring" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: 1.5d
 			y: 2.5d
 		}
 		{
@@ -206,7 +206,7 @@
 				item: { count: 1, id: "laowu:cat_gear" }
 				type: "item"
 			}]
-			x: -2.0d
+			x: 5.5d
 			y: 2.5d
 		}
 		{
@@ -215,21 +215,39 @@
 				"782AD054A2E71902"
 			]
 			id: "787936B44419EA83"
-			rewards: [{
-				id: "74DC57AF5D698715"
-				item: {
-					count: 1
-					id: "laowu:cat_component"
+			rewards: [
+				{
+					id: "74DC57AF5D698715"
+					item: {
+						count: 1
+						id: "laowu:cat_component"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "09E889DF5AB3EBE8"
+					item: {
+						count: 1
+						id: "laowu:giant_cat_treat"
+					}
+					type: "item"
+				}
+				{
+					id: "3529D649D8E8C804"
+					item: {
+						count: 1
+						id: "laowu:cat_giant_collar"
+					}
+					type: "item"
+				}
+			]
 			size: 1.4d
 			tasks: [{
 				id: "2882484984E8A1F5"
 				item: { count: 1, id: "laowu:cat_component" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: 3.5d
 			y: 4.5d
 		}
 		{
@@ -261,12 +279,21 @@
 					}
 					type: "item"
 				}
+				{
+					count: 16
+					id: "18E124CA70E791ED"
+					item: {
+						count: 1
+						id: "dreammod:paean_ingot"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				id: "33869A6EE00D25A6"
 				type: "checkmark"
 			}]
-			x: -4.0d
+			x: 3.5d
 			y: 7.5d
 		}
 		{
@@ -287,7 +314,7 @@
 				item: { count: 1, id: "dreammod:paean_ingot" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: 3.5d
 			y: 10.5d
 		}
 		{
@@ -299,7 +326,7 @@
 				item: { count: 1, id: "dreammod:dream_gem" }
 				type: "item"
 			}]
-			x: -5.5d
+			x: 2.0d
 			y: 13.0d
 		}
 		{
@@ -311,7 +338,7 @@
 				item: { count: 1, id: "dreammod:dream_crystal" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: 5.0d
 			y: 13.0d
 		}
 		{
@@ -323,7 +350,7 @@
 				item: { count: 1, id: "dreammod:dream_nodule" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: 5.0d
 			y: 15.5d
 		}
 		{
@@ -335,7 +362,7 @@
 				item: { count: 1, id: "dreammod:raw_dream_nodule" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: 5.0d
 			y: 18.0d
 		}
 		{
@@ -346,7 +373,7 @@
 				item: { count: 1, id: "enderio:vibrant_alloy_ingot" }
 				type: "item"
 			}]
-			x: -10.0d
+			x: -2.5d
 			y: 7.5d
 		}
 		{
@@ -366,7 +393,7 @@
 				item: { count: 1, id: "enderio:energetic_alloy_ingot" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: -5.0d
 			y: 7.5d
 		}
 		{
@@ -377,7 +404,7 @@
 				item: { count: 1, id: "enderio:conductive_alloy_ingot" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -7.5d
 			y: 7.5d
 		}
 		{
@@ -394,7 +421,7 @@
 				item: { count: 1, id: "enderio:alloy_smelter" }
 				type: "item"
 			}]
-			x: -17.5d
+			x: -10.0d
 			y: 7.5d
 		}
 		{
@@ -407,7 +434,7 @@
 				item: { count: 1, id: "enderio:grains_of_infinity" }
 				type: "item"
 			}]
-			x: -20.0d
+			x: -12.5d
 			y: 7.5d
 		}
 		{
@@ -424,7 +451,7 @@
 				item: { count: 1, id: "enderio:basic_capacitor" }
 				type: "item"
 			}]
-			x: -20.0d
+			x: -12.5d
 			y: 3.5d
 		}
 		{
@@ -443,7 +470,7 @@
 				item: { count: 1, id: "enderio:double_layer_capacitor" }
 				type: "item"
 			}]
-			x: -17.5d
+			x: -10.0d
 			y: 1.5d
 		}
 		{
@@ -454,7 +481,7 @@
 				item: { count: 1, id: "enderio_evolution:crude_steel_ingot" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -7.5d
 			y: 9.5d
 		}
 		{
@@ -465,7 +492,7 @@
 				item: { count: 1, id: "enderio_evolution:construction_alloy_ingot" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: -5.0d
 			y: 11.5d
 		}
 		{
@@ -482,7 +509,7 @@
 				item: { count: 1, id: "enderio_evolution:basic_alloy_smelter" }
 				type: "item"
 			}]
-			x: -10.0d
+			x: -2.5d
 			y: 11.5d
 		}
 		{
@@ -493,7 +520,7 @@
 				item: { count: 1, id: "enderio:sag_mill" }
 				type: "item"
 			}]
-			x: -17.5d
+			x: -10.0d
 			y: 9.5d
 		}
 		{
@@ -507,7 +534,7 @@
 				item: { count: 1, id: "enderio_evolution:basic_sag_mill" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -7.5d
 			y: 11.5d
 		}
 		{
@@ -518,7 +545,7 @@
 				item: { count: 1, id: "enderio:pulsating_alloy_ingot" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -7.5d
 			y: 5.5d
 		}
 		{
@@ -529,7 +556,7 @@
 				item: { count: 1, id: "enderio:pulsating_crystal" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: -5.0d
 			y: 5.5d
 		}
 		{
@@ -540,7 +567,7 @@
 				item: { count: 1, id: "enderio:pulsating_powder" }
 				type: "item"
 			}]
-			x: -10.0d
+			x: -2.5d
 			y: 5.5d
 		}
 		{
@@ -551,7 +578,7 @@
 				item: { count: 1, id: "enderio_evolution:energetic_silver_ingot" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -7.5d
 			y: 3.5d
 		}
 		{
@@ -562,7 +589,7 @@
 				item: { count: 1, id: "enderio_evolution:vivid_alloy_ingot" }
 				type: "item"
 			}]
-			x: -10.0d
+			x: -2.5d
 			y: 3.5d
 		}
 		{
@@ -575,22 +602,32 @@
 			dependency_requirement: "one_completed"
 			id: "65996FB48594061F"
 			min_required_dependencies: 2
-			rewards: [{
-				count: 8
-				id: "3485FDB161B46AF0"
-				item: {
-					count: 1
-					id: "enderio_evolution:crystalline_alloy_ingot"
+			rewards: [
+				{
+					count: 8
+					id: "3485FDB161B46AF0"
+					item: {
+						count: 1
+						id: "enderio_evolution:crystalline_alloy_ingot"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "6670C18FB10D0C1D"
+					item: {
+						count: 1
+						id: "dreammod:dream_disc_07"
+					}
+					type: "item"
+				}
+			]
 			size: 1.4d
 			tasks: [{
 				id: "1E8655688C8D0451"
 				item: { count: 1, id: "enderio_evolution:crystalline_alloy_ingot" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: 0.5d
 			y: 7.5d
 		}
 		{
@@ -607,7 +644,7 @@
 				item: { count: 1, id: "enderio:octadic_capacitor" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -7.5d
 			y: -1.5d
 		}
 		{
@@ -624,7 +661,7 @@
 				item: { count: 1, id: "enderio_evolution:capacitor_crystalline" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: -5.0d
 			y: -1.5d
 		}
 		{
@@ -677,7 +714,7 @@
 				item: { count: 1, id: "minecraft:netherite_ingot" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: 6.0d
 			y: 7.5d
 		}
 		{
@@ -696,7 +733,7 @@
 				item: { count: 1, id: "ae2cs:purified_nether_quartz_crystal" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: 5.0d
 			y: 10.0d
 		}
 		{
@@ -705,14 +742,34 @@
 				"7437610244B43978"
 			]
 			id: "2E5775B678F9F0E7"
-			rewards: [{
-				id: "70FBF4E388B00565"
-				item: {
-					count: 1
-					id: "createmoremachines:netherite_alloy"
+			rewards: [
+				{
+					id: "70FBF4E388B00565"
+					item: {
+						count: 1
+						id: "createmoremachines:netherite_alloy"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 16
+					id: "65B506B4AD32CCE3"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3E4203F8749A4174"
+					item: {
+						count: 1
+						id: "createmoremachines:netherite_steam_engine"
+					}
+					type: "item"
+				}
+			]
 			shape: "octagon"
 			size: 2.0d
 			tasks: [
@@ -727,7 +784,7 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
+			x: 8.5d
 			y: 7.5d
 		}
 		{
@@ -788,7 +845,7 @@
 					type: "item"
 				}
 			]
-			x: -12.5d
+			x: -5.0d
 			y: 9.5d
 		}
 		{
@@ -799,7 +856,7 @@
 				item: { count: 1, id: "createmoremachines:netherite_deployer" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 7.5d
 			y: 5.0d
 		}
 		{
@@ -810,7 +867,7 @@
 				item: { count: 1, id: "createmoremachines:netherite_mechanical_press" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 8.5d
 			y: 5.0d
 		}
 		{
@@ -821,7 +878,7 @@
 				item: { count: 1, id: "createmoremachines:netherite_mechanical_mixer" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 9.5d
 			y: 5.0d
 		}
 		{
@@ -849,7 +906,7 @@
 				item: { count: 1, id: "entropy_tech:simple_controller" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 12.5d
 			y: 7.5d
 		}
 		{
@@ -866,7 +923,7 @@
 				item: { count: 1, id: "dreammod:dream_bucket" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 15.0d
 			y: 3.5d
 		}
 		{
@@ -883,17 +940,19 @@
 				item: { count: 1, id: "dreammod:bottled_dream" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 13.5d
 			y: 3.5d
 		}
 		{
+			dependencies: ["2E5775B678F9F0E7"]
+			hide_dependency_lines: true
 			id: "72C96C3EF8E8D07D"
 			tasks: [{
 				id: "30713687AAD23A5C"
 				item: { count: 1, id: "pasterdream:dyedream_dust_piece" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 12.0d
 			y: 3.5d
 		}
 		{
@@ -910,7 +969,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_green_crystal_matrix" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 16.0d
 			y: 7.5d
 		}
 		{
@@ -927,7 +986,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_green_aluminum_casing" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 18.0d
 			y: 7.5d
 		}
 		{
@@ -1088,8 +1147,6 @@
 									{ }
 								]
 							}
-							"data_energistics:processing_pattern_matching": { }
-							"data_energistics:processing_pattern_recipe_type": "minecraft:crafting"
 							"minecraft:custom_name": "\"满级F1假合成\""
 						}
 						count: 1
@@ -1109,7 +1166,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_crafting_system" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 19.5d
 			y: 5.5d
 		}
 		{
@@ -1266,8 +1323,6 @@
 									{ }
 								]
 							}
-							"data_energistics:processing_pattern_matching": { }
-							"data_energistics:processing_pattern_recipe_type": "minecraft:crafting"
 							"minecraft:custom_name": "\"满级C1假合成\""
 						}
 						count: 1
@@ -1287,7 +1342,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_computation_system" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 19.5d
 			y: 7.5d
 		}
 		{
@@ -1436,19 +1491,12 @@
 									{ }
 								]
 							}
-							"data_energistics:processing_pattern_matching": { }
 							"minecraft:custom_name": "\"满级L1假合成\""
 						}
 						count: 1
 						id: "ae2:processing_pattern"
 					}
 					type: "item"
-				}
-				{
-					exclude_from_claim_all: true
-					id: "6BBDFD4ABE0256FF"
-					table_id: 289709801311354444L
-					type: "all_table"
 				}
 				{
 					count: 30
@@ -1459,33 +1507,49 @@
 					}
 					type: "item"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7444A2EA0BEF6437"
+					table_id: 289709801311354444L
+					type: "loot"
+				}
 			]
 			tasks: [{
 				id: "3FA769B3728F0279"
 				item: { count: 1, id: "neoecoprototype:simplify_storage_controller" }
 				type: "item"
 			}]
-			x: 12.0d
+			x: 19.5d
 			y: 9.5d
 		}
 		{
 			dependencies: ["5CD1657406A5022A"]
 			id: "1F3816905A40C068"
-			rewards: [{
-				count: 16
-				id: "558009A33B2BF450"
-				item: {
-					count: 1
-					id: "neoecoprototype:pigmee_storage_cell"
+			rewards: [
+				{
+					count: 16
+					id: "558009A33B2BF450"
+					item: {
+						count: 1
+						id: "neoecoprototype:pigmee_storage_cell"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "12330D62F656AAFF"
+					item: {
+						count: 1
+						id: "cookingforblockheads:no_filter_edition"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "7D3CE2139F7A2B5C"
 				item: { count: 1, id: "neoecoprototype:pigmee_storage_matrix_housing" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 21.0d
 			y: 9.0d
 		}
 		{
@@ -1504,7 +1568,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_item_storage_matrix_housing" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 21.0d
 			y: 10.0d
 		}
 		{
@@ -1523,7 +1587,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_computation_cell_1m" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 21.0d
 			y: 7.5d
 		}
 		{
@@ -1540,7 +1604,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_stonecutting_assembler" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 21.0d
 			y: 5.5d
 		}
 		{
@@ -1554,7 +1618,7 @@
 			id: "7DD89BF73FAC67F5"
 			rewards: [
 				{
-					count: 24
+					count: 4
 					id: "61338A608C1FE645"
 					item: {
 						count: 1
@@ -1582,13 +1646,13 @@
 				}
 			]
 			shape: "circle"
-			size: 1.6d
+			size: 2.0d
 			tasks: [{
 				id: "6AF0E07F924E5A6A"
 				item: { count: 1, id: "ae2:controller" }
 				type: "item"
 			}]
-			x: 16.0d
+			x: 23.5d
 			y: 7.5d
 		}
 		{
@@ -1626,8 +1690,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 4.0d
+			x: 26.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["586A205544BED046"]
@@ -1663,8 +1727,8 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
-			y: 4.0d
+			x: 28.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["2E5775B678F9F0E7"]
@@ -1683,7 +1747,7 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
+			x: 14.0d
 			y: 12.0d
 		}
 		{
@@ -1700,7 +1764,7 @@
 				item: { count: 1, id: "appflux:induction_card" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 13.0d
 			y: 10.5d
 		}
 		{
@@ -1717,7 +1781,7 @@
 				item: { count: 1, id: "ae2:energy_card" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 15.5d
 			y: 12.5d
 		}
 		{
@@ -1734,7 +1798,7 @@
 				item: { count: 1, id: "ae2:equal_distribution_card" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 12.5d
 			y: 11.5d
 		}
 		{
@@ -1751,7 +1815,7 @@
 				item: { count: 1, id: "ae2:speed_card" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 15.0d
 			y: 10.5d
 		}
 		{
@@ -1768,7 +1832,7 @@
 				item: { count: 1, id: "ae2cs:crystal_growth_card" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 15.5d
 			y: 11.5d
 		}
 		{
@@ -1785,7 +1849,7 @@
 				item: { count: 1, id: "insaneae:overclock_card" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 14.0d
 			y: 13.5d
 		}
 		{
@@ -1802,7 +1866,7 @@
 				item: { count: 1, id: "ae2_overclocked:capacity_card" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 15.0d
 			y: 13.5d
 		}
 		{
@@ -1819,7 +1883,7 @@
 				item: { count: 1, id: "ae2_overclocked:parallel_card" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 12.5d
 			y: 12.5d
 		}
 		{
@@ -1836,7 +1900,7 @@
 				item: { count: 1, id: "insaneae:turbo_card" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 13.0d
 			y: 13.5d
 		}
 		{
@@ -1889,7 +1953,7 @@
 				item: { count: 1, id: "ae2:cell_component_64k" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 17.5d
 			y: 1.5d
 		}
 		{
@@ -1906,7 +1970,7 @@
 				item: { count: 1, id: "ae2:cell_component_256k" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 19.0d
 			y: 1.5d
 		}
 		{
@@ -1924,7 +1988,7 @@
 				item: { count: 1, id: "ae2:cell_component_16k" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 16.0d
 			y: 1.5d
 		}
 		{
@@ -1941,7 +2005,7 @@
 				item: { count: 1, id: "extendedae:infinity_cobblestone_cell" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 21.5d
 			y: 2.0d
 		}
 		{
@@ -1958,7 +2022,7 @@
 				item: { count: 1, id: "extendedae:infinity_water_cell" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 21.5d
 			y: 1.0d
 		}
 		{
@@ -1975,7 +2039,7 @@
 				item: { count: 1, id: "neoecoprototype:simplify_storage_component_1m" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 20.5d
 			y: 1.5d
 		}
 		{
@@ -1986,7 +2050,7 @@
 				item: { count: 1, id: "entropy_tech:flawed_drive" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 17.5d
 			y: 5.5d
 		}
 		{
@@ -2003,7 +2067,7 @@
 				item: { count: 1, id: "ae2:16k_crafting_storage" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 16.0d
 			y: -1.5d
 		}
 		{
@@ -2020,7 +2084,7 @@
 				item: { count: 1, id: "ae2:64k_crafting_storage" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 17.5d
 			y: -1.5d
 		}
 		{
@@ -2037,7 +2101,7 @@
 				item: { count: 1, id: "ae2:256k_crafting_storage" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 19.0d
 			y: -1.5d
 		}
 		{
@@ -2054,7 +2118,7 @@
 				item: { count: 1, id: "extendedae_plus:16x_crafting_accelerator" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 16.0d
 			y: -3.0d
 		}
 		{
@@ -2071,7 +2135,7 @@
 				item: { count: 1, id: "extendedae_plus:64x_crafting_accelerator" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 17.5d
 			y: -3.0d
 		}
 		{
@@ -2088,7 +2152,7 @@
 				item: { count: 1, id: "extendedae_plus:256x_crafting_accelerator" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 19.0d
 			y: -3.0d
 		}
 		{
@@ -2105,7 +2169,7 @@
 				item: { count: 1, id: "bigger_ae2:16_core_crafting_accelerator" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 16.0d
 			y: 0.0d
 		}
 		{
@@ -2122,7 +2186,7 @@
 				item: { count: 1, id: "bigger_ae2:64_core_crafting_accelerator" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 17.5d
 			y: 0.0d
 		}
 		{
@@ -2139,7 +2203,7 @@
 				item: { count: 1, id: "bigger_ae2:256_core_crafting_accelerator" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 19.0d
 			y: 0.0d
 		}
 		{
@@ -2162,7 +2226,7 @@
 				item: { count: 1, id: "anvilcraft:induction_light" }
 				type: "item"
 			}]
-			x: -15.0d
+			x: -7.5d
 			y: 1.5d
 		}
 		{
@@ -2181,7 +2245,7 @@
 				item: { count: 1, id: "anvilcraft:charge_collector" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: -5.0d
 			y: 1.5d
 		}
 		{
@@ -2198,7 +2262,7 @@
 				item: { count: 1, id: "anvilcraft:fe_collector" }
 				type: "item"
 			}]
-			x: -10.0d
+			x: -2.5d
 			y: 1.5d
 		}
 		{
@@ -2212,7 +2276,7 @@
 				item: { count: 1, id: "entropy_tech:simple_drive" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 19.0d
 			y: 3.5d
 		}
 		{
@@ -2233,7 +2297,7 @@
 				item: { count: 1, id: "minecraft:glowstone_dust" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 11.0d
 			y: 5.0d
 		}
 		{
@@ -2263,7 +2327,7 @@
 				item: { count: 1, id: "createmoremachines:netherite_crushing_wheel" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 8.5d
 			y: 10.0d
 		}
 		{
@@ -2282,7 +2346,7 @@
 				item: { count: 1, id: "betternether:cincinnasite_ingot" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: 7.0d
 			y: 10.0d
 		}
 		{
@@ -2290,28 +2354,42 @@
 			id: "5DD29055A50589DE"
 			shape: "gear"
 			tasks: [{
-				id: "659EA129F14A0EBC"
-				item: { count: 1, id: "mekanicalcreate:advanced_mekanical_factory" }
+				id: "0B2BC5562CB0511A"
+				item: { count: 1, id: "aenx_mekanical_create:elite_mekanical_factory" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 10.0d
 			y: 10.0d
 		}
 		{
 			dependencies: ["2B60D45BAA522A12"]
 			id: "0C96D927D923F931"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "45A1F455F3C2C4EE"
-				table_id: 289709801311354444L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "45A1F455F3C2C4EE"
+					table_id: 289709801311354444L
+					type: "loot"
+				}
+				{
+					id: "0CA54483B273665A"
+					item: {
+						components: {
+							"ftbquests:missing_item": "data_energistics:data_carrier"
+							"minecraft:custom_name": "\"棍母\""
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "6C8ED01997ACC5E4"
 				item: { count: 1, id: "appliedhistory:dormant_me_logger" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: 14.5d
 			y: 0.0d
 		}
 		{
@@ -2331,7 +2409,7 @@
 				item: { count: 1, id: "mwgr:lava_generator" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: 5.0d
 			y: 5.5d
 		}
 		{
@@ -2342,7 +2420,7 @@
 				item: { count: 1, id: "appgen:flux_generator_16k" }
 				type: "item"
 			}]
-			x: 8.5d
+			x: 16.0d
 			y: -4.5d
 		}
 		{
@@ -2353,7 +2431,7 @@
 				item: { count: 1, id: "appgen:flux_generator_64k" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 17.5d
 			y: -4.5d
 		}
 		{
@@ -2364,7 +2442,7 @@
 				item: { count: 1, id: "appgen:flux_generator_256k" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 19.0d
 			y: -4.5d
 		}
 		{
@@ -2375,7 +2453,7 @@
 				item: { count: 1, id: "appgen:flux_generator_1k" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: 14.5d
 			y: -4.5d
 		}
 		{
@@ -2395,7 +2473,7 @@
 				item: { count: 1, id: "cobblegengalore:block_gen_iron" }
 				type: "item"
 			}]
-			x: -12.5d
+			x: -5.0d
 			y: 14.0d
 		}
 		{
@@ -2406,27 +2484,38 @@
 				item: { count: 1, id: "cobblegengalore:block_gen_gold" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: 0.5d
 			y: 10.0d
 		}
 		{
 			dependencies: ["3494912CE8413BDA"]
 			id: "27275EE9C2BAE9DF"
-			rewards: [{
-				count: 8
-				id: "68B74FF7336F17EC"
-				item: {
-					count: 1
-					id: "create:steam_engine"
+			rewards: [
+				{
+					count: 16
+					id: "468D706138E5B79E"
+					item: {
+						count: 1
+						id: "create:blaze_cake"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					count: 8
+					id: "1205E720189AEF2D"
+					item: {
+						count: 1
+						id: "createmoremachines:brass_steam_engine"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "339A03403D5A2236"
 				item: { count: 1, id: "create:steam_engine" }
 				type: "item"
 			}]
-			x: -10.0d
+			x: -2.5d
 			y: 9.5d
 		}
 		{
@@ -2450,8 +2539,380 @@
 				id: "099FD649E1BE7EA8"
 				type: "checkmark"
 			}]
-			x: 11.5d
+			x: 19.0d
 			y: -5.0d
+		}
+		{
+			dependencies: ["713BBFA65B8D6A62"]
+			id: "432FFD6536DDE342"
+			rewards: [{
+				id: "19EF9D7000EF5C79"
+				item: {
+					count: 1
+					id: "ae2cs:resonating_circuit_etcher_factory"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "123304591FB594FA"
+				item: { count: 1, id: "neoecoprototype:simplify_sky_stone_dust_cell" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2E5775B678F9F0E7"]
+			hide_dependency_lines: true
+			id: "72470F8E36EBAE60"
+			rewards: [{
+				count: 9
+				id: "7E3E6170A79CA99C"
+				item: {
+					count: 1
+					id: "pneumaticcraft:ingot_iron_compressed"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "569A6726D079FA0C"
+				item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["72470F8E36EBAE60"]
+			id: "1496C60A2BEFA3DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64A7790E57D55C83"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3445CF71A1FF77D0"
+				item: { count: 1, id: "pneumaticcraft:air_compressor" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["1496C60A2BEFA3DA"]
+			id: "0EA619CB80FDA7AB"
+			rewards: [
+				{
+					count: 8
+					id: "6EA0A1CA2421A053"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_chamber_wall"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "405C15AF65081E69"
+					table_id: 289709801311354444L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "52B8AE4BA1A23C26"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_wall" }
+					type: "item"
+				}
+				{
+					id: "055AB9B2998A6E8F"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_interface" }
+					type: "item"
+				}
+				{
+					id: "5860A2D77C756AC8"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_glass" }
+					type: "item"
+				}
+				{
+					id: "69EDC380CD6942F8"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_valve" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["0EA619CB80FDA7AB"]
+			id: "38298125BED882AD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0802ED405C34C873"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6A020C469AD4FCF9"
+				item: { count: 1, id: "pneumaticcraft:etching_tank" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["38298125BED882AD"]
+			id: "6B6980E1A807DBEF"
+			rewards: [
+				{
+					count: 5
+					id: "7E110EECD24C2678"
+					item: {
+						count: 1
+						id: "pneumaticcraft:printed_circuit_board"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0CA7EA34A2A82730"
+					table_id: 289709801311354444L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "318CCF0A273BB879"
+					item: { count: 1, id: "pneumaticcraft:printed_circuit_board" }
+					type: "item"
+				}
+				{
+					id: "35F690AF14800BAF"
+					item: { count: 1, id: "pneumaticcraft:assembly_controller" }
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["44A20D70E02FAB12"]
+			id: "55F49CA8B85C3458"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42EC5EB558500E53"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "610D37771A94E514"
+					item: { count: 1, id: "extendedae:machine_frame" }
+					type: "item"
+				}
+				{
+					id: "3479C5CF42FF68CD"
+					item: { count: 1, id: "extendedae:crystal_assembler" }
+					type: "item"
+				}
+			]
+			x: 8.5d
+			y: 12.0d
+		}
+		{
+			id: "44A20D70E02FAB12"
+			rewards: [
+				{
+					count: 4
+					id: "7B136AC3D78DF7CD"
+					item: {
+						count: 1
+						id: "extendedae:entro_seed"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "51E0B31128C1D626"
+					item: {
+						count: 1
+						id: "extendedae:concurrent_processor_print"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2DCD5D7427D97EE3"
+					item: { count: 1, id: "extendedae:entro_seed" }
+					type: "item"
+				}
+				{
+					id: "28500A48EA1AEEA7"
+					item: { count: 1, id: "extendedae:entro_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["55F49CA8B85C3458"]
+			id: "708A834415B13BD2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4F6DD7B91832D157"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "5E5E73165338D25C"
+				item: { count: 1, id: "extendedae:circuit_cutter" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7DD89BF73FAC67F5"]
+			id: "3258287FB8BE0560"
+			rewards: [{
+				id: "4FBE467D2D83D5D2"
+				item: {
+					count: 1
+					id: "minecraft:bedrock"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5E7C3222AF401761"
+				item: { count: 1, id: "ae2mm:ae_adaptive_compact_factory" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3258287FB8BE0560"]
+			id: "4E6CB752B9357C6A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18925459B4EF934A"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "1BA05CEDB254369C"
+				item: { components: { "minecraft:block_state": { rod: "false" } }, count: 1, id: "ae2mm:ae_world_interaction_machine" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3258287FB8BE0560"]
+			id: "1E7CA3E0B5EE894A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A1AECCA83B2DA60"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			size: 0.6d
+			tasks: [{
+				id: "718EE8476DFF2B37"
+				item: { count: 1, id: "ae2mm:ae_flawed_fake" }
+				type: "item"
+			}]
+			x: 26.7d
+			y: 10.799999999999999d
+		}
+		{
+			dependencies: ["1E7CA3E0B5EE894A"]
+			id: "012B225558D23B6D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "191F257CE5F50AF6"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			size: 0.6d
+			tasks: [{
+				id: "495FAE3613B0EB82"
+				item: { count: 1, id: "ae2mm:ae_perfect_fake" }
+				type: "item"
+			}]
+			x: 27.3d
+			y: 10.799999999999999d
+		}
+		{
+			dependencies: ["012B225558D23B6D"]
+			id: "64E3C769562E1E13"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C619AE8AFA9E42C"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			size: 0.6d
+			tasks: [{
+				id: "232366065BA14593"
+				item: { count: 1, id: "ae2mm:ae_real" }
+				type: "item"
+			}]
+			x: 27.9d
+			y: 10.799999999999999d
+		}
+		{
+			dependencies: ["2E5775B678F9F0E7"]
+			id: "3F080B193CF58794"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "23FC1279DAFFB109"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7EA93BD94E4CD687"
+				item: { count: 1, id: "mmcr:nether_well_controller" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7DD89BF73FAC67F5"]
+			id: "1A2427409F7204E3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0E594CD9F28ED449"
+					table_id: 289709801311354444L
+					type: "choice"
+				}
+				{
+					id: "417F23C75A1EAF42"
+					item: {
+						count: 1
+						id: "dreammod:dream_disc_05"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "0CB028A9250B3AB3"
+				item: { count: 1, id: "mmcr:anti_entropy_ide_controller" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 7.5d
 		}
 	]
 }

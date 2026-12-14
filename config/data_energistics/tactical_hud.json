@@ -1,0 +1,153 @@
+{
+  "appearance": {
+    "modules": {
+      "compass": {
+        "text_color": -854281,
+        "border_color": -11018053,
+        "border_width": 1,
+        "relation_colors": false,
+        "x": 0.5,
+        "y": 0.055,
+        "scale": 1.0,
+        "background": 0
+      },
+      "weapons": {
+        "text_color": -13355704,
+        "border_color": -11018053,
+        "border_width": 1,
+        "relation_colors": false,
+        "x": 0.015,
+        "y": 0.65,
+        "scale": 1.0,
+        "background": 1720975326
+      },
+      "network": {
+        "text_color": -13355704,
+        "border_color": -11018053,
+        "border_width": 1,
+        "relation_colors": false,
+        "x": 0.015,
+        "y": 0.14,
+        "scale": 1.0,
+        "background": 1720975326
+      },
+      "targets": {
+        "text_color": -13355704,
+        "border_color": -855310,
+        "border_width": 1,
+        "relation_colors": true,
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 1.0,
+        "background": -1341120986
+      },
+      "guides": {
+        "text_color": -13355704,
+        "border_color": -855310,
+        "border_width": 1,
+        "relation_colors": false,
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 1.0,
+        "background": -1327242262
+      },
+      "ores": {
+        "text_color": -13355704,
+        "border_color": -855310,
+        "border_width": 1,
+        "relation_colors": false,
+        "x": 0.5,
+        "y": 0.55,
+        "scale": 1.0,
+        "background": 1620746164
+      }
+    },
+    "widgets": {
+      "left_weapons": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.015,
+        "y": 0.5,
+        "scale": 1.0
+      },
+      "right_weapons": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.985,
+        "y": 0.5,
+        "scale": 1.0
+      },
+      "real_time": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.38,
+        "y": 0.012,
+        "scale": 1.0
+      },
+      "game_time": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.5,
+        "y": 0.012,
+        "scale": 1.0
+      },
+      "session_time": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.62,
+        "y": 0.012,
+        "scale": 1.0
+      },
+      "connection": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.015,
+        "y": 0.075,
+        "scale": 1.0
+      },
+      "energy": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.015,
+        "y": 0.11,
+        "scale": 1.0
+      },
+      "flow": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.015,
+        "y": 0.145,
+        "scale": 1.0
+      },
+      "coordinates": {
+        "text_color": -854281,
+        "line_color": -11018053,
+        "line_width": 1,
+        "x": 0.5,
+        "y": 0.155,
+        "scale": 1.0
+      }
+    }
+  },
+  "playtime": {
+    "elapsedMillis": {
+      "sha256:2fb686bf1acf3978c2507cf731a5c71b965a92da99c5cefcf45322e81d22086f": 2602160,
+      "sha256:c0a88cefb93382cfe9dfe7f8cc47e0ee42cbdad5f3b0fb861d1a1f4f0990c56f": 25779094,
+      "sha256:4164a055314f6a3780fb205834e6a46da396cc1d727c0ee1b20cf6b2db0bfc87": 3596261,
+      "sha256:edfc0d14f8b30a45dba00a5bcca8979d0b1f71ffc6525a7cc727c4c82cec20c1": 4532635,
+      "sha256:a399e50034d2b0e5044e7907f83921f0413fe6b325f4c75b3303f1bbbfbdacf4": 37574314,
+      "sha256:1ca48d92607357e0e0c427f7f81111e63211af20d105cc14085b533053289441": 328759,
+      "sha256:9de0703b0d0beaae5a2ee1a108e6fb8fd0f14eff6256e316947a367253daa083": 635286,
+      "sha256:90e3b36e3bc86ad72e63f420bd60a1b5bb2bbe6111acac1ac5fa4b9e73c1faf6": 8963525,
+      "sha256:db0dc0fdff0102d79290e9d5034792aaa292f2f0f182637df164195cca1ba21b": 48596251
+    }
+  }
+}

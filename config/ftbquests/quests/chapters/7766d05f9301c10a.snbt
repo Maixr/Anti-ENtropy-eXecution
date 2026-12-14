@@ -34,6 +34,14 @@
 				id: "pasterdream:dyedream_crack"
 			}
 			id: "3C937063C1DB8490"
+			rewards: [{
+				id: "07BD6996D95CE318"
+				item: {
+					count: 1
+					id: "pasterdream:dyedream_world_disc"
+				}
+				type: "item"
+			}]
 			tasks: [{
 				dimension: "pasterdream:dyedream_world"
 				id: "12A85F5ED5DD8D64"
@@ -698,6 +706,29 @@
 			icon_scale: 2.0d
 			id: "39BC3E25E3B01F94"
 			min_width: 2
+			rewards: [
+				{
+					id: "30FEB6C58EEE29C7"
+					item: {
+						count: 1
+						id: "entropy_tech:finale_yunkuang"
+					}
+					type: "item"
+				}
+				{
+					id: "2E6C301949ACEC20"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								mode: { }
+							}
+						}
+						count: 1
+						id: "avaritia_expand:neutron_pickaxe"
+					}
+					type: "item"
+				}
+			]
 			shape: "none"
 			tasks: [{
 				dimension: "minecraft:the_end"
@@ -886,8 +917,6 @@
 								{ }
 							]
 						}
-						"data_energistics:processing_pattern_matching": { }
-						"data_energistics:processing_pattern_recipe_type": "minecraft:crafting"
 						"minecraft:custom_name": "\"12重眼撕裂末地\""
 					}
 					count: 1

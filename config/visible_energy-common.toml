@@ -1,5 +1,55 @@
 [scanning]
-	#Radius in blocks to scan for Flux devices
+	#Radius in blocks scanned around a player holding the Visible Energy item
 	# Default: 64
 	# Range: 5 ~ 256
 	scanRadius = 64
+	#Ticks between two scans of the bound network (20 ticks = 1 second)
+	# Default: 20
+	# Range: 5 ~ 200
+	refreshTicks = 20
+	#Seconds a highlight stays on screen after the last scan reached the client
+	# Default: 30
+	# Range: 5 ~ 600
+	displayDuration = 30
+
+[display]
+	#Maximum label width in font pixels before the text is shortened
+	# Default: 96
+	# Range: 40 ~ 240
+	maxLabelWidth = 96
+	#Output devices at or above this share of the network output are shown in red
+	# Default: 50
+	# Range: 0 ~ 100
+	outputHighlightThreshold = 50
+	#Outline thickness for devices that are linked and moving energy
+	# Default: 0.012
+	# Range: 0.001 ~ 0.05
+	currentOutlineThickness = 0.012
+	#Outline thickness for devices that are idle or disconnected
+	# Default: 0.008
+	# Range: 0.001 ~ 0.05
+	otherOutlineThickness = 0.008
+
+[smoothing]
+	#EMA smoothing factor for the energy share shown on labels (0 = none, 1 = instant)
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	smoothing = 0.4
+	#Minimum share change, in percent, accepted between two scans
+	# Default: 3
+	# Range: 0 ~ 100
+	thresholdPercent = 3
+	#Consecutive missed scans before a device is dropped from the highlight
+	# Default: 3
+	# Range: 1 ~ 10
+	maxMissedScans = 3
+
+[diagnostics]
+	#Enable end-to-end scan, load-state, packet, and client diagnostic logs
+	enabled = false
+	#Include one diagnostic line for every device in each sampled scan
+	deviceDetails = true
+	#Minimum ticks between sampled scan diagnostic reports
+	# Default: 100
+	# Range: 1 ~ 1200
+	logIntervalTicks = 100

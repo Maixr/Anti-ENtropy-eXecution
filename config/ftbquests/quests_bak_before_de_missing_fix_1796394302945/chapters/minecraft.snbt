@@ -1,0 +1,392 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "minecraft"
+	group: ""
+	id: "12D7F0C042448649"
+	images: [
+		{
+			height: 1.0d
+			id: "613D4DF48A7F0DDF"
+			image: "pasterdream:block/firefly_nest_grass"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			id: "58373A8EF644A0AF"
+			image: "minecraft:block/seagrass"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "71D9147AD6A2C880"
+			image: "pasterdream:block/dyedream_seagrass"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			id: "11D04A249624D59D"
+			image: "minecraft:block/soul_campfire_fire"
+			rotation: 0.0d
+			width: 1.0d
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 51.0d
+			id: "6970080563A4C2D1"
+			image: "maixr:textures/gui/antientropy_bg.png"
+			order: -1
+			rotation: 0.0d
+			width: 90.0d
+			x: -3.0d
+			y: -1.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["12C455F5424C83B0"]
+			id: "1517D9937C04A27D"
+			rewards: [
+				{
+					id: "7B12D039ACA9FC52"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:efficiency": 5
+									"minecraft:fortune": 3
+									"minecraft:unbreaking": 3
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:diamond_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1874963862702C5E"
+					item: {
+						count: 1
+						id: "minecraft:jungle_sapling"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "56A3107D296B3FFE"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1517D9937C04A27D"]
+			id: "5E5ABFF56EAE3B54"
+			rewards: [
+				{
+					count: 64
+					id: "34922B8B4B64F9BC"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1E235033FD0F4D11"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15DDF424DCE13109"
+					table_id: 8548669977852396835L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "0CCDC32D6F31B516"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5E5ABFF56EAE3B54"]
+			id: "6478282A2949311B"
+			rewards: [{
+				count: 4
+				id: "6FDC22569DB6B896"
+				item: {
+					count: 1
+					id: "ironfurnaces:obsidian_furnace"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6049CC8426F994CF"
+				item: { count: 1, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			id: "12C455F5424C83B0"
+			rewards: [
+				{
+					id: "05DEB75DB36992A3"
+					item: {
+						components: {
+							"minecraft:stored_enchantments": {
+								levels: {
+									"minecraft:fortune": 3
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
+					type: "item"
+				}
+				{
+					id: "5FEAE3C801BACE2B"
+					item: {
+						components: {
+							"minecraft:stored_enchantments": {
+								levels: {
+									"minecraft:silk_touch": 1
+								}
+							}
+						}
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
+					type: "item"
+				}
+				{
+					id: "3A68487FDD6272BB"
+					item: {
+						components: {
+							"sophisticatedcore:number_of_inventory_slots": 108
+							"sophisticatedcore:number_of_upgrade_slots": 5
+						}
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "0A1AD3FB60064223"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_deposit_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "051FAE4E23BFDF4D"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_restock_upgrade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "3ECDC6FBDAE24259"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6478282A2949311B"]
+			id: "340A0CBA8EF073A5"
+			rewards: [{
+				count: 12
+				id: "1C4DDEBB5D6745E1"
+				item: {
+					count: 1
+					id: "minecraft:ender_eye"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4238EF7D21B6A3B7"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["340A0CBA8EF073A5"]
+			id: "080A67E784CB7F9B"
+			rewards: [
+				{
+					id: "6CE3818AE65DEABD"
+					item: {
+						count: 1
+						id: "minecraft:elytra"
+					}
+					type: "item"
+				}
+				{
+					id: "4A077FCCB2B1F3B8"
+					item: {
+						count: 1
+						id: "quarryplus:adv_quarry"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6EA3B3754A98D4F2"
+				item: { count: 1, id: "minecraft:dragon_egg" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6478282A2949311B"]
+			id: "7EAB579EF59381E6"
+			rewards: [
+				{
+					count: 2
+					id: "68F519CC4FD4E1A8"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1BBD2CFF77E6FD0F"
+					item: {
+						count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "07F80285EAB54213"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6478282A2949311B"]
+			id: "5BB4DE577DDA0991"
+			rewards: [{
+				count: 128
+				id: "0F3CFB76B7BC4CE8"
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "minecraft:enderman"
+				id: "2B1F515F7CC9083F"
+				type: "kill"
+				value: 5L
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7EAB579EF59381E6"]
+			id: "22827C0F5F884D00"
+			rewards: [{
+				id: "6FE17B86667B1CDF"
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							entries: {
+								"minecraft:wither": 4
+							}
+						}
+					}
+					count: 1
+					id: "mespawner:monster_disk_1k"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "70A851C7366F29E0"
+				item: { count: 1, id: "minecraft:nether_star" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5BB4DE577DDA0991"]
+			id: "30238E45F30C0611"
+			rewards: [
+				{
+					id: "46AC0AB6AF4C93B8"
+					item: {
+						count: 1
+						id: "pasterdream:sculk_heart"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "72B22C157BBABF11"
+					item: {
+						count: 1
+						id: "minecraft:sculk_catalyst"
+					}
+					type: "item"
+				}
+				{
+					id: "0F7D4F2F9E06001E"
+					item: {
+						count: 1
+						id: "justdirethings:time_crystal_budding_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3BB76517DCFB92B6"
+				item: { count: 1, id: "minecraft:sculk_catalyst" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+	]
+}

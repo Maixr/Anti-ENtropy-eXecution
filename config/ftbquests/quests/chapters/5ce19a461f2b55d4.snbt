@@ -1,0 +1,943 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5ce19a461f2b55d4"
+	group: "4B28AF7297340C54"
+	id: "5CE19A461F2B55D4"
+	images: [{
+		click_action: "none:"
+		height: 45.0d
+		id: "1CB1AF322A13C014"
+		image: "maixr:textures/gui/antientropy_bg.png"
+		rotation: 0.0d
+		width: 80.0d
+		x: 18.5d
+		y: 28.0d
+	}]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon_scale: 2.0d
+			id: "5C36896D6073401E"
+			shape: "none"
+			size: 8.0d
+			tasks: [{
+				id: "44A7A8BDA5048FDA"
+				item: { count: 1, id: "maixr:maixr_skin_doll_max" }
+				type: "item"
+			}]
+			x: 48.0d
+			y: 12.0d
+		}
+		{
+			id: "50ECE1E26F3981BB"
+			tasks: [{
+				id: "6DCD890ED55A5D33"
+				item: { count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["54C05B69D6898965"]
+			id: "522E890696437614"
+			rewards: [{
+				id: "474499621463D768"
+				item: {
+					count: 1
+					id: "mekanism_incomparable:apex_control_matrix"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "644CAC8681DDFEE2"
+				item: { count: 1, id: "mekanism_incomparable:apex_control_matrix" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 28.0d
+		}
+		{
+			id: "54C05B69D6898965"
+			rewards: [
+				{
+					count: 64
+					id: "7F0778CF98142CAC"
+					item: {
+						count: 1
+						id: "mekanism_incomparable:photonic_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "061347109BE9B97B"
+					item: {
+						count: 1
+						id: "mekanism_incomparable:apex_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3D39DF03CA0B45AC"
+				item: { count: 1, id: "mekanism_incomparable:photonic_alloy" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"7FC80C0BA060A732"
+				"35B692D38FB6CC51"
+				"2DD187F9A3C1B6AF"
+				"60774D4547BE726B"
+				"4556BCCE2EF0939F"
+				"21CDF8ABF2D7FF1B"
+				"474379753A312148"
+			]
+			id: "4952E54A7C68B48E"
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "68F0C4388848082A"
+				item: { count: 1, id: "molecularmanipulator:event_horizon_singularity_hub" }
+				type: "item"
+			}]
+			x: 37.5d
+			y: 29.0d
+		}
+		{
+			id: "62078F81A91B31CB"
+			tasks: [{
+				id: "124D9CCD8D7FCF29"
+				item: { count: 1, id: "mekanism_incomparable:luminous_alloy" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 33.0d
+		}
+		{
+			id: "3AED6BF9C2778C93"
+			tasks: [{
+				id: "649129B7442E238A"
+				item: { count: 1, id: "mekanism_incomparable:steller_alloy" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["3AED6BF9C2778C93"]
+			id: "2CF3E9C98E13F9E9"
+			tasks: [{
+				id: "75A21059AFF244A4"
+				item: { count: 1, id: "mekanism_incomparable:cosmic_alloy" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 30.0d
+		}
+		{
+			dependencies: ["22B5012098C342CB"]
+			id: "24784DDAC4A334AD"
+			tasks: [{
+				id: "1209BADDEE826D62"
+				item: { count: 1, id: "mekanism_incomparable:astral_alloy" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 28.5d
+		}
+		{
+			dependencies: [
+				"4C55AF0CC70FD3AD"
+				"54C05B69D6898965"
+			]
+			id: "5C4438D6C080D8CB"
+			tasks: [{
+				id: "2C282F7870493A4B"
+				item: { count: 1, id: "mekanism_incomparable:alpha_alloy" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"5C4438D6C080D8CB"
+				"14D9D7219A83DDCC"
+			]
+			id: "1B1473D85964E233"
+			tasks: [{
+				id: "521E5A724725D35B"
+				item: { count: 1, id: "mekanism_incomparable:beta_alloy" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"1B1473D85964E233"
+				"6273D33D811E8E00"
+			]
+			id: "75040CAFD3CC1F39"
+			tasks: [{
+				id: "7DDEFCC0B601EF29"
+				item: { count: 1, id: "mekanism_incomparable:gamma_alloy" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"75040CAFD3CC1F39"
+				"5A967D4B7B466A21"
+			]
+			id: "6146E718F11BE8EB"
+			tasks: [{
+				id: "15B0202D0C49B1F9"
+				item: { count: 1, id: "mekanism_incomparable:delta_alloy" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"211AB25843762A26"
+				"6146E718F11BE8EB"
+			]
+			id: "5CA3EBDD07A48B76"
+			rewards: [
+				{
+					id: "226D7F23A8312805"
+					item: {
+						count: 1
+						id: "avaritia_integration:alloy_neutron"
+					}
+					type: "item"
+				}
+				{
+					id: "386B9229821DD695"
+					item: {
+						count: 1
+						id: "mekanism_incomparable:polonium_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "0B972A25F2863BFD"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "06512E0A93394AED"
+					item: {
+						count: 1
+						id: "evolvedmekanism:alloy_exoversal"
+					}
+					type: "item"
+				}
+				{
+					id: "6F4263EE703188FF"
+					item: {
+						count: 1
+						id: "avaritia_integration:alloy_infinity"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26E4A42CB8BFB96A"
+				item: { count: 1, id: "avaritia_integration:alloy_infinity" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 29.5d
+		}
+		{
+			dependencies: [
+				"5C4438D6C080D8CB"
+				"529C87DB99FB7F32"
+			]
+			id: "7351B748DE7D210E"
+			tasks: [{
+				id: "45E96A0AF255D560"
+				item: { count: 1, id: "mekanism_incomparable:generation_2_control_circuit" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"7351B748DE7D210E"
+				"1B1473D85964E233"
+				"4B95466D44095481"
+			]
+			id: "738CA132F9F6537B"
+			tasks: [{
+				id: "72011CEF80435AFA"
+				item: { count: 1, id: "mekanism_incomparable:generation_3_control_circuit" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"738CA132F9F6537B"
+				"75040CAFD3CC1F39"
+				"70225C7F81A7AA2F"
+			]
+			id: "46CCBE9D0F048CD6"
+			tasks: [{
+				id: "4463855053052D3C"
+				item: { count: 1, id: "mekanism_incomparable:generation_5_control_circuit" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"46CCBE9D0F048CD6"
+				"6146E718F11BE8EB"
+				"6B66BCD0C9F3D2A4"
+			]
+			id: "0914379568240C2B"
+			tasks: [{
+				id: "28958EE6AE6FFF0C"
+				item: { count: 1, id: "mekanism_incomparable:generation_7_control_circuit" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 25.5d
+		}
+		{
+			id: "4C55AF0CC70FD3AD"
+			tasks: [{
+				id: "02ECB8F832177F44"
+				item: { count: 1, id: "mekanism_incomparable:semiconductive_alloy_ingot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"16EF2ABA45F4289C"
+				"1AADD1CA61C6A707"
+			]
+			id: "14D9D7219A83DDCC"
+			tasks: [{
+				id: "54DCE6C821A1760D"
+				item: { count: 1, id: "mekanism_incomparable:metastable_alloy_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 28.5d
+		}
+		{
+			dependencies: [
+				"22EDA5EC52A703FF"
+				"24784DDAC4A334AD"
+			]
+			id: "5A967D4B7B466A21"
+			tasks: [
+				{
+					id: "500048DB8785EB74"
+					item: { count: 1, id: "mekanism_incomparable:electrine_ingot" }
+					type: "item"
+				}
+				{
+					id: "5E978A0EAA4510FD"
+					item: { count: 1, id: "mekanism_incomparable:electrine_dust" }
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 28.5d
+		}
+		{
+			dependencies: [
+				"3AED6BF9C2778C93"
+				"0CD44D2860D942BE"
+			]
+			id: "6273D33D811E8E00"
+			tasks: [{
+				id: "0FA40BD589E281BD"
+				item: { count: 1, id: "mekanism_incomparable:neutronium_ingot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["2CF3E9C98E13F9E9"]
+			id: "22B5012098C342CB"
+			tasks: [{
+				id: "1C86AE22E3D28D7B"
+				item: { count: 1, id: "mekanism_incomparable:astral_glowstone_ingot" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 28.5d
+		}
+		{
+			id: "16EF2ABA45F4289C"
+			tasks: [
+				{
+					id: "1D8A799814926BE3"
+					item: { count: 1, id: "mekanism_incomparable:scarlet_silver_ingot" }
+					type: "item"
+				}
+				{
+					id: "7633AA37023CF7F7"
+					item: { count: 1, id: "mekanism_incomparable:scarlet_silver_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 30.0d
+		}
+		{
+			id: "21CDF8ABF2D7FF1B"
+			tasks: [{
+				id: "22B63AC7E32766E9"
+				item: { count: 1, id: "mekanism_incomparable:dimensional_processor" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 30.5d
+		}
+		{
+			id: "7FC80C0BA060A732"
+			tasks: [{
+				id: "7B35EFFD492F8FEF"
+				item: { count: 1, id: "mekanism_incomparable:photon_processor" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 26.5d
+		}
+		{
+			id: "474379753A312148"
+			tasks: [{
+				id: "41CAFF84EBFEF89A"
+				item: { count: 1, id: "mekanism_incomparable:graviton_processor" }
+				type: "item"
+			}]
+			x: 36.5d
+			y: 26.0d
+		}
+		{
+			id: "2DD187F9A3C1B6AF"
+			tasks: [{
+				id: "2B6FA769FDC63579"
+				item: { count: 1, id: "mekanism_incomparable:observation_processor" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: 27.5d
+		}
+		{
+			id: "60774D4547BE726B"
+			tasks: [{
+				id: "16F33261F05790CF"
+				item: { count: 1, id: "mekanism_incomparable:transmission_processor" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 31.5d
+		}
+		{
+			id: "4556BCCE2EF0939F"
+			tasks: [{
+				id: "397CC889EBC8AD68"
+				item: { count: 1, id: "mekanism_incomparable:random_processor" }
+				type: "item"
+			}]
+			x: 36.5d
+			y: 32.0d
+		}
+		{
+			id: "35B692D38FB6CC51"
+			tasks: [{
+				id: "2B16EAD5603340CA"
+				item: { count: 1, id: "mekanism_incomparable:clock_processor" }
+				type: "item"
+			}]
+			x: 33.5d
+			y: 29.0d
+		}
+		{
+			id: "593F68A2451B94A1"
+			tasks: [{
+				id: "1122ABE3B15B982B"
+				item: { count: 1, id: "mekanism_incomparable:printed_photon_processor" }
+				type: "item"
+			}]
+			x: 34.5d
+			y: 25.5d
+		}
+		{
+			id: "1A39827751B7E039"
+			tasks: [{
+				id: "5C38FC8884FCF3F1"
+				item: { count: 1, id: "mekanism_incomparable:printed_graviton_processor" }
+				type: "item"
+			}]
+			x: 36.5d
+			y: 25.0d
+		}
+		{
+			id: "1A5DEFC87895D06D"
+			tasks: [{
+				id: "5121DB0006AF0176"
+				item: { count: 1, id: "mekanism_incomparable:printed_observation_processor" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 27.0d
+		}
+		{
+			id: "1EDBB3278BCC0712"
+			tasks: [{
+				id: "64C936244EABEFB2"
+				item: { count: 1, id: "mekanism_incomparable:printed_transmission_processor" }
+				type: "item"
+			}]
+			x: 34.5d
+			y: 32.5d
+		}
+		{
+			id: "0DDDA8837633250D"
+			tasks: [{
+				id: "4B2282DE55F982D9"
+				item: { count: 1, id: "mekanism_incomparable:printed_random_processor" }
+				type: "item"
+			}]
+			x: 36.5d
+			y: 33.0d
+		}
+		{
+			id: "169AE98D78CD1BB6"
+			tasks: [{
+				id: "71BFE660957BA710"
+				item: { count: 1, id: "mekanism_incomparable:printed_clock_processor" }
+				type: "item"
+			}]
+			x: 32.5d
+			y: 29.0d
+		}
+		{
+			id: "0DAEF01D477C9BE6"
+			tasks: [{
+				id: "7120FE2E66DA5214"
+				item: { count: 1, id: "mekanism_incomparable:printed_dimensional_processor" }
+				type: "item"
+			}]
+			x: 33.0d
+			y: 31.0d
+		}
+		{
+			dependencies: [
+				"50ECE1E26F3981BB"
+				"012A5F31BF0409AD"
+			]
+			id: "506288997F0B5BD4"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "11AF895FB34F3508"
+				item: { count: 1, id: "mmcr:meteor_catcher_controller" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 36.0d
+		}
+		{
+			dependencies: ["4952E54A7C68B48E"]
+			id: "560A44AA9C1E64A6"
+			shape: "hexagon"
+			size: 4.0d
+			tasks: [{
+				id: "53A0F68009080E16"
+				item: { count: 1, id: "mmcr:execution_tower_controller" }
+				type: "item"
+			}]
+			x: 41.5d
+			y: 29.0d
+		}
+		{
+			id: "4B5CC4A4F72E28CE"
+			tasks: [{
+				id: "065788FC5E3F185B"
+				item: { count: 1, id: "mekanism_extras:block_naquadah" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 30.0d
+		}
+		{
+			dependencies: ["4B5CC4A4F72E28CE"]
+			id: "3ADC43F9D84CAB76"
+			tasks: [{
+				id: "3F862FEFA5AA09CF"
+				item: { count: 1, id: "aenx:super_silicon_ingot" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 30.0d
+		}
+		{
+			dependencies: ["1AADD1CA61C6A707"]
+			id: "71355458D3AC9B45"
+			tasks: [{
+				id: "4993500E0D5746AA"
+				item: { count: 1, id: "aenx:ultimate_silicon_ingot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["3ADC43F9D84CAB76"]
+			id: "1AADD1CA61C6A707"
+			tasks: [{
+				id: "4A3180DDB0D63197"
+				item: { count: 1, id: "aenx:anti_silicon_ingot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"71355458D3AC9B45"
+				"62078F81A91B31CB"
+			]
+			id: "012A5F31BF0409AD"
+			tasks: [{
+				id: "369D3CE0282808A4"
+				item: { count: 1, id: "aenx:star_silicon_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["4950424161AA547A"]
+			id: "186E7C5E6DBB2BAF"
+			tasks: [
+				{
+					id: "382DCA0E982583AC"
+					item: { count: 1, id: "aenx:aukien_symbiotic_ingot" }
+					type: "item"
+				}
+				{
+					id: "1F29B65CBB36F5DF"
+					item: { count: 1, id: "aenx:star_aukien_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 34.5d
+		}
+		{
+			dependencies: [
+				"186E7C5E6DBB2BAF"
+				"012A5F31BF0409AD"
+			]
+			id: "2EC1B9E5F9185E78"
+			tasks: [{
+				id: "359F2E9C652D11B8"
+				item: { count: 1, id: "aenx:aukien_silicon_twin_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["2EC1B9E5F9185E78"]
+			id: "5468DB2EC3D21ADD"
+			tasks: [{
+				id: "0F6FE877B7E51AA9"
+				item: { count: 1, id: "aenx:neutron_constrained_aukien_ingot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 33.0d
+		}
+		{
+			dependencies: ["5468DB2EC3D21ADD"]
+			id: "2827C70F7A47F4C4"
+			tasks: [{
+				id: "2F7D6E93FBDDD259"
+				item: { count: 1, id: "aenx:aukien_ingot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["5A68827DB4E56FBD"]
+			id: "22EDA5EC52A703FF"
+			tasks: [{
+				id: "0625D50C01FA9819"
+				item: { count: 1, id: "aenx:plasma_aukien_ingot" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["2827C70F7A47F4C4"]
+			id: "5A68827DB4E56FBD"
+			tasks: [{
+				id: "7B5F24CDC9582E99"
+				item: { count: 1, id: "aenx:meteoritic_critical_constrained_aukien_ingot" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["5468DB2EC3D21ADD"]
+			id: "0CD44D2860D942BE"
+			tasks: [{
+				id: "7F50256855E3A75C"
+				item: { count: 1, id: "aenx:neutron_rich_aukien_ingot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 30.0d
+		}
+		{
+			dependencies: [
+				"181F2FBCCEFCF80A"
+				"22EDA5EC52A703FF"
+			]
+			id: "211AB25843762A26"
+			tasks: [{
+				id: "6CA74FD174243740"
+				item: { count: 1, id: "aenx:abundant_endless_aualloy_ingot" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["2827C70F7A47F4C4"]
+			id: "181F2FBCCEFCF80A"
+			tasks: [{
+				id: "0BEC83B8468A1BDB"
+				item: { count: 1, id: "aenx:overloaded_aukien_ingot" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 33.0d
+		}
+		{
+			dependencies: ["4C55AF0CC70FD3AD"]
+			id: "1A0934377932217F"
+			tasks: [{
+				id: "6DAB8E684518F36E"
+				item: { count: 1, id: "mekanism_incomparable:semiconductive_alloy_circuit_board" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["5CA3EBDD07A48B76"]
+			id: "5A6B379FF0DEE3D6"
+			tasks: [{
+				id: "6A9C10810AAB7975"
+				item: { count: 1, id: "avaritia_integration:infinity_control_circuit" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 29.5d
+		}
+		{
+			dependencies: ["5CA3EBDD07A48B76"]
+			id: "695681298625FEB7"
+			rewards: [{
+				id: "591D17B083A48791"
+				item: {
+					count: 1
+					id: "avaritia_integration:infinity_solar_generator"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "14959D4478299DBE"
+				item: { count: 1, id: "avaritia_integration:infinity_solar_panel" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["5A6B379FF0DEE3D6"]
+			id: "284E37B98FB99D55"
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "63B60757E1A1CBE5"
+				item: { count: 1, id: "mmcr:large_reprocessor_controller" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 29.5d
+		}
+		{
+			dependencies: ["284E37B98FB99D55"]
+			id: "1E073CF0915E81E8"
+			tasks: [{
+				id: "049D4F421BD71988"
+				item: { count: 1, id: "mekanism_incomparable:industrial_starlight" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 29.5d
+		}
+		{
+			dependencies: ["284E37B98FB99D55"]
+			id: "64AE59D883A80219"
+			tasks: [{
+				id: "481C763478856DD6"
+				item: { count: 1, id: "mekanism_incomparable:heavy_metal_starlight" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["284E37B98FB99D55"]
+			id: "1E3177BFD005500F"
+			tasks: [{
+				id: "75DF785E5219C5CA"
+				item: { count: 1, id: "mekanism_incomparable:jewelry_starlight" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 26.5d
+		}
+		{
+			dependencies: ["284E37B98FB99D55"]
+			id: "76AB0629424B0121"
+			tasks: [{
+				id: "1179F89CFAA0FF94"
+				item: { count: 1, id: "mekanism_incomparable:energitic_starlight" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 31.0d
+		}
+		{
+			dependencies: ["284E37B98FB99D55"]
+			id: "691EE7494ACBD27B"
+			tasks: [{
+				id: "4F8FF16B7A0EC0F6"
+				item: { count: 1, id: "mekanism_incomparable:super_quartz_starlight" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"1E073CF0915E81E8"
+				"1E3177BFD005500F"
+				"64AE59D883A80219"
+				"691EE7494ACBD27B"
+				"76AB0629424B0121"
+			]
+			icon_scale: 1.5d
+			id: "240988441D0B2F11"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "75BAAE835DD60039"
+				item: { count: 1, id: "mekanism_incomparable:eternal_starlight" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 29.5d
+		}
+		{
+			dependencies: ["506288997F0B5BD4"]
+			id: "4950424161AA547A"
+			tasks: [{
+				id: "2AB88439F95B616A"
+				item: { count: 1, id: "mekanism_incomparable:neutron_star_fragment" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 36.0d
+		}
+		{
+			id: "6B66BCD0C9F3D2A4"
+			tasks: [{
+				id: "33B8587FB1144609"
+				item: { count: 1, id: "mekanism_incomparable:astral_control_circuit" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 23.5d
+		}
+		{
+			id: "529C87DB99FB7F32"
+			tasks: [{
+				id: "32CA291C958892FC"
+				item: { count: 1, id: "mekanism_incomparable:nebular_control_circuit" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 23.5d
+		}
+		{
+			id: "4B95466D44095481"
+			tasks: [{
+				id: "0CDF77AB3E6A47CB"
+				item: { count: 1, id: "mekanism_incomparable:galactic_control_circuit" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 23.5d
+		}
+		{
+			id: "70225C7F81A7AA2F"
+			tasks: [{
+				id: "4AC2CC12ACF4EF9B"
+				item: { count: 1, id: "mekanism_incomparable:intersteller_control_circuit" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["560A44AA9C1E64A6"]
+			id: "052F84DF5C95D0F7"
+			tasks: [{
+				id: "535B9E1714F3BC6B"
+				item: { count: 1, id: "minecraft:debug_stick" }
+				type: "item"
+			}]
+			x: 45.0d
+			y: 29.0d
+		}
+	]
+}

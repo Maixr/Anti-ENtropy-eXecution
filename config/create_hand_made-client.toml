@@ -1,0 +1,8 @@
+#Use the Create-style (catnip) config screen for this mod.
+#ON  (default): Create-style screen -- nicer looking, has search, per-value reset,
+#               and lets an opped player edit the server config while connected.
+#OFF: vanilla NeoForge screen -- plainer, but it has a real list editor, which is
+#     needed for 'bellows_type_overrides' (a List<String>).
+#Takes effect the next time you open the config screen.
+#Also reachable from the Create-style screen: the icon button on the right side.
+use_create_style = true

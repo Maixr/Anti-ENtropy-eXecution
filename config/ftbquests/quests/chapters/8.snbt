@@ -1,0 +1,304 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "8"
+	group: "4B28AF7297340C54"
+	id: "1278495CA304E5E7"
+	images: [{
+		click_action: "none:"
+		height: 45.0d
+		id: "16AD9338F37F51CF"
+		image: "maixr:textures/gui/antientropy_bg.png"
+		rotation: 0.0d
+		width: 80.0d
+		x: -3.0d
+		y: 0.0d
+	}]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "574A112C30785A8A"
+			size: 3.0d
+			tasks: [{
+				id: "472FACD003773A54"
+				item: { count: 1, id: "ae2_gvt:quantum_controller" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			id: "391E011343C6BDE1"
+			tasks: [{
+				id: "4B66AB670A5699AA"
+				item: { count: 1, id: "evolvedmekanism:alloy_creative" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["391E011343C6BDE1"]
+			id: "7E11B86864F8904D"
+			tasks: [{
+				id: "23D847504A022EB2"
+				item: { count: 1, id: "evolvedmekanism:creative_control_circuit" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E11B86864F8904D"]
+			id: "7EEAF4661BA6AAF5"
+			tasks: [{
+				id: "09AF91FFA7154F6A"
+				item: { count: 1, id: "anvilcraft:creative_generator" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2A90A797BE87D52E"]
+			id: "2C70C965FD98ECFE"
+			tasks: [{
+				id: "6C8F7D33EBD4FA94"
+				item: { count: 1, id: "ae2omnicells:creative_ae_cell_biginteger" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E11B86864F8904D"]
+			id: "2A90A797BE87D52E"
+			tasks: [{
+				id: "3AE21B46400A311F"
+				item: { count: 1, id: "ae2omnicells:creative_ae_cell_long" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "0ED2BF27358F85FD"
+			tasks: [{
+				id: "28E8F55D073133A1"
+				item: { count: 1, id: "appliedcreate:creative_stress_cell" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7E11B86864F8904D"]
+			id: "34D62AB9C2468954"
+			tasks: [{
+				id: "4A971733BABACB70"
+				item: { count: 1, id: "mekanism_extras:upgrade_creative" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "2480898D08BEE9CF"
+			tasks: [{
+				id: "7DFC35815016F69F"
+				item: { count: 1, id: "molecularmanipulator:creative_star_signal_disk" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "3A51D4B42DC5BB7A"
+			tasks: [{
+				id: "702E3B7F2560841A"
+				item: { count: 1, id: "ae2_gvt:infinite_graviton_storage_cell" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "0D9A62E441BA4501"
+			tasks: [{
+				id: "30098CEA36E87574"
+				item: { count: 1, id: "enderdrives:ender_disk_creative" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "635656F0931E3CA3"
+			tasks: [{
+				id: "4698E44829FDB8CC"
+				item: { count: 1, id: "data_energistics:data_cell_infinity" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["391E011343C6BDE1"]
+			id: "5B3CD4558D4DD058"
+			tasks: [{
+				id: "43237801CF271714"
+				item: { count: 1, id: "createmoremachines:creative_casing" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"28078A3607FBA20B"
+				"18755647669EF30F"
+				"0D9A62E441BA4501"
+				"0ED2BF27358F85FD"
+				"3A51D4B42DC5BB7A"
+				"635656F0931E3CA3"
+				"2480898D08BEE9CF"
+				"06F3461F2F905073"
+			]
+			id: "69F8B61452E65532"
+			tasks: [{
+				id: "7003070E988E5E6D"
+				item: { count: 1, id: "extendedae_plus:infinity_biginteger_cell" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "06F3461F2F905073"
+			tasks: [{
+				id: "22ED37E32ECE0B59"
+				item: { count: 1, id: "ae2_gvt:black_hole_storage_cell" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "18755647669EF30F"
+			tasks: [{
+				id: "5EB42589FA66CD5A"
+				item: { components: { "minecraft:custom_data": { CellType: 1b } }, count: 1, id: "ae2lt:mysterious_cell" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2C70C965FD98ECFE"]
+			id: "28078A3607FBA20B"
+			tasks: [{
+				id: "507F719BABAC66E1"
+				item: { count: 1, id: "infinitestoragecell:infinity_general_cell" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5B3CD4558D4DD058"]
+			id: "235201457F8F4CB7"
+			tasks: [{
+				id: "40E543128A639A68"
+				item: { count: 1, id: "minecraft:command_block" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["235201457F8F4CB7"]
+			id: "7F106E198FB184EC"
+			tasks: [{
+				id: "704AAEA8CE916519"
+				item: { count: 1, id: "pasterdream:creative_sword" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["235201457F8F4CB7"]
+			id: "15820B99628ED955"
+			tasks: [{
+				id: "6ADE2B3132B5239D"
+				item: { count: 1, id: "jdte:creative_upgrade" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7EEAF4661BA6AAF5"]
+			id: "7A4554F682FF2121"
+			tasks: [{
+				id: "0861974437403F77"
+				item: { components: { "draconicevolution:config_properties": [ [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_held_item", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_armor", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_hot_bar", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_main", show_on_hud: 1b, value: 0b } ], [ { "": "BOOLEAN" }, { default_value: 0b, formatter: "true_false", name: "charge_curios", show_on_hud: 1b, value: 0b } ] ], "draconicevolution:module_entities": [ ], "draconicevolution:provider_identity": [I; -1741065356, -655340027, -1252580280, 391239831 ] }, count: 1, id: "draconicevolution:creative_capacitor" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7A4554F682FF2121"]
+			id: "0CF26F5F613588EA"
+			tasks: [{
+				id: "1338A64875039430"
+				item: { count: 1, id: "draconicevolution:creative_op_capacitor" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7EEAF4661BA6AAF5"]
+			id: "356BA55C79DA51EC"
+			tasks: [{
+				id: "6500721DCE8A9D00"
+				item: { count: 1, id: "anvilcraft:creative_laser" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["391E011343C6BDE1"]
+			id: "19936253790CB228"
+			tasks: [{
+				id: "5652378AF56570DC"
+				item: { count: 1, id: "create:creative_blaze_cake" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7EEAF4661BA6AAF5"]
+			id: "07ED828590B6849A"
+			tasks: [{
+				id: "5A08C54C9DB32A3E"
+				item: { components: { "create:placement_pattern": "solid", "create:shaper_brush": "cuboid", "create:shaper_brush_params": [I; 1, 1, 1 ], "create:shaper_placement_options": "merged", "create:shaper_tool": "fill" }, count: 1, id: "create:handheld_worldshaper" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.5d
+		}
+	]
+}

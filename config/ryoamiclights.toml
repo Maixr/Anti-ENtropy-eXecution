@@ -97,6 +97,19 @@
 				wind_charge = true
 				wither = true
 				wither_skull = true
+				experience_bottle = true
+				area_effect_cloud = true
+				sniffer = true
+				small_fireball = true
+				fireball = true
+				trident = true
+				spectral_arrow = true
+				dragon_fireball = true
+				breeze = true
+				egg = true
+				potion = true
+				breeze_wind_charge = true
+				shulker_bullet = true
 
 			[light_sources.settings.entities.touhou_little_maid]
 				fairy = true
@@ -154,6 +167,10 @@
 
 			[light_sources.settings.entities.laowu]
 				butter_cat = true
+				giant_cat_boss = true
+				cat_pancake_projectile = true
+				cat_giant_carrier = true
+				cat_ball = true
 
 			[light_sources.settings.entities.avaritia]
 				infinity_arrow = true
@@ -162,12 +179,20 @@
 				heaven_sub_arrow = true
 				trace_arrow = true
 				infinity_thrown_trident = true
+				blade_slash = true
+				rain_pro = true
+				storm_pro = true
+				sun_pro = true
+				neutron_arrow = true
+				immortal = true
 
 			[light_sources.settings.entities.anvilcraft]
 				cauldron_outlet = true
+				spectral_projectile = true
 
 			[light_sources.settings.entities.data_energistics]
 				dispersing_data = true
+				matter_converging_bolt = true
 
 			[light_sources.settings.entities.betternether]
 				firefly = true
@@ -178,6 +203,7 @@
 
 			[light_sources.settings.entities.justdirethings]
 				time_wand_entity = true
+				justdirearrow = true
 
 			[light_sources.settings.entities.alexscaves]
 				notor = true
@@ -221,6 +247,52 @@
 				crushed_block = true
 				atlatitan = true
 				gumball = true
+				forsaken = true
 
 			[light_sources.settings.entities.create]
 				stationary_contraption = true
+				crafting_blueprint = true
+
+			[light_sources.settings.entities.the_sift]
+				blub = true
+				echo_golem = true
+				pollinator = true
+				slabber = true
+				stalker = true
+				seedling = true
+				nuzzle = true
+				scavenger = true
+				dark_sniffer = true
+				nester = true
+				singer = true
+				scavenger_projectile = true
+				pollinator_projectile = true
+				rift = true
+
+			[light_sources.settings.entities.jdte]
+				ultimate_time_wand = true
+				time_accelerator_effect = true
+
+			[light_sources.settings.entities.molecularmanipulator]
+				twin_singularity_observation_ring_effects = true
+
+			[light_sources.settings.entities.avaritia_expand]
+				neutron_minecart = true
+				neutron_wind_charge = true
+				blaze_wind_charge = true
+				crystal_wind_charge = true
+				extreme_wither_skull = true
+				extreme_wither = true
+
+			[light_sources.settings.entities.mekanism]
+				flame = true
+
+			[light_sources.settings.entities.pneumaticcraft]
+				heat_frame = true
+
+			[light_sources.settings.entities.ae2lt]
+				floating_matter = true
+
+			[light_sources.settings.entities.ae2ts]
+				fluix_infected_zombie = true
+				gravity_black_hole = true

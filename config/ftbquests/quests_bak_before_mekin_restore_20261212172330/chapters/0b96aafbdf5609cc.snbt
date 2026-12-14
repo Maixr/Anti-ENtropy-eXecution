@@ -1,0 +1,44 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0b96aafbdf5609cc"
+	group: "74B2E7A2C3673810"
+	id: "0B96AAFBDF5609CC"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1C625EF1EC24447A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26915CCEB54307A7"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2806C6B8C5F0F096"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			id: "344649298C40C0D4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57FB71A71D3F40AF"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "minecraft:pig"
+				id: "0025CD4ED46ACB4A"
+				type: "kill"
+				value: 10L
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+	]
+}

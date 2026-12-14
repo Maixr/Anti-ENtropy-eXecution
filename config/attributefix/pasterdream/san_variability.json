@@ -11,7 +11,7 @@
   },
   "max": {
     "//": "The highest possible value for the attribute.",
-    "//default": 120000.0,
+    "//default": 1.7976931348623157E308,
     "value": 120000.0
   }
 }

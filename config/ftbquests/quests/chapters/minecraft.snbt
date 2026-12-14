@@ -256,10 +256,10 @@
 					type: "item"
 				}
 				{
-					id: "4A077FCCB2B1F3B8"
+					id: "0EADC85E53B65731"
 					item: {
 						count: 1
-						id: "quarryplus:adv_quarry"
+						id: "draconicevolution:celestial_manipulator"
 					}
 					type: "item"
 				}

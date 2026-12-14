@@ -1,0 +1,284 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "9"
+	group: "4B28AF7297340C54"
+	id: "58C4AC88F68F64DA"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5C9401A0004D1F72"
+			tasks: [{
+				id: "4B271B50B3FEB36B"
+				item: { count: 1, id: "ae2allinone:all_item_cell" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			id: "65DCD5A1A88F01F2"
+			tasks: [{
+				id: "0F991E70ACADADE8"
+				item: { count: 1, id: "neoecoprototype:all_items_creative_cell" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "562DB20ECAF5B875"
+			tasks: [{
+				id: "6F6C93071F50CE65"
+				item: { count: 1, id: "extendedae_plus:infinity_biginteger_cell" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -12.5d
+		}
+		{
+			id: "5E8C83A7DB1450FA"
+			tasks: [{
+				id: "1DE8F8DC190033A7"
+				item: { count: 1, id: "insaneae:cell_component_1t" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["5E8C83A7DB1450FA"]
+			id: "4A23230476C6BEB6"
+			tasks: [{
+				id: "71C1538898652B5D"
+				item: { count: 1, id: "insaneae:cell_component_16t" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["4A23230476C6BEB6"]
+			id: "6D2346DEFD56EBE8"
+			tasks: [{
+				id: "3151895E26AF6F6C"
+				item: { count: 1, id: "insaneae:cell_component_256t" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["6D2346DEFD56EBE8"]
+			id: "6BD2129B3A4B830E"
+			tasks: [{
+				id: "2CB3E3188DAF287E"
+				item: { count: 1, id: "insaneae:cell_component_1p" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["6BD2129B3A4B830E"]
+			id: "65262F3DB7F131C3"
+			tasks: [{
+				id: "7637DFC5D9B2D12E"
+				item: { count: 1, id: "insaneae:cell_component_16p" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["65262F3DB7F131C3"]
+			id: "6416BB0ED35CF694"
+			tasks: [{
+				id: "376DE2F45D1198DC"
+				item: { count: 1, id: "insaneae:cell_component_256p" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["6416BB0ED35CF694"]
+			id: "3A490178E8F3750D"
+			tasks: [{
+				id: "1313FC7D619E12E0"
+				item: { count: 1, id: "insaneae:cell_component_1e" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3A490178E8F3750D"]
+			id: "43B7916DD5404767"
+			tasks: [{
+				id: "1BB06CFF1858A942"
+				item: { count: 1, id: "insaneae:cell_component_8e" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -9.5d
+		}
+		{
+			id: "7C75E09FD731E934"
+			tasks: [{
+				id: "0AB0E0E07DF8BA4C"
+				item: { count: 1, id: "insaneae:ultradense_energy_cell" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7C75E09FD731E934"]
+			id: "580C5CFC46079B48"
+			tasks: [{
+				id: "0D26C9524F60E3D4"
+				item: { count: 1, id: "insaneae:collapsar_energy_cell" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["580C5CFC46079B48"]
+			id: "1390F3EC3355E1EB"
+			tasks: [{
+				id: "4F6136F84DA6C8B7"
+				item: { count: 1, id: "insaneae:pulsar_energy_cell" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1390F3EC3355E1EB"]
+			id: "26B825415E8AE7B8"
+			tasks: [{
+				id: "5CE74F4AF6B2DD80"
+				item: { count: 1, id: "insaneae:supernova_energy_cell" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["26B825415E8AE7B8"]
+			id: "1BEBF2900D22817A"
+			tasks: [{
+				id: "7D7EB8B6ACA466C4"
+				item: { count: 1, id: "insaneae:galactic_energy_cell" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1BEBF2900D22817A"]
+			id: "5E91E30E1A563096"
+			tasks: [{
+				id: "2366D9E9C4E4CB7F"
+				item: { count: 1, id: "insaneae:cosmic_energy_cell" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			id: "0C0A016621CFE81B"
+			tasks: [{
+				id: "27B54FB428A97493"
+				item: { count: 1, id: "insaneae:256k_crafting_accelerator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0C0A016621CFE81B"]
+			id: "72AB07B959028DCD"
+			tasks: [{
+				id: "6B29C2CEE4BB7129"
+				item: { count: 1, id: "insaneae:1m_crafting_accelerator" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["72AB07B959028DCD"]
+			id: "08C70DF2AA7615FD"
+			tasks: [{
+				id: "4FA2CC691CF707B6"
+				item: { count: 1, id: "insaneae:16m_crafting_accelerator" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["08C70DF2AA7615FD"]
+			id: "1A033EDF557839BD"
+			tasks: [{
+				id: "1B3047C461D953D8"
+				item: { count: 1, id: "insaneae:256m_crafting_accelerator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["1A033EDF557839BD"]
+			id: "09FD5561986786EF"
+			tasks: [{
+				id: "00A08CF94E293368"
+				item: { count: 1, id: "insaneae:1g_crafting_accelerator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["09FD5561986786EF"]
+			id: "4772B737F14DB902"
+			tasks: [{
+				id: "371A00A5C744A95E"
+				item: { count: 1, id: "insaneae:2g_crafting_accelerator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"5E91E30E1A563096"
+				"4772B737F14DB902"
+				"562DB20ECAF5B875"
+			]
+			id: "0437E0741F7AB7C3"
+			tasks: [{
+				id: "665BEA5AC0C08A64"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0437E0741F7AB7C3"]
+			id: "7A3DF412379684BD"
+			tasks: [{
+				id: "57A0EC980E54224D"
+				item: { count: 1, id: "mmcr:execution_tower_controller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.5d
+		}
+	]
+}

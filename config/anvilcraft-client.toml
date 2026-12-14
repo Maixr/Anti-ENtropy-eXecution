@@ -53,6 +53,11 @@
 	# Default: 1200.0
 	# Range: 100.0 ~ 10000.0
 	overworld_like_sky_ring_scale = 1200.0
+	#Controls the appearance of Overworld celestial bodies. Vanilla uses the original sun and moon textures; Special uses modeled bodies. Celestial motion and lunar travel are controlled by the server.
+	#Allowed Values: VANILLA, SPECIAL
+	overworld_celestial_style = "VANILLA"
+	#Show a fading beam at the block illuminated by a working Heliostat
+	heliostats_beam = false
 
 	#Adjusts settings related to the gravitational lensing effect of Black/White Holes
 	[graphics.gravitational_lens]
@@ -68,16 +73,24 @@
 		# Range: 16 ~ 512
 		max_distance = 256
 		#Controls the lens distortion strength around Black/White Holes (higher values distort light more; default: 0.002)
+		# Default: 0.001953125
+		# Range: -Infinity ~ Infinity
 		strength = 0.001953125
 		#Controls the event horizon radius of Black/White Holes in screen UV units (default: 0.083)
+		# Default: 0.08333333333333333
+		# Range: -Infinity ~ Infinity
 		event_horizon_radius = 0.08333333333333333
 		#Controls the reference distance for perspective scaling (in blocks)
 		#At this distance, effect = config size
 		#Closer = bigger
+		# Default: 10.0
+		# Range: -Infinity ~ Infinity
 		perspective_scale = 10.0
 		#Controls the lens direction
 		#>0 = convex (gravitational pull toward center), <0 = concave (push away)
 		#Magnitude scales strength
+		# Default: 1.0
+		# Range: -Infinity ~ Infinity
 		direction = 1.0
 
 #Adjusts settings related to particles, sound effects, and audio-visual feedback
@@ -134,19 +147,19 @@
 	# Range: 0.0 ~ 2.0
 	giant_anvil_shock_bounce_amplitude = 0.8500000238418579
 	#Controls the shortest silence before the first Mun music track (in seconds)
-	# Default: 30
+	# Default: 60
 	# Range: 0 ~ 3600
 	mun_music_first_silence_min_seconds = 30
 	#Controls the longest silence before the first Mun music track (in seconds)
-	# Default: 90
+	# Default: 180
 	# Range: 0 ~ 3600
 	mun_music_first_silence_max_seconds = 90
 	#Controls the shortest silence between Mun music tracks (in seconds)
-	# Default: 60
+	# Default: 300
 	# Range: 0 ~ 3600
 	mun_music_next_silence_min_seconds = 60
 	#Controls the longest silence between Mun music tracks (in seconds)
-	# Default: 180
+	# Default: 600
 	# Range: 0 ~ 3600
 	mun_music_next_silence_max_seconds = 180
 
@@ -159,7 +172,7 @@
 	show_goggle_tooltip_when_jade_present = true
 	#Controls the scale of the Anvil Hammer wheel
 	# Default: 1.0
-	# Range: 0.0 ~ 2.0
+	# Range: 0.5 ~ 2.0
 	anvil_hammer_wheel_scale = 1.0
 	#Controls whether to add a tooltip line that shows the stored Storage ID
 	show_storage_stored_id = false
@@ -167,7 +180,7 @@
 	#Requires restart to take effect
 	use_legacy_creative_tab = false
 	#Controls whether to fold 16-color item families into one representative item with a right-click variant picker
-	#Applies to both creative inventory layouts (requires restart)
+	#Applies to both creative inventory layout
 	enable_creative_variant_picker = false
 	#Controls the maximum liquid enchantment level (included) displayed as Roman numerals in Auto Enchanting Table's Liquid Enchantment mode
 	# Default: 10
@@ -201,7 +214,7 @@
 	building_rod_preview_follow_rate = 18.0
 	#Controls the maximum time a Thought tooltip stays visible (in seconds)
 	# Default: 1.0
-	# Range: 0.0 ~ 10.0
+	# Range: 0.1 ~ 10.0
 	thought_max_seconds = 1.0
 	#Controls the action when a category settings screen is closed
 	#"Apply Changes" saves the changes, "Discard Changes" reverts them
@@ -209,6 +222,18 @@
 	exit_category_setting_behaviour = "CANCEL"
 	#Controls whether to show Overseer loaded chunks on Xaero's World Map and Minimap
 	show_overseer_map_highlights = true
+	#Controls the fade-in time of the Storage Screen's flyout (in ticks)
+	# Default: 4
+	# Range: 0 ~ 10
+	storage_flyout_fade_in_ticks = 4
+	#Controls the fade-out time of the Storage Screen's flyout (in ticks)
+	# Default: 4
+	# Range: 0 ~ 10
+	storage_flyout_fade_out_ticks = 4
+	#Controls whether the Storage Screen's JEI crafting transfer fills the crafting grid with the materials that are actually available when the recipe cannot be fully satisfied
+	storage_jei_incomplete_fill = true
+	#Controls whether the Block Drops page added by this mod is shown in JEI
+	enable_jei_block_drops = true
 
 	#Adjusts settings related to the Weatherproof Chestplate HUD
 	[ui.weatherproof_chestplate_hud]
@@ -219,8 +244,12 @@
 		# Range: 0.0 ~ 8.0
 		scale = 0.75
 		#Controls the HUD x position (in pixels)
+		# Default: 8
+		# Range: > -2147483648
 		x = 8
 		#Controls the HUD y position (in pixels)
+		# Default: 8
+		# Range: > -2147483648
 		y = 8
 
 #Adjusts settings related to key inversion, interaction methods, and control habits
@@ -231,7 +260,7 @@
 	invert_fluid_port_bucket_actions = false
 	#Controls the mouse sensitivity when rotating 3D structure previews
 	# Default: 0.5
-	# Range: 0.0 ~ 2.0
+	# Range: 0.1 ~ 2.0
 	preview_rotation_sensitivity = 0.5
 	#Controls the key set type used by the Building Rod blueprint mode
 	#Allowed Values: TRADITIONAL, OPTIMIZED
@@ -241,3 +270,5 @@
 	#Controls the key for storing matching items, taking eight stacks or buckets, and crafting eight stacks. Defaults to Alt; Space or both keys can also be enabled
 	#Allowed Values: ALT, SPACE, ALT_OR_SPACE
 	storage_bulk_action_key = "ALT"
+	#Whether tapping the tool-mode key quickly switches the held tool's state or phase. When disabled, only holding the key opens the wheel
+	quick_tool_switch = true

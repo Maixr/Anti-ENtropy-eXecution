@@ -166,11 +166,11 @@ hash = "167317f50212fd80d2557ee1d560a796f2a99c827c979c6ca68e32e960cf3a1c"
 
 [[files]]
 file = "config/Mekanism/client.toml"
-hash = "29538b4923897eabca7d349f3e35b4e196181d7b36c53a8b1237c4eae30ff7ad"
+hash = "ae8edb3b8141d44a09a0aa09e2854217be8f4ff977f01a3f1e90c7c80ae831f8"
 
 [[files]]
 file = "config/Mekanism/common.toml"
-hash = "41850b5f863ea3463cbaf2c194849c18f25971c548bb7ab469f16a3f07e63929"
+hash = "9fcd433915c7fa1169afe3b44ae448c402b50c649ae54952e2ae2484923133d7"
 
 [[files]]
 file = "config/Mekanism/gear.toml"
@@ -362,7 +362,7 @@ hash = "a8a9ecfd4d9e535897e3cdf5c383edcc870dadff1b5ef7f5572b3e287f4e5eca"
 
 [[files]]
 file = "config/ae2-client.toml"
-hash = "85be4f341f58dc454dbcb370f6f97f2dfe888b6c73c2d1eb19a4c1e8c29569f0"
+hash = "10975c26dbfe2035c9830fefa61bf94848864363fa84e36f6aaa8d4792fa9b57"
 
 [[files]]
 file = "config/ae2-common.toml"
@@ -379,6 +379,14 @@ hash = "fd855d7303a9e0671528b151a8f4092359f46a53702d00c0398fad20c4dfcea6"
 [[files]]
 file = "config/ae2_ftbquest_detector-server.toml"
 hash = "fa7e35b7b113fb7851535b56c9c093514e1ced4fcc0c890fbc5d7132fd667705"
+
+[[files]]
+file = "config/ae2_gvt-client.toml"
+hash = "7d2754c2cf426248b53f7fc2abd8446e0c49b59aad23458d2d2e1b25c6ab1fe5"
+
+[[files]]
+file = "config/ae2_gvt-common.toml"
+hash = "23006beaede71339fe6f98af32e45b7352d808cf1616204db8fa0816fbea7906"
 
 [[files]]
 file = "config/ae2_overclocked-common.toml"
@@ -406,7 +414,7 @@ hash = "21a6553faf7aaca8f634873513acd2f65d08ab3005bfb6728d9e18d918d953d4"
 
 [[files]]
 file = "config/ae2cs-startup.toml"
-hash = "644f09317fc11cbae80c688185e133e3743588c43039441fe8bd9b37e5047b04"
+hash = "e1831aa3647b667c2046458ea80acae5f208143e136df5f4814fe52b2c3fc7d1"
 
 [[files]]
 file = "config/ae2ct-client.toml"
@@ -427,6 +435,10 @@ hash = "90e23a0747bf18ddd5ed48f56b573d7868b75d62aac3b0b8547c6857356ca635"
 [[files]]
 file = "config/ae2fct-common.toml"
 hash = "f9a8b118d1ee971150343c9087f735f5a019676ecf459e1869caf1245f80f731"
+
+[[files]]
+file = "config/ae2importexportcard-server.toml"
+hash = "5a0d76aba380045e871ef42488d121cc8c700f43bea689adfae529a43cb69bd0"
 
 [[files]]
 file = "config/ae2jeirender-client.toml"
@@ -470,7 +482,23 @@ hash = "993508b76300355b9272a707c4b297fefb0690373f6ad6d1afc1f4dcbb52573f"
 
 [[files]]
 file = "config/ae2recursion-common.toml"
-hash = "16fd2a212d47d01902c47976bbe0d971314ec03bf3e9bef6c3ff2027cb2701df"
+hash = "4751800eb2a9de1171a6e55d56f3d6184f782445a8eaf666d35a4804cb361c89"
+
+[[files]]
+file = "config/ae2ts-common.toml"
+hash = "81408bddadb546c1d3451e535744ab1be11c6286ca59172b290c54f629fed3e3"
+
+[[files]]
+file = "config/ae2ts-interface-transfer.toml"
+hash = "df4e37aeb49fb293da77b321bc09703f8220475b652eebde9cab961fbc4141d2"
+
+[[files]]
+file = "config/ae2ts-server.toml"
+hash = "ac8883a47a0356de2ac601aa6784695078a02c3f70b7c16539573a26c35618cb"
+
+[[files]]
+file = "config/ae2ts-terminal-partitions/ab464a4781fdfc9b26c12acd2dd6b6f73e67fa8d24ad3a0fba55492bad0750e6.json"
+hash = "270c73e96771cfc34ed97db70029a3cbac4e7eaded14f2567d00edac56fd7362"
 
 [[files]]
 file = "config/ae2tsc-client.toml"
@@ -521,6 +549,14 @@ file = "config/aeinfinitybooster-common.toml"
 hash = "ba7c0641997d91a4f7cf297f72d0c8ad442129b905cfdbb4ca7e30811ecf5824"
 
 [[files]]
+file = "config/aenx-patches-controller-render.json"
+hash = "818e9b52e92c2ffbc463be3980defcebeeb10fe14bb4d170104d360b67c3dca8"
+
+[[files]]
+file = "config/aenx_mekanical_create-common.toml"
+hash = "6a999a98173dd169cdd8c493c49aeaf4fceb1a5c71465359f55876730168b8d6"
+
+[[files]]
 file = "config/aeqc.json"
 hash = "98ab57f93fc73e8d5142846944dd5ddd08dfe228db343c2fab713accabbdf4ea"
 
@@ -530,7 +566,7 @@ hash = "25ff02e9e139f89a90dac0393adef9c6f971bb9b1ea8aab764585048d25a9905"
 
 [[files]]
 file = "config/ageratum-client.toml"
-hash = "ce933bc89fe72da9daee11c6fa7d0f167933c5cdf3492be00b32c920b9d68f3b"
+hash = "745ad42884d2029f372c70969795659b0ba21ab5f65732f30a7ada569fd0a000"
 
 [[files]]
 file = "config/ageratum/bookmarks/anvilcraft.json"
@@ -577,6 +613,14 @@ file = "config/almanac-common.toml"
 hash = "43303ea5835f439a1fc1e7eb771834cfce26450a2381ad192621e4ed5532ff29"
 
 [[files]]
+file = "config/almanac-common.toml.migrated"
+hash = "43303ea5835f439a1fc1e7eb771834cfce26450a2381ad192621e4ed5532ff29"
+
+[[files]]
+file = "config/almanac/almanac.json5"
+hash = "eab1f681603145b26c937405d3ba67f7c9368b508c5489456f38327d4a5429a9"
+
+[[files]]
 file = "config/almostunified/.gitignore"
 hash = "abfe79685d4d74888072befedc60b4d19c641c8cf32b48f1b332f11d0aba9a6e"
 
@@ -602,11 +646,15 @@ hash = "4ea1c3dfd7f509f2c9c1c36cc84a5f3d4e04b1ebf4bcb9d961771d740e7175c6"
 
 [[files]]
 file = "config/anvilcraft-client.toml"
-hash = "1fb8be2ce47a0ad0d3228bcbc2b0c94de0d5e0040daf189744ab700e8b27aba0"
+hash = "54df090725f767e62282db715cfe5e87e25b6c4bbd63cbf8133b3fe7c9aa6da9"
 
 [[files]]
 file = "config/anvilcraft-server.toml"
-hash = "4d1d92c2e8015420ea8d1f43e8c3832f1c9ae7547a6b2725b9fb6cd64010e0ba"
+hash = "9e75e2e74ba47a94ebe38cbfd21606e5402de424606fc1bb7ad96ef27523aaf0"
+
+[[files]]
+file = "config/anvilcraft_pigsplus-server.toml"
+hash = "6e1ca536e7b87324303c4d2929ef642db3462fa7176109146ecde011df898d98"
 
 [[files]]
 file = "config/anvillib-common.toml"
@@ -618,7 +666,7 @@ hash = "050d0ee7a74a95f4d44e646d1bd55165f74e565acbdf22b39a77a14ea2c64c61"
 
 [[files]]
 file = "config/anvillib_explosion-common.toml"
-hash = "7ed73b02fd99db9785de7010276f19c5db2ebd3a59323b90acdcd784bed960bc"
+hash = "cbd6c39f0ea0e9440221a522f05cfc8b276cc29abce8e99d04b94d8912b53ce9"
 
 [[files]]
 file = "config/anvillib_multiblock-common.toml"
@@ -630,7 +678,7 @@ hash = "e759237b9034af8d23ff7c8d92c95286bb8029b8a3957d854b6462ba861fa7bd"
 
 [[files]]
 file = "config/appex-common.toml"
-hash = "1a62f013951c9faf9db2f3adbc79e94bea2932a3fe23a7366a2cdd5aa16d646f"
+hash = "de832e6d8ace34a44aa3e01a9bdcae6c7f4bae3ee8f11309bfaebeb92e67ef50"
 
 [[files]]
 file = "config/appflux-common.toml"
@@ -641,8 +689,12 @@ file = "config/appleskin-client.toml"
 hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
 
 [[files]]
+file = "config/appliedagriculture-server.toml"
+hash = "235ed9f6a81d0cdc7946be5ad81bac871f8c138ef88ac15d10bc25c3e1d9da08"
+
+[[files]]
 file = "config/appliedagristics-server.toml"
-hash = "0c833d044579bd8bea123e183f9dcb981d6bc791e54978de50975e389f68dd90"
+hash = "ea6cd5295f7d29af32fdc983cf93bd9ffc03469cc4e0037fdbb1fc838738d50b"
 
 [[files]]
 file = "config/appliedcreate-server.toml"
@@ -650,7 +702,7 @@ hash = "f16d955c552712daf5dbd0d16b8ba5db31c88005f3f70dbe773af4bb92573244"
 
 [[files]]
 file = "config/appliedenhancements-common.toml"
-hash = "52999483f2b7791c304fb9400c4e01bd9cd7d0a8c6ca8a922c77c86daa9a3dc7"
+hash = "b1c122b391e2318735be21ee2a6fd765c71612a5edf5c5c7f3f9542aba72b3ae"
 
 [[files]]
 file = "config/appliedhistory-server.toml"
@@ -662,11 +714,15 @@ hash = "a838a6f03858c5adb13d880b47ff64ed341aac43f717be18153fb83689e838a2"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "48b50f9361c661c57e6769ce142e4d01008f416d793090939907c4459bd03235"
+hash = "977ecc29d67d60a9abb3c3bf582229b617b76c00e8267e5628cb9ec125c77462"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
 hash = "f68efef2427314d3d1828c5ca5a46a3abe3b0ec7463e0cf5e817e2f35fa3f66c"
+
+[[files]]
+file = "config/attributefix/anvilcraft/pocket_count.json"
+hash = "82ec761d21f6931da6e7a04adc264823540bd6a2a8656b3af1592327efe5f28a"
 
 [[files]]
 file = "config/attributefix/botanypots/growth.json"
@@ -714,47 +770,47 @@ hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.attack_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.burning_time.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.explosion_knockback_resistance.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash = "0e9d8ef2964721fabb47816b9249058ab80ab8d51a7f91c1829306a24ee8a90a"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.fall_damage_multiplier.json"
-hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+hash = "c7f29c16030abb17880c3b889b0f979e97517d7dc039deff32edfa7bc7164bb7"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.flying_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.follow_range.json"
-hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+hash = "e78c27061ba68becd84f38fa272cdf8fda1febdce1b0d8e74e1b553bded5ba70"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.gravity.json"
-hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+hash = "1f4e43ee14ac5878ce43d15b5c5368c4212ea6d0ec056751df2f615194c06dae"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.jump_strength.json"
-hash = "220b18479d9b6497fc95e3b2ffcca5014d93eca33153fab8f343151c9a553bde"
+hash = "82ec761d21f6931da6e7a04adc264823540bd6a2a8656b3af1592327efe5f28a"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.knockback_resistance.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash = "0e9d8ef2964721fabb47816b9249058ab80ab8d51a7f91c1829306a24ee8a90a"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.luck.json"
-hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+hash = "ad668f0d315ae8f75004e3b6bd664a71ec49b78e251403e5c20f8061e18ed776"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.max_absorption.json"
-hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+hash = "e78c27061ba68becd84f38fa272cdf8fda1febdce1b0d8e74e1b553bded5ba70"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.max_health.json"
@@ -762,127 +818,127 @@ hash = "9d0ae1c8fda340e80aac17df9999ec1e9c7396a2327f63a40ea8006991201305"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.movement_efficiency.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash = "0e9d8ef2964721fabb47816b9249058ab80ab8d51a7f91c1829306a24ee8a90a"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.movement_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.oxygen_bonus.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.safe_fall_distance.json"
-hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+hash = "ad668f0d315ae8f75004e3b6bd664a71ec49b78e251403e5c20f8061e18ed776"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.scale.json"
-hash = "0e28210686e7f216d46ba0fee2508c263c7c39e26fb6d8380404789d3185e73a"
+hash = "c473422e92bf1d58bb7a25bf024a8421eb4afbe772a25f51e7ebadd0e4193a2b"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.step_height.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash = "8b4851369fa04b581c41901a1ba1914f9ffd73120d47a8bc98fc29555504795d"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.water_movement_efficiency.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash = "0e9d8ef2964721fabb47816b9249058ab80ab8d51a7f91c1829306a24ee8a90a"
 
 [[files]]
 file = "config/attributefix/minecraft/player.block_break_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/minecraft/player.block_interaction_range.json"
-hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+hash = "b66565cd4436d9ff83d1af6ad021dee0c237db16e549e8da3a76d7949f9457e6"
 
 [[files]]
 file = "config/attributefix/minecraft/player.entity_interaction_range.json"
-hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+hash = "b66565cd4436d9ff83d1af6ad021dee0c237db16e549e8da3a76d7949f9457e6"
 
 [[files]]
 file = "config/attributefix/minecraft/player.mining_efficiency.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/minecraft/player.sneaking_speed.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash = "0e9d8ef2964721fabb47816b9249058ab80ab8d51a7f91c1829306a24ee8a90a"
 
 [[files]]
 file = "config/attributefix/minecraft/player.submerged_mining_speed.json"
-hash = "f874427dd6754eff702ef41fd35649493094ddd0c79e01623a2cc9ccfe8ce8d7"
+hash = "8a5faaf226c8315bd9bc0195ca037b6a157e3ee02e13da4c7ae7eb622fd8a416"
 
 [[files]]
 file = "config/attributefix/minecraft/player.sweeping_damage_ratio.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash = "0e9d8ef2964721fabb47816b9249058ab80ab8d51a7f91c1829306a24ee8a90a"
 
 [[files]]
 file = "config/attributefix/minecraft/zombie.spawn_reinforcements.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash = "0e9d8ef2964721fabb47816b9249058ab80ab8d51a7f91c1829306a24ee8a90a"
 
 [[files]]
 file = "config/attributefix/neoforge/nametag_distance.json"
-hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+hash = "b66565cd4436d9ff83d1af6ad021dee0c237db16e549e8da3a76d7949f9457e6"
 
 [[files]]
 file = "config/attributefix/neoforge/swim_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash = "51cf3f58563b98eb168b357b5ad5b38649e7289161199ed4378192da82428ae2"
 
 [[files]]
 file = "config/attributefix/pasterdream/luck.json"
-hash = "bb21d33b121cdb2f5daab7de49bb8906df46392e4a7288ccbdb64298294e3b2c"
+hash = "6cf51d942b91a37f866ddab0eeaa577e4c1eb2c6ba338205c0532578b58ac17c"
 
 [[files]]
 file = "config/attributefix/pasterdream/magiccd.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash = "8b4851369fa04b581c41901a1ba1914f9ffd73120d47a8bc98fc29555504795d"
 
 [[files]]
 file = "config/attributefix/pasterdream/magicpower.json"
-hash = "baa691cb4d8e0a0f00dd3ff55557f8768359d2ef071ae4928acb5e898d118c37"
+hash = "41caca32c1728171659632cf9d309c0e4f2a96f88df123152f0e9292cf568d34"
 
 [[files]]
 file = "config/attributefix/pasterdream/san_variability.json"
-hash = "0edfb8013f0c25cf88f1eb8ce7ad6cb63d7df924bcfd67e7d83faf6b15822d0b"
+hash = "3d382efc70a2bedb2ff52db6952278a28527bac9a905ff84779c93f91a93303f"
 
 [[files]]
 file = "config/attributefix/pasterdream/skillcd.json"
-hash = "803b5a64c395b01f6efd12222624c7422cc548890c74d62f105daa670500e438"
+hash = "19648c5041e0d4beb83ae4070f16a50985e6e76b1c818f5b147797bbb7dafcbd"
 
 [[files]]
 file = "config/attributefix/pasterdream/skillmultiplier.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash = "8b4851369fa04b581c41901a1ba1914f9ffd73120d47a8bc98fc29555504795d"
 
 [[files]]
 file = "config/attributefix/pasterdream/teleportationcd.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash = "8b4851369fa04b581c41901a1ba1914f9ffd73120d47a8bc98fc29555504795d"
 
 [[files]]
 file = "config/attributefix/pasterdream/teleportationconsume.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash = "8b4851369fa04b581c41901a1ba1914f9ffd73120d47a8bc98fc29555504795d"
 
 [[files]]
 file = "config/attributefix/pasterdream/teleportationrange.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash = "8b4851369fa04b581c41901a1ba1914f9ffd73120d47a8bc98fc29555504795d"
 
 [[files]]
 file = "config/attributefix/pasterdream/total_healing.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash = "8b4851369fa04b581c41901a1ba1914f9ffd73120d47a8bc98fc29555504795d"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_crossbow_attack_speed.json"
-hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+hash = "61bea146749a19c57a1260e162887eb4ae97f699cc65d0cd39dc58637eadbb5d"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_gun_attack_speed.json"
-hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+hash = "61bea146749a19c57a1260e162887eb4ae97f699cc65d0cd39dc58637eadbb5d"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_hunger.json"
-hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+hash = "61bea146749a19c57a1260e162887eb4ae97f699cc65d0cd39dc58637eadbb5d"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_passive_use_shield_tick.json"
-hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+hash = "61bea146749a19c57a1260e162887eb4ae97f699cc65d0cd39dc58637eadbb5d"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_pickup_range.json"
@@ -890,27 +946,55 @@ hash = "3c74ea2409bda517d0ff616d2b1e1267866824ef45036dc911ff71032051dd69"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_shoot_cooldown.json"
-hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+hash = "61bea146749a19c57a1260e162887eb4ae97f699cc65d0cd39dc58637eadbb5d"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_trident_cooldown.json"
-hash = "8ed60ec671d0277ac453b0492018528812127da2bdfa7ccfdf0991af37efaf65"
+hash = "61bea146749a19c57a1260e162887eb4ae97f699cc65d0cd39dc58637eadbb5d"
 
 [[files]]
 file = "config/attributefix/touhou_little_maid/maid_use_item_speed.json"
-hash = "2f30b6c2de7823de4196a4d6d3ad6673d16c1490a7fac01374b19db127b08e24"
+hash = "8b8719df236eb134420d79533852eb010c1b58c44d273623a100b20554f606f0"
 
 [[files]]
 file = "config/avaritia-common.toml"
-hash = "87ab883b1dc40125e8fafb8867d7631f453069bf889a6445f3888bfa5686f9ab"
+hash = "e8316c05ddaacb4463aa88819541048eea88c8776fd00148433c52469ca584d4"
 
 [[files]]
 file = "config/avaritia-server.toml"
 hash = "c3c7d9b13ce2238c41619bdfabfdef87a3e2e153a2b73ac6aefef08d4db6fc83"
 
 [[files]]
+file = "config/avaritia/integration/load_rules.json"
+hash = "65494560de50fceb376fe43a47806aa9eaf49bfbd947683fb0f730509bdc77e5"
+
+[[files]]
+file = "config/avaritia_expand-common.toml"
+hash = "23088e3a58c12aca6332609ee778fccc445da5615ebd3f08897f753f29b944c7"
+
+[[files]]
 file = "config/badoptimizations.txt"
 hash = "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9"
+
+[[files]]
+file = "config/barusikozako/api.yml"
+hash = "dd6aa58e6872ca591ee1c79d7fa77afa08579ce26317e078cda7ee663b2c9b5b"
+
+[[files]]
+file = "config/barusikozako/barusikozako_backendzstd.yml"
+hash = "03611c8327679a8300005b5c2fbf5751004f073b12a98d8f71f89ab34a1dc1e6"
+
+[[files]]
+file = "config/barusikozako/progress.yml"
+hash = "5d08e44a83eafe1d2162eec3eee39cdb5fbcda06ac1284dd6030ea8944a1a14c"
+
+[[files]]
+file = "config/barusikozako/server.yml"
+hash = "ca8391123d3a6e216da38d98c19d60225a710805bbaf6bdd3378ca5dbd1d4aa8"
+
+[[files]]
+file = "config/barusikozako/world.gitignore"
+hash = "9cfe8cb0450a87df3620c70dabfc3455d6ba16aa6a50819ade9d5814f4a4058f"
 
 [[files]]
 file = "config/bcc-common.toml"
@@ -922,7 +1006,7 @@ hash = "f812004af1e8080881451097aeb7b8602691a6142274c1e85e095a282a5877de"
 
 [[files]]
 file = "config/bclib/main.json"
-hash = "81a8e74ddc44b7d70c8af924e574ca035e371c73de1a419f5f073fd10a842188"
+hash = "5f452bbc63eea525e8250e39f13172242daf52a568b65dbfb617953c3c47e5bb"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -958,7 +1042,7 @@ hash = "ffe069fd52a22a7967f4d012382dca670f585635cb721c2190f0595969b662af"
 
 [[files]]
 file = "config/betterfpsdist.json"
-hash = "70ce6022a1eb5346b7acc595e3f00f9773f10c91f4d4280a2ce9843477114f91"
+hash = "78c7e37736b274fb364a2c7034f8e2a99b91ae8b986ccb9304d68865acc89385"
 
 [[files]]
 file = "config/betternether/biomes_toggle.json"
@@ -1014,7 +1098,7 @@ hash = "12f7829b4f2a7073226189b5d090797ec5c1a6a35ce5767fd22e4afe62cbc646"
 
 [[files]]
 file = "config/bridgingmod.json"
-hash = "7441a2bea4a4cb96119fe5270d522d41bdc6583121259025c7b019d865b82563"
+hash = "2f3b312ba9110f5af338d362b35f09c442c01cc4cb9187da9626de7cc10e2d01"
 
 [[files]]
 file = "config/buildinggadgets2-common.toml"
@@ -1022,7 +1106,7 @@ hash = "596a9276f68bd49ad010420cbcad2c84d093553478fd1f91c3d66579f2416776"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "eac8417b4ea5c040d3c71a101a3d473db31fe054687d93e78a99c8528f5163f0"
+hash = "cb25e47e4662c6521852ab8eb60ad4156f9daad81495104c4ae1e1cefcb0d243"
 
 [[files]]
 file = "config/ccl.cfg"
@@ -1071,6 +1155,14 @@ hash = "0b68a3b324f4a172d577a10446593b8f64f38e37199c928b0fc5aee152baee00"
 [[files]]
 file = "config/constructionstick-startup.toml"
 hash = "c0632f39120a140ac916a7ad9a6e3c48e9a5e61bfa59d685e271404fa71fd8f2"
+
+[[files]]
+file = "config/constructionwand-client.toml"
+hash = "667481571fbcc4134d56dd9cdbc35ff5b90a125d28d3e37d78f449fb44f9f40b"
+
+[[files]]
+file = "config/constructionwand-startup.toml"
+hash = "9e350bde2a22e6e661607d8e1d0d6bd63e088d88acc1a72b720924f79364fd45"
 
 [[files]]
 file = "config/cookingforblockheads-common.toml"
@@ -1125,12 +1217,20 @@ file = "config/create_dragons_plus-server.toml"
 hash = "5cb394da4ab837f0efa4378a70c7a4fcd639992ac4a705f9c7976b73638309a2"
 
 [[files]]
+file = "config/create_hand_made-client.toml"
+hash = "54dac20ab35908ba472e8a7e2e3c25d68fc4c6ee0883d7d0856d7c055225ad40"
+
+[[files]]
 file = "config/create_hand_made-common.toml"
 hash = "8e4f356d539a2badd26eab73bcb42d591bedce17aad438fffcd8a391032db0ce"
 
 [[files]]
 file = "config/create_hand_made-server.toml"
 hash = "ed4a64925ea02ff687410425d3c847a560cd5ef1c03f2c3c1b4ec08ce4f8038f"
+
+[[files]]
+file = "config/createaddition-common.toml"
+hash = "85e4609662ef31a8ef6208ae5cb0f384ae98f5700cd7ba9405dbb6a1143497a4"
 
 [[files]]
 file = "config/createappliedkinetics-common.toml"
@@ -1158,7 +1258,7 @@ hash = "17beccf6b3c5c5cc4a120a346ecd609e9709c2890c91787ab114aa98acc1659e"
 
 [[files]]
 file = "config/createpackage-server.toml"
-hash = "17deebdbf5bf4cc80c324f258c9c505865c7cb6d5066c113cdeb4bae9bf92dce"
+hash = "2cfdf6342a93ece44c0e5bf3ab8365076fab3d297732eae079fba9fe5a3e92f1"
 
 [[files]]
 file = "config/cristellib/ae2/structure_placement_config.json5"
@@ -1185,6 +1285,14 @@ file = "config/cristellib/ae2lt/structure_toggle_config.json5"
 hash = "a192da6f52d1d91f423221fc369c7e42f44e3621ccc9e4cd200ef1c50ae6d0cc"
 
 [[files]]
+file = "config/cristellib/ae2ts/structure_placement_config.json5"
+hash = "ae49b5f08847aac89d6fe2db48dcd2634667ed74cce5b0f3cc0a6d5f89882271"
+
+[[files]]
+file = "config/cristellib/ae2ts/structure_toggle_config.json5"
+hash = "b7458984494d6d967050ebc2eebdce9e01e5e1cf548762e2537570a1ae3646c6"
+
+[[files]]
 file = "config/cristellib/alexscaves/structure_placement_config.json5"
 hash = "ca3c297d7ee6a84a56d47aa795fbaeba2bf3941efc8ed8eb9a64823e9d9add93"
 
@@ -1205,12 +1313,28 @@ file = "config/cristellib/auto_config_settings.json5"
 hash = "799173b66094a241753f41af672ddf22921ca206cb88f1966d31960c89c3f99a"
 
 [[files]]
-file = "config/cristellib/betterend/structure_placement_config.json5"
+file = "config/cristellib/avaritia_expand/structure_placement_config.json5"
+hash = "36f75fa3e1765a25e44ec6e20dc2ab0f1a93945b3fc5a372b7d296b44e2ce54b"
+
+[[files]]
+file = "config/cristellib/avaritia_expand/structure_toggle_config.json5"
+hash = "451e1dd5713501245374edd076cdd1eca9b66c8d0fb49d14e93065b7cc8dea12"
+
+[[files]]
+file = "config/cristellib/betterend/structure_placement_config-had-error.json5"
 hash = "953f336cf208ecaa82dae756390d2f7618f9738e2abdf793c2cb29287f21115e"
 
 [[files]]
-file = "config/cristellib/betterend/structure_toggle_config.json5"
+file = "config/cristellib/betterend/structure_placement_config.json5"
+hash = "bcc9aec490f31e66ea8652ec58b6b189feba915b18ae29bd5bce3eea6a443e09"
+
+[[files]]
+file = "config/cristellib/betterend/structure_toggle_config-had-error.json5"
 hash = "a8d63874b5882ba5c0fa1e72c21985514b36684a6d3161cb9fef85c26c40cff6"
+
+[[files]]
+file = "config/cristellib/betterend/structure_toggle_config.json5"
+hash = "6b88e115e2ba1381adaa80b9c4d5496c6854ee764ae96c164fbe5b999375fa97"
 
 [[files]]
 file = "config/cristellib/betternether/structure_placement_config.json5"
@@ -1247,6 +1371,10 @@ hash = "8b864a6f5661a557a7844f427038dc2c2da1d5c6ddd2e1d51f19e57e816a24ce"
 [[files]]
 file = "config/cristellib/end_villager_outpost/structure_toggle_config.json5"
 hash = "aedaf5fbf31b667c803b682f68b2360006cc1ca568d042586ca0ea5da4c55940"
+
+[[files]]
+file = "config/cristellib/molecularmanipulator/structure_toggle_config.json5"
+hash = "f8948c6eb914045091f50882d8ac5d680320bee2c8598e4901ff32a50d0d8ad2"
 
 [[files]]
 file = "config/cristellib/mr_aetherial_islands/structure_placement_config.json5"
@@ -1297,6 +1425,14 @@ file = "config/cristellib/repurposed_structures/structure_toggle_config.json5"
 hash = "f3588cdfe77994e838692839567968f569312d77488d8e239ae2ab91c456a913"
 
 [[files]]
+file = "config/cristellib/the_sift/structure_placement_config.json5"
+hash = "ccb625e884db04ab80d9b3cb4cc24a70c4510e45ad4a31eb41b4b5be1c1b6635"
+
+[[files]]
+file = "config/cristellib/the_sift/structure_toggle_config.json5"
+hash = "2a134ffec938540466d953ebf3c4c86d1b14a60d9e99826fd1b283457db50f32"
+
+[[files]]
 file = "config/ctm.toml"
 hash = "b406070e0bc87961c211c5bb62b2754ed3bdba70cdf6975ecf64aff351b8d68e"
 
@@ -1310,7 +1446,7 @@ hash = "cf18c79df34368f65795bbe5ab39a58be3c61527c1bb6185ac8a90946bedb272"
 
 [[files]]
 file = "config/cucumber-tags.json"
-hash = "068884f890bae2a2516422c7562145889a70c911b3580271989e76945446bf3f"
+hash = "2d956d7b7d3f5ce1916895e912bbf71d57871a9f915814cae64ba1375b163c7f"
 
 [[files]]
 file = "config/cullleaves.json"
@@ -1334,19 +1470,35 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/data_energistics/client_preferences.json"
-hash = "30ebfa4305754f81095f6ddb5dcc50f94669607aa2673f9be33c92ee9299eed9"
+hash = "4ea50a6f81b0aa03c424e27fea98f5b215a818a27d374e980c7c7d7106fd09cf"
+
+[[files]]
+file = "config/data_energistics/client_preferences.json.corrupt-1796831520237"
+hash = "e8d57318e54671a6ae32cbccd1f9bed95208b9accb87e214786b03d9b850cf3d"
+
+[[files]]
+file = "config/data_energistics/client_preferences.json.corrupt-1796981203694"
+hash = "71cd18cae6a7365a0cacf6a23be27bffe00845504fccfc60f2f440ddce7c52ee"
 
 [[files]]
 file = "config/data_energistics/data_energistics-early.properties"
-hash = "f7102821b94b459947b5262dfc4fc20be60b663ebb5775c97809e2fa3914d342"
+hash = "295b6c96f95e334808ad796cd124128a1420a07c0fe34a4fdc7978d80741b3aa"
 
 [[files]]
 file = "config/data_energistics/data_energistics.yaml"
-hash = "b0ed268e831fa3bbdfa36d7d8ba7c3ecaa9f5a0f847f4651bbe4f8471df06953"
+hash = "ab003bdcd8debf95d75226f06a5105335ec9d4d98b119d257151207005e00727"
 
 [[files]]
 file = "config/data_energistics/data_extractor_rules.yaml"
-hash = "3f14cc9686bb2dec1739e15bfa4e28c403cbbc35bc7081a1cd585819b6df1296"
+hash = "4fd195a0a736edac072b9c9c6ed4babb12953434e7631a61f21b4729a629a92e"
+
+[[files]]
+file = "config/data_energistics/player_terminal.json"
+hash = "ae67756f6fce6c2e204b5dad7e9679e6d531697309ae171f4b7103ad9b47c7a3"
+
+[[files]]
+file = "config/data_energistics/tactical_hud.json"
+hash = "b13ee642f39029b9fee64c3be6e88d3d7960befc0f25eaa05635890f5f0a9b83"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
@@ -1377,12 +1529,28 @@ file = "config/drippyloadingscreen/options.txt"
 hash = "8d0edcad69219e217683bde3437b11318db348c7cce676c7c67de99b58f0ccd5"
 
 [[files]]
+file = "config/dungeonconfig/dungeonconfig.json5"
+hash = "f530225c8e4c650e990dd7c84a25dab41b31274d23dfc3f2445da8748593941d"
+
+[[files]]
 file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 
 [[files]]
+file = "config/dysoncubeproject-addon-common.toml"
+hash = "ee86a5d4c50913640ff9ba53064bc16855a2c40fc55b5ac8839691b1bce94083"
+
+[[files]]
+file = "config/dysoncubeproject-biological-loot.json"
+hash = "06fb137af6e0b89042ef52ffbcf028c171eb811347dae660c862d09a150a045a"
+
+[[files]]
 file = "config/dysoncubeproject/dysoncubeproject.toml"
 hash = "31c31e4ecab01a10bd50eb0de51014a385d604df6954df1e6c3080bd6bedb76b"
+
+[[files]]
+file = "config/dysoncubeproject_addon/dysoncubeproject_addon.toml"
+hash = "bb1b4f723ce152e9c6af51fc8ae19127cbb764496cfe559d3b41bd706e95fde5"
 
 [[files]]
 file = "config/easy_villagers-client.toml"
@@ -1406,7 +1574,7 @@ hash = "4a394fb3dedb2197a44c5db192018d976fdbfcf6317acffee444747e2523d79e"
 
 [[files]]
 file = "config/enderio/base-client.toml"
-hash = "c5570041f22b6187097fc94d815b924ac6c509f2912448a2c9f7318db8becec3"
+hash = "f9ae6e2003204c996e9c5df8c60139ed91543fb3eb9c835cb5f2586a579ca43b"
 
 [[files]]
 file = "config/enderio/base-common.toml"
@@ -1418,7 +1586,7 @@ hash = "203f6a2b24ba8692090b3ffd49cc2189e6771471e296410e129801c90acc367a"
 
 [[files]]
 file = "config/enderio/machines-client.toml"
-hash = "6b303454109537986add2d40f2bccaf7cde5664292add33c81d7b08ed8c92e67"
+hash = "7da5ac03ef8448720a7f8955558c9c602c3c73e38af145a47302061e8038bb41"
 
 [[files]]
 file = "config/enderio/machines-common.toml"
@@ -1430,7 +1598,7 @@ hash = "16b611c3293a17dbecf634a37776507fd102c200c3075b360534ab373d4713b7"
 
 [[files]]
 file = "config/enderio_conduit_opt-server.toml"
-hash = "780b09329d2ee3bc5c72d5390e418d76e76c0fc32681d99a48b846657b3c3ab1"
+hash = "07c715ef5f99f2c83c934b5da7726c004258cf0a524cb2898178c8648e53df0a"
 
 [[files]]
 file = "config/enderio_evolution/capacitors.toml"
@@ -1494,11 +1662,11 @@ hash = "d9bdb8e3cc95095a3bb22d0257c2b374ebf8a0b92bbeacfd1bbb62d40b7ef087"
 
 [[files]]
 file = "config/extendedae_plus-client.toml"
-hash = "8b4ec7712d4d152e19efa5e2c02c4557ec8c206b2cfc5e1cae7a7c099d8afc72"
+hash = "078a8de225fce2b96aeeea901b6fecb85c6e21ad7ac4e70494fd57ffe2e42241"
 
 [[files]]
 file = "config/extendedae_plus-server.toml"
-hash = "f0273697a6be8b20acc19fa23fe649981dec35b3a3f5d218b38d25154fe72e82"
+hash = "7b60b5a50f4b5f5fa07267937ca70d8ae09e494ee0ff00b23f5b3bc848c166a2"
 
 [[files]]
 file = "config/extendedae_plus/recipe_type_names.json"
@@ -1605,28 +1773,88 @@ file = "config/extendedterminal/addons/ReAvaritia.toml"
 hash = "b9d287dca63b343eb4e599cde28086508cf9ddc5ff9dd1b9c912ba0a03865fd3"
 
 [[files]]
+file = "config/fancymenu/assets/2026-11-20_21.05.22.png"
+hash = "9af2d7bd1da11684e2287d3121bef0b6a17cb4ab13099e6c9e4ad90ecfdb8499"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_21.10.43.png"
+hash = "352be04cdc23e90c2627e7d5d49087a72c0d657b06f849377c12c29b6f271a50"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_21.11.28.png"
+hash = "72e08a3bd00d47e7f301937c84f696c8a978e43be79c620fda1d21de3c67cd0f"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_21.20.39.png"
+hash = "f10b873e3e12331d7777057facc0328faf64486881f0b0820bf31b9671f2f700"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_21.25.40.png"
+hash = "4484f465b216535fee48d3a0852fa92496322efcb2efe2bbfca58ee39076f9b5"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_21.34.34.png"
+hash = "33cd762d2797d3f21db7b30a956bfd39c21533ae8ac3fffa29a570248ececea5"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_21.34.58.png"
+hash = "23c51ca4fe727f004cd941a28fa60d22247b69b613e9ac5651c95fdbec0bb988"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_23.34.37.png"
+hash = "0b0b670b6d246b346ed5d644f76a3db4967f47559165d45ee6ae2d5ba24a0cef"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_23.41.20.png"
+hash = "6ce65e27b99a13efac95cb2535a1a958ea04dca24885d9e08b58cba91284bbd5"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_23.41.30.png"
+hash = "d530948f671a0a56320c372cc33b763a4dd9d8aec7c6c007b7fc0796c2d65cff"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_23.41.33.png"
+hash = "a86ea5bcf918f103265f4de9d5cfa4f865e37400ce1372401bd304c23ef43b32"
+
+[[files]]
+file = "config/fancymenu/assets/2026-11-20_23.46.42.png"
+hash = "52a3014fc3143c7c725a3adb24c3e1f1843e6ab60dc21e87f61362f7d0e366c1"
+
+[[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
 hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "a62f362686ae48a81c005f0a596120b1800312364815edaa1f996e9dd5f386eb"
+hash = "d9a2ef7dc5334c8d6c77ff6d8f7f48c838067ed54e4aeb4f647ca43dbc3455c8"
 
 [[files]]
 file = "config/fancymenu/customization/creative_mode_inventory_screen_layout.txt"
-hash = "4e3b733bf62cd513e887d85f20a196926b74c25640a88c62854969939f3bae7b"
+hash = "ef9a0b9450588b2e200d54586b8b7c7af7a5992a6e487279037ad32b931d4b8c"
 
 [[files]]
 file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
-hash = "5aa2e4e6df3eebdc9c44ccf99cfe34cec9af1e5cd6d083878ecb46c27f3e2c0a"
+hash = "a2f936a3a5512643e719bfe433ba41d64efcc3168865e397539220cb7f0502c9"
+
+[[files]]
+file = "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
+hash = "1b85382f27a61f30654e1e7866b3c0f1821c4e3963a60778cbf91c24a0a2920c"
+
+[[files]]
+file = "config/fancymenu/customization/options_screen_layout.txt"
+hash = "46f0972e8ac69e436f512cbc4544911f8ee7859cf106a7e54b96805f38227eeb"
 
 [[files]]
 file = "config/fancymenu/customization/select_world_screen_layout.txt"
-hash = "ad3ee2bb2ef954bb079577fe340d02232ca4fe8aec39ef9d275ad968ca35ec81"
+hash = "63c51268c46d27260b13c6496ba4411f63a9cf208025d09ea4a190258ba2ad15"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "666dee93a511134f93606c7c01e4fa753d2b9fc5957074abd31b728f39c1316c"
+hash = "c3894e7519568905512f0b31935ae73fedf5f575a2f27046a4bedf1dd44a68bd"
+
+[[files]]
+file = "config/fancymenu/customization/universal_layout.txt"
+hash = "a48479e2b129c08dd304e32da60fa9fd0a4b467e2e6b96cec9dd742818520e8d"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -1642,7 +1870,47 @@ hash = "0a372ecd4beea4f57f39da75db09315bd77c4b776ebdc1531091c3d886bc020c"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "6df834ff0756d1d57f5ff20abcc8d5e716f7736fe38f83f390d5b4f539b407ab"
+hash = "de90188ab88e56ac9e3d155d7a8340bfa74eb5f4d044c9ffd72dc5e9c85a6ecb"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/1a2026-11-22_19.30.59.png"
+hash = "cc862462bd5801433f40d94a42f8f0adcd03b196f3019636ab0406e18322deec"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/2026-11-20_21.05.22.png"
+hash = "9af2d7bd1da11684e2287d3121bef0b6a17cb4ab13099e6c9e4ad90ecfdb8499"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/2026-11-20_21.20.39.png"
+hash = "f10b873e3e12331d7777057facc0328faf64486881f0b0820bf31b9671f2f700"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/2026-11-20_23.34.37.png"
+hash = "0b0b670b6d246b346ed5d644f76a3db4967f47559165d45ee6ae2d5ba24a0cef"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/2026-11-20_23.41.30.png"
+hash = "d530948f671a0a56320c372cc33b763a4dd9d8aec7c6c007b7fc0796c2d65cff"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/2026-11-20_23.46.42.png"
+hash = "52a3014fc3143c7c725a3adb24c3e1f1843e6ab60dc21e87f61362f7d0e366c1"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/2026-11-22_19.46.51.png"
+hash = "55e361be748975920459dc39dde167160169d85c9a0f5fb808d76397b67f3c6c"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/e2026-11-20_21.10.43.png"
+hash = "352be04cdc23e90c2627e7d5d49087a72c0d657b06f849377c12c29b6f271a50"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/images/k2026-11-20_21.34.34.png"
+hash = "33cd762d2797d3f21db7b30a956bfd39c21533ae8ac3fffa29a570248ececea5"
+
+[[files]]
+file = "config/fancymenu/slideshows/Antr/properties.txt"
+hash = "733e230ac358d0fc7542a444cef32679a0b5dcda01d656323c99dc31c2b3c986"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -1734,7 +2002,7 @@ hash = "28e28b4bd80833d08b04ffc3d054f2fc435dfac96ee014c8cc8b3dc49e8ba961"
 
 [[files]]
 file = "config/fluxnetworks-server.toml"
-hash = "598f3bdb74d030f2f5b50c38ae9436610302f3b3e08165b1fcdbec3397ca763a"
+hash = "b966d1ad941e64c7273e12c6d8719e7f901c7edfc969889b56a370acf5629f99"
 
 [[files]]
 file = "config/flywheel-client.toml"
@@ -1762,7 +2030,7 @@ hash = "d7758765c46e7dcceb15b7534aa42afc0e104c90a8fabcf961395d668ee16035"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "d5e9dd9ba809e56f4d69721e6c4fd5bc8a33c828fa083648489b8786683abb10"
+hash = "b89b48fcb5480828c29354b8daec292fb4de4ad73ca4a0466acbd1ba4f11c3cb"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -1778,7 +2046,7 @@ hash = "d195e1963435cacc250e25270159bb693039ffc3ebfe2d63061cd0db50c4cd27"
 
 [[files]]
 file = "config/ftblibrary-client.snbt"
-hash = "09c323f3642658c74edc0182b2d9b78156ee73343d654a4d73efd5a4f59b3949"
+hash = "1e0fd94053bc144bd3a88adf33f2d6016e5547562ce45625f866edd826a28d7e"
 
 [[files]]
 file = "config/ftbqopt.snbt"
@@ -1790,11 +2058,11 @@ hash = "da843f1682558acda4c12c0f99b789a0fb7788ca1fd999c4f80163905aec643f"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "68c25bee6afcddb76d8e40b72a5aa3658fc93d105014bc7dfaa63f2a63f617e4"
+hash = "57076790173f1354645a459d5b3d7b3019f4906e2315e7965e2d9975041b4d22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/0024b224c32f3aaa.snbt"
-hash = "66bb468a9a0fd7387580be4f93ca4cec6bd63cab84639f57b367018751139203"
+hash = "ca20b7a7713d54ce1d0ddd027f58afcd66b3d9e586e2c03e4f7f20ef8db03f36"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/0405ba37b725a658.snbt"
@@ -1802,19 +2070,23 @@ hash = "65ba45caafbf5937777bb79814773ccaf7fbe3e957e17ad97dfcdd439a8caecb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/0b1367cf8f44559f.snbt"
-hash = "677e1e41ae2823c4996e56ad3d7e5e470e17f85ec7978f5d8b5f7ce68df5a87b"
+hash = "c48c508daea4dc144e580d0f77ba187f429cd76646d4a8c5cac28ac64057cc82"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/0b96aafbdf5609cc.snbt"
+hash = "3176ede9aa7eb7cec7ec2a9f4d244757b29e73d63604fb4bdd0bb2d553dfff06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/0dd572a244e06e7d.snbt"
-hash = "61e67b0d7af1ac1c670e964be0591c697b45f59f781839d190935fb7994b0fce"
+hash = "4811df747d5d52ab46e7da81f7770dc8560b972cbb7d9bcbb5b1aa16aad6f30b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3271a6fd85993c9f.snbt"
-hash = "382338c41f77bbcd282a07c84374dc4eac0a5e0b223c5d9e02e2ac771c704986"
+hash = "bed6675959891aaceac03499b47aa7e4aafa3e0fc2a7a6f2f33e699e93772a9f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/359a0dee7d548e7b.snbt"
-hash = "898895d3898247f0ce0ef0e0c089aea977da07d4094ceb56e0f72703d4308473"
+hash = "9b89c91b88375c03dd224f459099dd6f186b0a928db26c83e756aeddf431ea93"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/36bda08d710fa6e8.snbt"
@@ -1822,35 +2094,59 @@ hash = "cf563bc23b17b053bfb12391dbf0d894ef008d5e2eb11fd51694dd3e8b7c138f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3c368d9cf1768b00.snbt"
-hash = "106d22e8aea60bc362e88d7b4b19e71be3507f7eb6e0051cc0f665b4db8c0041"
+hash = "5aa6b7998bf8e610d8a6d4143d95a8820c55c9f68d4d1aed1bf52126e4838f14"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/449a2f1a45012ca7.snbt"
-hash = "60d22cc0a666d6ef49c54bc9159b9ca273ae6b0c1b2179c857a7655ba5233554"
+hash = "f3ba6c524ccabc3265cf303b2cc440b247e0251bfefa45ad81215b3a91e00c4c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/44b52c365ff6aa21.snbt"
-hash = "7dfd4e4ceab398f3bfcaf08a970c20608b5e74048ab0a0b6211cb1dbbaf196a1"
+hash = "a6b545c30bda418d6f9423da1d5d7c6d0fe8f364cb81c6ab3f3632b888d5c81a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/53c70006fd9f0fb1.snbt"
-hash = "7236c999298d340838764c43a9560396a379034816ece9f7179e2a52f79cc567"
+hash = "81f1cb6e18976c841856b08a7311933ab64aa8469f620dfafe8747cc7ff428cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/56fc5b5f6e146d99.snbt"
-hash = "b93da59f18d7ea8677b65a15e7d923a46fd6a4def5dfe8090c64b141bcd0f443"
+hash = "0a119e2aee9942d0fee8601fbd304de65ec9e9a2553875ea471478c6f42aa381"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/5ce19a461f2b55d4.snbt"
+hash = "377e712991b64b2d9f64365d3d4144a3eab512d464a5e398de946b5954dc1085"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/6.snbt"
+hash = "2cd810ba55016aa5963ac200cbdffc804b9a0a8c54ea645bb5d9246a4c7e3967"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/64aacb09be73225c.snbt"
+hash = "b31536dc9fc82a73f17c2300b59c84e6d079611dedffd2c27b88328ec1f6ef61"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/6ff249b045084b5b.snbt"
-hash = "18351416755085ab598817dd88b5771167452dfd9dcb2e836c376ddf2e851511"
+hash = "a95e929c9d3b03a9e34dada48a4a1052b77cdfff5e4d8374f02d5703f9d2e281"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/71b13d481c6bd5d0.snbt"
-hash = "9cec9e922912b20342f8f63773d499a5c9feda6ca376dcb08bd017b7be0d0267"
+hash = "afe35ddc75b895a61d0fcc707b61bae9472b11076f15f06d741e6c2bf315b10c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/72a18ae4be247448.snbt"
+hash = "1f816e9da341baf2b48d87bdda7b87f59127dfc963a13fbe1e64cbb1997a8902"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/7766d05f9301c10a.snbt"
-hash = "d8c3f69bce5b16dccb9c66acd8286b9c6021e3a90659322580e6381bbe628579"
+hash = "181710d37c8937b56698324d94a7d9c0959544644c31c6aee62fbabb50b94f56"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/8.snbt"
+hash = "88fa89fac6496028f6ccec4de74f551d85146d026b3358dae4db7dae9be195ac"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/9.snbt"
+hash = "ba418bfeecd1e2d3e42cbf1954ead1dc307055e9548ecfd1d226545d9bfc58dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aae__eae.snbt"
@@ -1858,19 +2154,23 @@ hash = "5cf9d800df597e94d169fe2eebd395f137a50b804633a8d33e1c600b0fe70fb4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae.snbt"
-hash = "d894ccfaabfe2983127c4cd2af4989de83f0dd2cfd675b907f459ad4c3065016"
+hash = "bb95b2417296d715a707c65c07a3876b595093edab10a99a391ad401ebbaa1d8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ae2.snbt"
+hash = "f39ba0c3f8efb3899c01887a7e2c784e55ef7dbd407678de2b82018a07896baf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae_19c6d8cf8e60c39b.snbt"
-hash = "44d61f5c938a392e9488c90e6b9668ffe8782a8e3abac6a7abfbaaebb50f3703"
+hash = "fd9d34d41e51de26c65accb972dda8685a0706e1ec286eab0cc7523ee450c76b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae_6e3d7c0ef3fab854.snbt"
-hash = "b7c8dc9fd04fa5a318fa5c966252794daacf4dc3492dfb1ba5911f534e95d199"
+hash = "5aa7434742f46e9deb4d1eee323a25b5ed964d41690e8c45286ec0699ac1743b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/eco.snbt"
-hash = "1034fa49dc88b24d61337fa8f925f74250a2e80e37dc370921bf3f21bc30b75a"
+hash = "ba18aecf88202b486f1c4470de66946cf93ece440c162e0d150ad767f0684bd1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/extended_ae_plus.snbt"
@@ -1878,7 +2178,7 @@ hash = "b8b0e4679611abf704696f53f9e98a0789585b27c414d9d0ae0deb7005a925a6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/me.snbt"
-hash = "969949ea61f6202d67f3acbf740f4efa9eb5b54300e717e27ededb2d61841838"
+hash = "007369d577baa0757018e69d7d7de5ffd6df62602fb27312088883007942f007"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mek.snbt"
@@ -1886,23 +2186,27 @@ hash = "f1eb4806a92d4a7f0a8b037e30110b554befdee63414a91d5938d5ad4b14d1e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecraft.snbt"
-hash = "5409b27510a84a459a0fee1573ec262d05bbb1752185805a3caa73283fc04bc6"
+hash = "6936e5bdf61b05683ae819e8603560e8102babf75d9fe0c82230b49ee4139072"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mmcr.snbt"
+hash = "44e8ec52c8ca3f9fccc5ada8288e7c3dbcc391efe24fae94c5af32a86ba8d806"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/neo_eco.snbt"
-hash = "f171e7d88511f358ef6bfc9467d95803822f35138125830b28bfa2a8d114c0cc"
+hash = "9e49bcc970e65ec2c1c38e9a6e23c116d56c468f51ed949b292ff73c6440ce57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/omni.snbt"
-hash = "ac3b92577c33d62ebd985eed0f5473930a2f9dd1f91af30b9609ad2ef40a52e8"
+hash = "944944910d1698e3c217a6324e4a4b3ff0e90a08ffdedf768b2055ab036796e8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/readme.snbt"
-hash = "df5d6c05cea93bbe9500319a39c1f351803044c38ae234f33dc98e8d6d4d3bbc"
+hash = "eb1093a7926760ebeb21cf11fd5dae66ca40292673951c4bab6002546d1377bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ufo.snbt"
-hash = "ba366dd3d011d6b885526e3697d725352e6772062fb015f4bd042faa87c9c3b8"
+hash = "133c714bec119261abf4f4506dabc1128a49375303ca11375f5a8fd2593e94ed"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1914,7 +2218,7 @@ hash = "05e2ebd3e27853c7ae7c6b75a974b53a2e6c395a01eceb1b9a5c2233860fc0c7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "320b1b0696513bf2a97648d1b03fb792888a3028135031e4f536a611dc4e2c31"
+hash = "d1f79b8cd7f49136f651e8e0ac8c00940987fc3504ef8265d29121e4acea6b0f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/04054187831cbe4c.snbt"
@@ -1925,12 +2229,536 @@ file = "config/ftbquests/quests/reward_tables/0a098d0edd038058.snbt"
 hash = "325b21616c3ad6306869ca62fb48eb803eab9b33c0511b990778ca379b2b86aa"
 
 [[files]]
+file = "config/ftbquests/quests/reward_tables/1364ba911ad28a51.snbt"
+hash = "3e4bd125a0808aaa6538c625842a17c583aaff05ed34263b7cbb8353c1344704"
+
+[[files]]
 file = "config/ftbquests/quests/reward_tables/76a2fa0d53f04523.snbt"
 hash = "e59d798ffcafd2feeeb7e9105970cafddc4b05bb2478efb311b819f536f1d191"
 
 [[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapter_groups.snbt"
+hash = "57076790173f1354645a459d5b3d7b3019f4906e2315e7965e2d9975041b4d22"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/0024b224c32f3aaa.snbt"
+hash = "2456b3b18c02d2765a53d2c79787daccc4ccf15f0351ed1ebb572ef42983a747"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/0405ba37b725a658.snbt"
+hash = "65ba45caafbf5937777bb79814773ccaf7fbe3e957e17ad97dfcdd439a8caecb"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/0b1367cf8f44559f.snbt"
+hash = "677e1e41ae2823c4996e56ad3d7e5e470e17f85ec7978f5d8b5f7ce68df5a87b"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/0b96aafbdf5609cc.snbt"
+hash = "ef0413184a18aad00863275cffeb00db87a8ae2b9a89e6c626e123f2a5853bcd"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/0dd572a244e06e7d.snbt"
+hash = "61e67b0d7af1ac1c670e964be0591c697b45f59f781839d190935fb7994b0fce"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/3271a6fd85993c9f.snbt"
+hash = "e11c49b24444db4db23a66688a6fefbdbe3b29375cebc308ecad4627a57d0f33"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/359a0dee7d548e7b.snbt"
+hash = "898895d3898247f0ce0ef0e0c089aea977da07d4094ceb56e0f72703d4308473"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/36bda08d710fa6e8.snbt"
+hash = "cf563bc23b17b053bfb12391dbf0d894ef008d5e2eb11fd51694dd3e8b7c138f"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/3c368d9cf1768b00.snbt"
+hash = "9d63dbceb9e47806c9d759b34b0f0f5a9f4e43649185816218c0d5a1df6b407b"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/449a2f1a45012ca7.snbt"
+hash = "6a2fe49ddaf496bb1dda2df82bc616650bbd48d8339dff09953082d0dd4952b8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/44b52c365ff6aa21.snbt"
+hash = "7dfd4e4ceab398f3bfcaf08a970c20608b5e74048ab0a0b6211cb1dbbaf196a1"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/53c70006fd9f0fb1.snbt"
+hash = "7236c999298d340838764c43a9560396a379034816ece9f7179e2a52f79cc567"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/56fc5b5f6e146d99.snbt"
+hash = "b93da59f18d7ea8677b65a15e7d923a46fd6a4def5dfe8090c64b141bcd0f443"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/5ce19a461f2b55d4.snbt"
+hash = "779ec91559c798a7beea705a41326918af89dd422e21677b913a47c0118fb22c"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/6.snbt"
+hash = "f639f5d7b9d969791b4131cf42031a7eb46ba0f5bab50c8b3c3c9f760662217f"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/64aacb09be73225c.snbt"
+hash = "da1cca2986f90e894a2a2526d63bd42988fe33b5671dabe5d29f328e7a0a89da"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/6ff249b045084b5b.snbt"
+hash = "18351416755085ab598817dd88b5771167452dfd9dcb2e836c376ddf2e851511"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/71b13d481c6bd5d0.snbt"
+hash = "22fae5461f4d064b032ca768e6994153a3df8eca1179c1969fd2632392492208"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/72a18ae4be247448.snbt"
+hash = "1f816e9da341baf2b48d87bdda7b87f59127dfc963a13fbe1e64cbb1997a8902"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/7766d05f9301c10a.snbt"
+hash = "af1a22f1d42d3152c60414e665c9e6761c1f69ac7327636779a2d81d3d5e2f78"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/8.snbt"
+hash = "142e466a9fefb4b06db832ea9890753d96b3a80ecbf3f6da830a9cc2d01dde47"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/9.snbt"
+hash = "ba418bfeecd1e2d3e42cbf1954ead1dc307055e9548ecfd1d226545d9bfc58dd"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/aae__eae.snbt"
+hash = "5cf9d800df597e94d169fe2eebd395f137a50b804633a8d33e1c600b0fe70fb4"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/ae.snbt"
+hash = "eba93b27e0c58ef7b63eabae1ab996fa29dbf461c25abb97c74285ea0dcade45"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/ae2.snbt"
+hash = "065a270f243bce5fc0f6af7e1dcba2c6051cc87976683941f536a08531756fa2"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/ae_19c6d8cf8e60c39b.snbt"
+hash = "44d61f5c938a392e9488c90e6b9668ffe8782a8e3abac6a7abfbaaebb50f3703"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/ae_6e3d7c0ef3fab854.snbt"
+hash = "1fdc28e26704aa5fd2472d4af00528020f04d3f3e205a156be73a8ac3fd9d853"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/eco.snbt"
+hash = "1034fa49dc88b24d61337fa8f925f74250a2e80e37dc370921bf3f21bc30b75a"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/extended_ae_plus.snbt"
+hash = "b8b0e4679611abf704696f53f9e98a0789585b27c414d9d0ae0deb7005a925a6"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/me.snbt"
+hash = "969949ea61f6202d67f3acbf740f4efa9eb5b54300e717e27ededb2d61841838"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/mek.snbt"
+hash = "f1eb4806a92d4a7f0a8b037e30110b554befdee63414a91d5938d5ad4b14d1e7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/minecraft.snbt"
+hash = "5409b27510a84a459a0fee1573ec262d05bbb1752185805a3caa73283fc04bc6"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/neo_eco.snbt"
+hash = "f171e7d88511f358ef6bfc9467d95803822f35138125830b28bfa2a8d114c0cc"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/omni.snbt"
+hash = "ac3b92577c33d62ebd985eed0f5473930a2f9dd1f91af30b9609ad2ef40a52e8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/readme.snbt"
+hash = "ed118217d596e3b30d81408a06fccdd7f361a1ad79028f2882200b3518b06ec8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/chapters/ufo.snbt"
+hash = "ba366dd3d011d6b885526e3697d725352e6772062fb015f4bd042faa87c9c3b8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/data.snbt"
+hash = "a24299e9394f007f45256ed114939d3efe0db7d2181e418c5308662d0e624b1c"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/lang/en_us.snbt"
+hash = "05e2ebd3e27853c7ae7c6b75a974b53a2e6c395a01eceb1b9a5c2233860fc0c7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/lang/zh_cn.snbt"
+hash = "088bf1524cb9f0f43899509cc7ebaa781d7b6b3ac413efd33b9aa93b7d52ff68"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/reward_tables/04054187831cbe4c.snbt"
+hash = "15e65aaaa6b870a8de2779e169c9d3a8df08dac9ed9eb10a1a1b6f05e61917d7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/reward_tables/0a098d0edd038058.snbt"
+hash = "325b21616c3ad6306869ca62fb48eb803eab9b33c0511b990778ca379b2b86aa"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/reward_tables/1364ba911ad28a51.snbt"
+hash = "3e4bd125a0808aaa6538c625842a17c583aaff05ed34263b7cbb8353c1344704"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix2_1796480436521/reward_tables/76a2fa0d53f04523.snbt"
+hash = "e59d798ffcafd2feeeb7e9105970cafddc4b05bb2478efb311b819f536f1d191"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapter_groups.snbt"
+hash = "68c25bee6afcddb76d8e40b72a5aa3658fc93d105014bc7dfaa63f2a63f617e4"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/0024b224c32f3aaa.snbt"
+hash = "b23e5ee629e3bd4a1046b282a5ad3925ebc4b0ea0c7112996584c9b91765210b"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/0405ba37b725a658.snbt"
+hash = "65ba45caafbf5937777bb79814773ccaf7fbe3e957e17ad97dfcdd439a8caecb"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/0b1367cf8f44559f.snbt"
+hash = "677e1e41ae2823c4996e56ad3d7e5e470e17f85ec7978f5d8b5f7ce68df5a87b"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/0dd572a244e06e7d.snbt"
+hash = "61e67b0d7af1ac1c670e964be0591c697b45f59f781839d190935fb7994b0fce"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/3271a6fd85993c9f.snbt"
+hash = "d7b82a7cb200512f99e01a3fe21224fdfcc9fdc8e0456399f8bde363631f1914"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/359a0dee7d548e7b.snbt"
+hash = "898895d3898247f0ce0ef0e0c089aea977da07d4094ceb56e0f72703d4308473"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/36bda08d710fa6e8.snbt"
+hash = "cf563bc23b17b053bfb12391dbf0d894ef008d5e2eb11fd51694dd3e8b7c138f"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/3c368d9cf1768b00.snbt"
+hash = "9d63dbceb9e47806c9d759b34b0f0f5a9f4e43649185816218c0d5a1df6b407b"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/449a2f1a45012ca7.snbt"
+hash = "aabfd17685625c2543ab583c95b99e95c59aa72a96ca51c79eae0d30e15224bf"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/44b52c365ff6aa21.snbt"
+hash = "7dfd4e4ceab398f3bfcaf08a970c20608b5e74048ab0a0b6211cb1dbbaf196a1"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/53c70006fd9f0fb1.snbt"
+hash = "7236c999298d340838764c43a9560396a379034816ece9f7179e2a52f79cc567"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/56fc5b5f6e146d99.snbt"
+hash = "b93da59f18d7ea8677b65a15e7d923a46fd6a4def5dfe8090c64b141bcd0f443"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/5ce19a461f2b55d4.snbt"
+hash = "0d3e91f10b5e80de4a77d250af3c1298810ab2e4a31d6d2c73610e5f1e3b9957"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/6.snbt"
+hash = "299437fdb6b13bca1c292448e53b29d50ee7ad14807c9d3c39a8aed571c09ab3"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/6ff249b045084b5b.snbt"
+hash = "18351416755085ab598817dd88b5771167452dfd9dcb2e836c376ddf2e851511"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/71b13d481c6bd5d0.snbt"
+hash = "22fae5461f4d064b032ca768e6994153a3df8eca1179c1969fd2632392492208"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/72a18ae4be247448.snbt"
+hash = "1f816e9da341baf2b48d87bdda7b87f59127dfc963a13fbe1e64cbb1997a8902"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/7766d05f9301c10a.snbt"
+hash = "af1a22f1d42d3152c60414e665c9e6761c1f69ac7327636779a2d81d3d5e2f78"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/8.snbt"
+hash = "3de0a2f181b5a5783e72cfd219e647146b6fb92dbb4f696ba7610d44ba125b2f"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/9.snbt"
+hash = "d1b6559c5f0489f84ad07b5408f1efdead7dd8f21b5753300ad514975233cbe7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/aae__eae.snbt"
+hash = "5cf9d800df597e94d169fe2eebd395f137a50b804633a8d33e1c600b0fe70fb4"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/ae.snbt"
+hash = "eba93b27e0c58ef7b63eabae1ab996fa29dbf461c25abb97c74285ea0dcade45"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/ae_19c6d8cf8e60c39b.snbt"
+hash = "44d61f5c938a392e9488c90e6b9668ffe8782a8e3abac6a7abfbaaebb50f3703"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/ae_6e3d7c0ef3fab854.snbt"
+hash = "1fdc28e26704aa5fd2472d4af00528020f04d3f3e205a156be73a8ac3fd9d853"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/eco.snbt"
+hash = "1034fa49dc88b24d61337fa8f925f74250a2e80e37dc370921bf3f21bc30b75a"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/extended_ae_plus.snbt"
+hash = "b8b0e4679611abf704696f53f9e98a0789585b27c414d9d0ae0deb7005a925a6"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/me.snbt"
+hash = "969949ea61f6202d67f3acbf740f4efa9eb5b54300e717e27ededb2d61841838"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/mek.snbt"
+hash = "f1eb4806a92d4a7f0a8b037e30110b554befdee63414a91d5938d5ad4b14d1e7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/minecraft.snbt"
+hash = "5409b27510a84a459a0fee1573ec262d05bbb1752185805a3caa73283fc04bc6"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/neo_eco.snbt"
+hash = "f171e7d88511f358ef6bfc9467d95803822f35138125830b28bfa2a8d114c0cc"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/omni.snbt"
+hash = "ac3b92577c33d62ebd985eed0f5473930a2f9dd1f91af30b9609ad2ef40a52e8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/readme.snbt"
+hash = "ed118217d596e3b30d81408a06fccdd7f361a1ad79028f2882200b3518b06ec8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/chapters/ufo.snbt"
+hash = "ba366dd3d011d6b885526e3697d725352e6772062fb015f4bd042faa87c9c3b8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/data.snbt"
+hash = "a24299e9394f007f45256ed114939d3efe0db7d2181e418c5308662d0e624b1c"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/lang/en_us.snbt"
+hash = "05e2ebd3e27853c7ae7c6b75a974b53a2e6c395a01eceb1b9a5c2233860fc0c7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/lang/zh_cn.snbt"
+hash = "e5b40808350f60978276afe21fb530aa5f8457e2d3ca90562185fed4ffecd074"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/reward_tables/04054187831cbe4c.snbt"
+hash = "15e65aaaa6b870a8de2779e169c9d3a8df08dac9ed9eb10a1a1b6f05e61917d7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/reward_tables/0a098d0edd038058.snbt"
+hash = "325b21616c3ad6306869ca62fb48eb803eab9b33c0511b990778ca379b2b86aa"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/reward_tables/1364ba911ad28a51.snbt"
+hash = "3e4bd125a0808aaa6538c625842a17c583aaff05ed34263b7cbb8353c1344704"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_de_missing_fix_1796394302945/reward_tables/76a2fa0d53f04523.snbt"
+hash = "e59d798ffcafd2feeeb7e9105970cafddc4b05bb2478efb311b819f536f1d191"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapter_groups.snbt"
+hash = "57076790173f1354645a459d5b3d7b3019f4906e2315e7965e2d9975041b4d22"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/0024b224c32f3aaa.snbt"
+hash = "2adcccf7ba7b7303ce6eb79d5a6eaf90c9a88d7daf906acc0b0a0021f4b3b5d4"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/0405ba37b725a658.snbt"
+hash = "65ba45caafbf5937777bb79814773ccaf7fbe3e957e17ad97dfcdd439a8caecb"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/0b1367cf8f44559f.snbt"
+hash = "c48c508daea4dc144e580d0f77ba187f429cd76646d4a8c5cac28ac64057cc82"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/0b96aafbdf5609cc.snbt"
+hash = "3176ede9aa7eb7cec7ec2a9f4d244757b29e73d63604fb4bdd0bb2d553dfff06"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/0dd572a244e06e7d.snbt"
+hash = "4811df747d5d52ab46e7da81f7770dc8560b972cbb7d9bcbb5b1aa16aad6f30b"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/3271a6fd85993c9f.snbt"
+hash = "0800d15c5c335ade25bf2e7609f1a07cae21c3441f1c6cc7ca25cbac79a01e39"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/359a0dee7d548e7b.snbt"
+hash = "9b89c91b88375c03dd224f459099dd6f186b0a928db26c83e756aeddf431ea93"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/36bda08d710fa6e8.snbt"
+hash = "cf563bc23b17b053bfb12391dbf0d894ef008d5e2eb11fd51694dd3e8b7c138f"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/3c368d9cf1768b00.snbt"
+hash = "5aa6b7998bf8e610d8a6d4143d95a8820c55c9f68d4d1aed1bf52126e4838f14"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/449a2f1a45012ca7.snbt"
+hash = "208e7b1b5fa4bf8c422b4c3219764ec8e93424b84eae60cdc3f4a26c8033b0fa"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/44b52c365ff6aa21.snbt"
+hash = "a6b545c30bda418d6f9423da1d5d7c6d0fe8f364cb81c6ab3f3632b888d5c81a"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/53c70006fd9f0fb1.snbt"
+hash = "81f1cb6e18976c841856b08a7311933ab64aa8469f620dfafe8747cc7ff428cd"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/56fc5b5f6e146d99.snbt"
+hash = "0a119e2aee9942d0fee8601fbd304de65ec9e9a2553875ea471478c6f42aa381"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/5ce19a461f2b55d4.snbt"
+hash = "137a18c0dc754d56196be7eed7f8dc8f15f9361c54aa69d01cd49b0b6cfdf95e"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/6.snbt"
+hash = "b3ec18af0a25c2ba5eb42ca487ffef137cd7bf9724501d2319430cc684ea03f2"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/64aacb09be73225c.snbt"
+hash = "b31536dc9fc82a73f17c2300b59c84e6d079611dedffd2c27b88328ec1f6ef61"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/6ff249b045084b5b.snbt"
+hash = "a95e929c9d3b03a9e34dada48a4a1052b77cdfff5e4d8374f02d5703f9d2e281"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/71b13d481c6bd5d0.snbt"
+hash = "afe35ddc75b895a61d0fcc707b61bae9472b11076f15f06d741e6c2bf315b10c"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/72a18ae4be247448.snbt"
+hash = "1f816e9da341baf2b48d87bdda7b87f59127dfc963a13fbe1e64cbb1997a8902"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/7766d05f9301c10a.snbt"
+hash = "02bd1a9422934c7cd6e88ee7612e65b12e86d4937c8b0241e997350fbb29d6c5"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/8.snbt"
+hash = "88fa89fac6496028f6ccec4de74f551d85146d026b3358dae4db7dae9be195ac"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/9.snbt"
+hash = "ba418bfeecd1e2d3e42cbf1954ead1dc307055e9548ecfd1d226545d9bfc58dd"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/aae__eae.snbt"
+hash = "5cf9d800df597e94d169fe2eebd395f137a50b804633a8d33e1c600b0fe70fb4"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/ae.snbt"
+hash = "bb95b2417296d715a707c65c07a3876b595093edab10a99a391ad401ebbaa1d8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/ae2.snbt"
+hash = "f39ba0c3f8efb3899c01887a7e2c784e55ef7dbd407678de2b82018a07896baf"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/ae_19c6d8cf8e60c39b.snbt"
+hash = "fd9d34d41e51de26c65accb972dda8685a0706e1ec286eab0cc7523ee450c76b"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/ae_6e3d7c0ef3fab854.snbt"
+hash = "9902a5f86f5100ca576ce5ca30adb8e36c8cf51a7541dc7b1dcd1bc4fd5d04a5"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/eco.snbt"
+hash = "ba18aecf88202b486f1c4470de66946cf93ece440c162e0d150ad767f0684bd1"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/extended_ae_plus.snbt"
+hash = "b8b0e4679611abf704696f53f9e98a0789585b27c414d9d0ae0deb7005a925a6"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/me.snbt"
+hash = "007369d577baa0757018e69d7d7de5ffd6df62602fb27312088883007942f007"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/mek.snbt"
+hash = "f1eb4806a92d4a7f0a8b037e30110b554befdee63414a91d5938d5ad4b14d1e7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/minecraft.snbt"
+hash = "6936e5bdf61b05683ae819e8603560e8102babf75d9fe0c82230b49ee4139072"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/mmcr.snbt"
+hash = "44e8ec52c8ca3f9fccc5ada8288e7c3dbcc391efe24fae94c5af32a86ba8d806"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/neo_eco.snbt"
+hash = "9e49bcc970e65ec2c1c38e9a6e23c116d56c468f51ed949b292ff73c6440ce57"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/omni.snbt"
+hash = "944944910d1698e3c217a6324e4a4b3ff0e90a08ffdedf768b2055ab036796e8"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/readme.snbt"
+hash = "eb1093a7926760ebeb21cf11fd5dae66ca40292673951c4bab6002546d1377bc"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/chapters/ufo.snbt"
+hash = "133c714bec119261abf4f4506dabc1128a49375303ca11375f5a8fd2593e94ed"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/data.snbt"
+hash = "a24299e9394f007f45256ed114939d3efe0db7d2181e418c5308662d0e624b1c"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/lang/en_us.snbt"
+hash = "05e2ebd3e27853c7ae7c6b75a974b53a2e6c395a01eceb1b9a5c2233860fc0c7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/lang/zh_cn.snbt"
+hash = "dbb230061543204f9e6d8d1e1bcc852fbccbf011097436dea3dbfa72970267e4"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/reward_tables/04054187831cbe4c.snbt"
+hash = "15e65aaaa6b870a8de2779e169c9d3a8df08dac9ed9eb10a1a1b6f05e61917d7"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/reward_tables/0a098d0edd038058.snbt"
+hash = "325b21616c3ad6306869ca62fb48eb803eab9b33c0511b990778ca379b2b86aa"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/reward_tables/1364ba911ad28a51.snbt"
+hash = "3e4bd125a0808aaa6538c625842a17c583aaff05ed34263b7cbb8353c1344704"
+
+[[files]]
+file = "config/ftbquests/quests_bak_before_mekin_restore_20261212172330/reward_tables/76a2fa0d53f04523.snbt"
+hash = "e59d798ffcafd2feeeb7e9105970cafddc4b05bb2478efb311b819f536f1d191"
+
+[[files]]
 file = "config/ftbteams-server.snbt"
-hash = "2ef5e2dca3a653ced3f3981a85a32832fb3716caa5fa05e233f50ab16044a2c4"
+hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
 
 [[files]]
 file = "config/ftbultimine-client.snbt"
@@ -1961,6 +2789,10 @@ file = "config/guideme.toml"
 hash = "e4f58ced20ccf200592141f4afcad54a0d33faa6b672a90e58781c1a8183a036"
 
 [[files]]
+file = "config/i18nupdatemod.json"
+hash = "785307011f377498508efeb12174777225d70709d633421cbbacdaa642c07627"
+
+[[files]]
 file = "config/imblocker.json"
 hash = "dd5a59bd1eead68ae64f6c6107b49cd5df493043bef436c35898c9426cf16723"
 
@@ -1986,7 +2818,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "b812d2be054e6a74f5a383bcdea1dfbf4130268f039914b93f36c8b3753e2f78"
+hash = "2849dd84b3d89a36cfcd693f89d99bbb6ed961b90a36243b80a7ae44dc35bf5d"
 
 [[files]]
 file = "config/ironfurnaces-common.toml"
@@ -2010,15 +2842,15 @@ hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
 
 [[files]]
 file = "config/jade/plugins.json"
-hash = "66f0b876bf6c1ad546b90f93814aa6154a303536d689f7d40b0f1794452f4903"
+hash = "c30fd4370cf2702b271ac639365013c13865098ec161482af3baec1de736133c"
 
 [[files]]
 file = "config/jade/sort-order.json"
-hash = "debd3f6eeab2701f89310996c2e4ef0078182addd04c22579d1cc028d6c0432f"
+hash = "112f0d38b4a016c760202bd691a4ca8c983fd7322dfff6c20f66c32cd50b668f"
 
 [[files]]
 file = "config/jdte/jdte.toml"
-hash = "ff0a3e7dcffd9c53ae5914c6338e1df32575517d44e68ec7ec89b84e65390b74"
+hash = "8d0326167766abeb75f991668880035e374ca70908bb6c9c7082013641473fee"
 
 [[files]]
 file = "config/jdte/time-accelerator-local.toml"
@@ -2050,15 +2882,27 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
-hash = "8fc2bc0d54df4f314b8a900f3e7b0eed03de86a57c0a7ad16ed2a6e7e5414b70"
+hash = "465448cabb78f5044cec3cd6fc1f9d5ac2b57406352634f180a0d614c41807a8"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini.bak.1"
-hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+hash = "8fc2bc0d54df4f314b8a900f3e7b0eed03de86a57c0a7ad16ed2a6e7e5414b70"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini.bak.2"
-hash = "aa4ef758061013cfdac67aafb156d267f31b05ab9f6beeb048075ac8d41c379f"
+hash = "465448cabb78f5044cec3cd6fc1f9d5ac2b57406352634f180a0d614c41807a8"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini.bak.3"
+hash = "8fc2bc0d54df4f314b8a900f3e7b0eed03de86a57c0a7ad16ed2a6e7e5414b70"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini.bak.4"
+hash = "465448cabb78f5044cec3cd6fc1f9d5ac2b57406352634f180a0d614c41807a8"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini.bak.5"
+hash = "8fc2bc0d54df4f314b8a900f3e7b0eed03de86a57c0a7ad16ed2a6e7e5414b70"
 
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
@@ -2074,27 +2918,39 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "5b57d8774911c292036fe85058eddb4643cbbbc1d6a520e9ea9f9f2bb0bd436f"
+hash = "2ec0f2f12da3006c78d780451e0a8e432b29bb209be25e1eb5d8ce15d565afef"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
-hash = "67df50897e66271ffe2d2323e75fa68f557acbb5a64f5eeafdefd67516c734ae"
+hash = "4870a7550da77cf1cb3b096682956b78bac802cd804181774413d242358f42cf"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "85744af0a4e8c85c87659224d74d8d0a0c995073ded25473bb31cb5266244fd3"
+hash = "9b6317523001d52a6699510e7ba5611045a72e7ef29377600a88f41392aa318a"
 
 [[files]]
 file = "config/jei/client/jei-client.ini.bak.1"
-hash = "1df94cf9a97c6889e9fac544a276b91d7b990d96ea981ef76a015a7fd330ccf5"
+hash = "468e46d3b2a830c5e7a6a455d5ed01c1d0b034e04e9f5718fce647914a722ea1"
 
 [[files]]
 file = "config/jei/client/jei-client.ini.bak.2"
-hash = "e0715e1b9408fe9ae2689f48d1faadc586588eddd58957101e66bfc1ca1dd6d3"
+hash = "ea8f24641f40c551ef11006f4c975eae3945ee9f939564df90fed195020b5db9"
+
+[[files]]
+file = "config/jei/client/jei-client.ini.bak.3"
+hash = "468e46d3b2a830c5e7a6a455d5ed01c1d0b034e04e9f5718fce647914a722ea1"
+
+[[files]]
+file = "config/jei/client/jei-client.ini.bak.4"
+hash = "ea8f24641f40c551ef11006f4c975eae3945ee9f939564df90fed195020b5db9"
+
+[[files]]
+file = "config/jei/client/jei-client.ini.bak.5"
+hash = "85744af0a4e8c85c87659224d74d8d0a0c995073ded25473bb31cb5266244fd3"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "5e665f73c83349f78fc092ec5584b30d7e1c2bdd3b4db734e1c783b24e5163b6"
+hash = "f0af593471728fc56cb7f937d89d7b7f2481abc26554d463bd7636f61524f794"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -2102,15 +2958,15 @@ hash = "cc5c17b71b019fc6b869d28f762644464b81f4d9cb58753423d4d51ca6fedd52"
 
 [[files]]
 file = "config/jei_mekanism_multiblocks-client.toml"
-hash = "cf4a43f7679644e3a919655e1fee8b18462d8f87229acc29074d6f38c44de981"
+hash = "b1f8a31161b35b56d28898921d9b8eec195e98becd3a5116389a94e011937519"
 
 [[files]]
 file = "config/jei_mekanism_multiblocks-saved_data.nbt"
-hash = "7a6fa7de23dd96f4f6a3dad8e6ba45bb1d0005173328290dd3e91779f17d053c"
+hash = "ab02713737863be5e2b77b27af495407e36b824f8c660ec32bf314ffad8f434e"
 
 [[files]]
 file = "config/jeiguess-client.toml"
-hash = "a55da330e400eabd82217ffb4c330b4adf946e870cf9c4797f6833611b4b5afd"
+hash = "ed6be069541920d51b4c2b9857502c013d5204e084100d7947fefbc4af0b096e"
 
 [[files]]
 file = "config/jeiguess-part.json"
@@ -2130,7 +2986,7 @@ hash = "027a36e090edf42483e19c083f6c2213cfffeaee2ac4d743c911e27d599bf17b"
 
 [[files]]
 file = "config/jeiguess_history.json"
-hash = "65012e47fc9df1160145062a5fb4428688ba49a5c5b598dad6d27427e1fe341b"
+hash = "d96e67765365c0547080258a6aef7cd7bc4567bb3a82ebe27aff389eec38a01f"
 
 [[files]]
 file = "config/jeresources-common.toml"
@@ -2150,7 +3006,7 @@ hash = "a36683bf301ec21a7ea06d1ea95940917ffc71042a54da89b8d7235d5093fed4"
 
 [[files]]
 file = "config/justdynathings-server.toml"
-hash = "cbc1fadb58a0b55ade49a9cb7fe3ceda21b3b012bd6811f68602843a492d81ec"
+hash = "e6003a7ef7a49864284a7dd0994e82e9b8cb476d8ad16d4ab71afff30de1371f"
 
 [[files]]
 file = "config/justdynathings-startup.toml"
@@ -2190,11 +3046,11 @@ hash = "1ffeac1af69dad7e9f39276a12db816d431af2a3b9c45f8e73872ab80c2f23a7"
 
 [[files]]
 file = "config/laowu-global.toml"
-hash = "fbcf008e696cda575d1d79a9f7b3c9e3901232108f24c916a0a62f09c9d6e9e8"
+hash = "f8d07ce136feb26662e70f8acbfe0ca268fd561b0be061655250cc28aeaa5890"
 
 [[files]]
 file = "config/laowu-server.toml"
-hash = "c1b43ebdb3258b4721a445dc29a6c466ad4487c6813c82508cf4418f7d1b622e"
+hash = "e934365a72b52cc58c3448b3595380b93a288958d49296388080f1bf61b8c50b"
 
 [[files]]
 file = "config/ldlib2-client.toml"
@@ -2203,6 +3059,14 @@ hash = "e954d5c9b5dc2c0e0e8bc98b62c7ed070d963647da8db59383e6e8dff83bcd5b"
 [[files]]
 file = "config/letmedespawn.json"
 hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
+
+[[files]]
+file = "config/letmedespawn.json.migrated"
+hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
+
+[[files]]
+file = "config/letmedespawn/letmedespawn.json5"
+hash = "f9498baa3324db41445d37e457693fe2255b2c4d5dc0765317bd2f1ecd9aa961"
 
 [[files]]
 file = "config/lithium.properties"
@@ -2221,12 +3085,24 @@ file = "config/maid_useful_task-common.toml"
 hash = "eb1adaa858729f910803af7832b3d621cb660b26ae1a89159ddf779f77c0bfe5"
 
 [[files]]
+file = "config/maidbeacon-client.toml"
+hash = "806eab3d8109628060cd9bf2734ca618be8ced0819df87ca2e0ff488e8f91c62"
+
+[[files]]
 file = "config/maidbeacon-server.toml"
-hash = "9a1b5f7aea9614b06b4b949d0c504555aba5cf7eb76fe5bab7fe8dd738149b1a"
+hash = "e579faab5bdf177b27661ad48d9a9537f35cef4471d464636fd0d4400d482eb9"
+
+[[files]]
+file = "config/maixr-channels.json"
+hash = "381b7fb1b81b34171374a96ac2bd8de55f494425c04c1c0da09fbe63d42c2254"
 
 [[files]]
 file = "config/maixr-common.toml"
 hash = "e78358a09a38e77e1e5456376d40f600f03b2331484b1b8a2e5e46fbc4e2c958"
+
+[[files]]
+file = "config/maixr-item-texts.json"
+hash = "b60e9dd81769d7fa0e1b459e7b567a7d7b528c2ab3b6343b98071ab72238b718"
 
 [[files]]
 file = "config/maixr/eden_pool.json"
@@ -2239,6 +3115,10 @@ hash = "abcead32ad8507dd749ae93e26575e78dd9aac89183da4bad3cf5578eb876e17"
 [[files]]
 file = "config/malilib.json"
 hash = "d375c3c93c77e4b9b871477009c2ab6a3564470e839597ee2cf5a0a5218eb9e0"
+
+[[files]]
+file = "config/mbd2-common.toml"
+hash = "dff00d094981871ecce7d99b9a5a33eef8f981305a75f660b48de3b191fd27a7"
 
 [[files]]
 file = "config/me_beam_former-common.toml"
@@ -2266,11 +3146,11 @@ hash = "5db08ad2400bfa40d05ed0321c5c928605c9b3a4595e62056cd55793abf6ce5d"
 
 [[files]]
 file = "config/merequester-common.toml"
-hash = "e1bc97c0e0727f94d750f6391420860aa09b88e73e82584d4d235764bc2d1acf"
+hash = "eac33dfb8bd3d9d62a6932bb08e7b266d9eee56c4d4734fdcdb09a2e236b5203"
 
 [[files]]
 file = "config/mespawner-server.toml"
-hash = "f7e7458d63209155c2563ca15ebfece7bad1b7cd42346ff931777cebed2255dc"
+hash = "739d5be38c7a3dabe748ad2e0ba2a55a4460626287b9052beeb6df5b62950fcf"
 
 [[files]]
 file = "config/mesplicedterminal-server.toml"
@@ -2297,6 +3177,10 @@ file = "config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 
 [[files]]
+file = "config/mmcr-machine-appearance.properties"
+hash = "effeb098b4c599583a89bb8b96ee53d5e15990e1459b1139a571e1aa40db0c72"
+
+[[files]]
 file = "config/mod_menu-client.toml"
 hash = "2d96a991d9d3a7816f84052b0972c980974aade85d87f63f5331d6a4faaeff4e"
 
@@ -2310,7 +3194,19 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "f31f5666fabbf8d29ea7c5b45d535773534cc0ceb6ced0758cc07901c3c740f1"
+hash = "4b2b24be82342763d65ec119c8235e0c805a529e50f84395a758ef95e5363cb5"
+
+[[files]]
+file = "config/modular-machinery-community-refoxed/client.toml"
+hash = "1f24aaa251f7bcc5a59babfc406eae792a92ae5afae9c8a4e09d9c5ee0e6657b"
+
+[[files]]
+file = "config/modular-machinery-community-refoxed/common.toml"
+hash = "dd8c7741f1c6f7ddaed6164c33fa0ca24b3f1b7a4e803751ae9736397cf6eb18"
+
+[[files]]
+file = "config/modular-machinery-community-refoxed/server.toml"
+hash = "88040f2957abebeddc283265e88035f07d349db8736d8fd5a0da75f0a6fcc74b"
 
 [[files]]
 file = "config/molecularmanipulator/matter_rewrite_rules.json"
@@ -2365,20 +3261,36 @@ file = "config/nebula/industrial_platform/common.toml"
 hash = "dc83f022022ac7fa02f5e45277524a01bee8688f6dddfe87614c6d6c639765b3"
 
 [[files]]
+file = "config/neoeco/client.toml"
+hash = "f80bbd3b99987f68697f639a1d140ef6c04cd5c0c1f40524099fe72d8f5d4401"
+
+[[files]]
+file = "config/neoeco/dev-tools.toml"
+hash = "0260365959d23b737770ff6683c952e10c896dcd5d681eeebac4ae81183b4db4"
+
+[[files]]
+file = "config/neoeco/key-reuse.toml"
+hash = "94b0675c2e73be8344ab7937f8c26d517f6f4cb86283b2592f2558a75da6dd37"
+
+[[files]]
+file = "config/neoeco/server.toml"
+hash = "163ac72dea56eecb78368b90a386a061a8ce3e349a33c12202ea0302a085fb21"
+
+[[files]]
 file = "config/neoecoae-dev-tools.toml"
 hash = "0260365959d23b737770ff6683c952e10c896dcd5d681eeebac4ae81183b4db4"
 
 [[files]]
 file = "config/neoecoae-key-reuse.toml"
-hash = "d35a6f8c95c8efbf730b3ef2bbd691b7c6be11f0a2530cf3f6a42c54fabab681"
+hash = "94b0675c2e73be8344ab7937f8c26d517f6f4cb86283b2592f2558a75da6dd37"
 
 [[files]]
 file = "config/neoecoae-server.toml"
-hash = "62c56532b927cc1d1a3ffe4581005ac18f77033a084c776cbf204989f32819bc"
+hash = "9fbb9249d15de36b18a70d29bb7a9553042b0ae0e1f49ab9ce89949b0d75cc6d"
 
 [[files]]
 file = "config/neoecoprototype-server.toml"
-hash = "af8f04bc50f8c8fd5048b8ce487ae504ecb55de3c5de5c70762a9fa09f9e9bf9"
+hash = "a21cfec9764fa5666657bf7358e82ff2f4d2242940da32539420f4ffb23017b1"
 
 [[files]]
 file = "config/neoforge-client.toml"
@@ -2386,7 +3298,7 @@ hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
 
 [[files]]
 file = "config/neoforge-common.toml"
-hash = "fe878a2717a145cd890621eac5b3be1e1fd656f7ff9abc6e8d53f670d37474c4"
+hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
 
 [[files]]
 file = "config/neoforge-server.toml"
@@ -2394,7 +3306,7 @@ hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
 
 [[files]]
 file = "config/nep-server.toml"
-hash = "f36c690b2855dd502da0fff0d81e8503e02e5645cd7d558ae6c047a93346414d"
+hash = "8b22e6f43283f1c32158030bdf6bad26b25e7b74e8591b4ab1ca3d349f1cd31f"
 
 [[files]]
 file = "config/nexus_ae-common.toml"
@@ -2405,20 +3317,48 @@ file = "config/no_more_63_ae2.toml"
 hash = "f83c7e2fb1a122f28cae986232f1df83a6b1e7dbe94247a4e2a63aa7ed95b6fc"
 
 [[files]]
+file = "config/offlineskins.json"
+hash = "b84921e870e82005697911c5de6ca299ce37522b93aa59328b2312573d1f46d1"
+
+[[files]]
+file = "config/omni_upgrades-client.toml"
+hash = "745dcdd594c7dbb85767af7b753e0d7c11409abf640ea7ac620b1f490982fff4"
+
+[[files]]
+file = "config/omni_upgrades-server.toml"
+hash = "d0409aba8c13aa4ec1f7a7c0e6777580238906d882d80e39da013ffc19761aaa"
+
+[[files]]
 file = "config/omnisequence-transfinite-client.toml"
-hash = "ba73392b18e8fd8786150e5b7db50a4e753b712206ed8dc9002b31c33c89bd0a"
+hash = "4b99a13f63194fb077ab020d034ed9c03f5fb066d5da3a50900ed2b4ae511fc6"
 
 [[files]]
 file = "config/omnisequence-transfinite-server.toml"
-hash = "b07a35412a0c6eee34916a0bbc148601c9218cdd3f66cba429f6982825db960a"
+hash = "48327320b1c1f3882517c98ab795b2d471859ac990e562101775dd62076739ea"
 
 [[files]]
 file = "config/openloader/options.json"
 hash = "aecd2d223c33257182654d3e8d5286c414508706fa0f0f33b868d4c1c9b7b786"
 
 [[files]]
+file = "config/overload_sim-common.toml"
+hash = "fab935d0962bb835b8391105c303e2241d0260f8140664fb3402b8fe725fd440"
+
+[[files]]
+file = "config/overload_sim-laser.toml"
+hash = "92130752a0855e4ac15627c00a95a6164366c1ce25d73aee38b0412a23bc3b5a"
+
+[[files]]
+file = "config/overload_sim-machines.toml"
+hash = "fdd6bb66a3c9cb0834bf18c340753316e687dd7c08a94097e4926a1d7df8c22a"
+
+[[files]]
+file = "config/overload_sim-output.toml"
+hash = "dec24364270b2967df1d69171dcec4e0a97ee9e1a4e3268061e7df8476b84b48"
+
+[[files]]
 file = "config/packetfixer.properties"
-hash = "47b9a2df46a7a1ffbdaf17ed9c2d2fac1ab9c30f98e66cbc1f78aa5bcb44a6d6"
+hash = "8c093ba0e42129d93a82f3e9b30bf8613573eab4993f2c2d39b741739de2a8b0"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -2454,7 +3394,7 @@ hash = "be40fa329d516a2db565d4db85b4fd5402fb84b4548bf19555e3b9dbed478fc6"
 
 [[files]]
 file = "config/pipesnphysics-server.toml"
-hash = "00bee5d7f7e81b4e72db7e189c3e93992234e2a6825fd6fb1871a7544c461ec9"
+hash = "ff8c5aa51e7d9d59cd611a34b3166ace5b44043ff7a6b785e201b0c2ea527ae6"
 
 [[files]]
 file = "config/pipez-server.toml"
@@ -2463,6 +3403,10 @@ hash = "fe61ea4556fc99cf1848c3b7668a8584e6802c7034b9f16c5ead553c9ae14757"
 [[files]]
 file = "config/pipez_optimizer-server_v2.toml"
 hash = "3475ca6a9552474c3a70d851906997ff4412464bce5b05da5c4f85cba6b0cd99"
+
+[[files]]
+file = "config/pipez_optimizer/last_tab_memory.json"
+hash = "6dee3d56db22dd94638a015b7671576f125791ff8652792012604246841614ba"
 
 [[files]]
 file = "config/placebo.cfg"
@@ -2474,7 +3418,7 @@ hash = "d359f839fe527c3055748cd98c9ddfa6568a6a66edc49663e7069dbe21d2495b"
 
 [[files]]
 file = "config/pneumaticcraft-common.toml"
-hash = "a95f8156d513a8f47720e87e081d7af5719d1c818f0424b818960c8c030ee73e"
+hash = "c550eb7720714eb20c7176fe4197d82ea30a1074ef733e21dbdb2d516c2a4ebc"
 
 [[files]]
 file = "config/pneumaticcraft/ArmorFeatureStatus.cfg"
@@ -2495,6 +3439,10 @@ hash = "a00060b0a6d0f9acbd77d6d2f2aeccbb72202d4e7a42121b97307e44681ae7ea"
 [[files]]
 file = "config/pneumaticcraft/thirdparty.cfg"
 hash = "1c22010588049656a1c063803be32a68ac063652d862393aa40233aa749cd8c4"
+
+[[files]]
+file = "config/polylib.json"
+hash = "b3458a87968614175fc965b0e99339d70dc6728308138bebdd970d2679f2c672"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -2570,7 +3518,7 @@ hash = "bdabc1a9b7be41a48012830406c6e1fdd892fdbf436cf83d2955dad9b9372cdd"
 
 [[files]]
 file = "config/raishxcore/core.toml"
-hash = "6a2078030866d3df8ddb19b7a0dc4ebdfcf757379d883462e7cef9824a97320f"
+hash = "1b98b7c218cf512b2af1e03bf5f9c549863171271c73988ee262286de71f1443"
 
 [[files]]
 file = "config/recursiveae2patternprovider-common.toml"
@@ -2586,7 +3534,7 @@ hash = "7bc0f86633469c871271edc72dd53c26da545d85902c098822db7f43c9c3e141"
 
 [[files]]
 file = "config/rts_building/rtsbuilding-client-ui.rtsd"
-hash = "e475f3c3f262faf408a6aa1bc09f3100a251bd2e933bee336797c626484a74f1"
+hash = "3f551518cdd31ed431582bd5aba2fdc1a52c2ae392ea0906e615300a753ed94f"
 
 [[files]]
 file = "config/rts_building/rtsbuilding-client.toml"
@@ -2598,7 +3546,7 @@ hash = "cebbd14ff156590b2604ff1d2671dbf625d041edae6d783a221cc8e8b755fe51"
 
 [[files]]
 file = "config/ryoamiclights.toml"
-hash = "24132c44b5d78b1b507dc37f2fe7e7c660df0649317256e90d882fd9dcde877b"
+hash = "f1f0c83ffcad505d209da578371c57299d0fd55cbf7c0f9c311e5855c607ccd6"
 
 [[files]]
 file = "config/saturn-optimizations.toml"
@@ -2633,6 +3581,10 @@ file = "config/shouldersurfing-client.toml"
 hash = "8a225c5ad3d331e4fb87b3fb3a80449d275a5b633d72db6a99207ad3b83e3919"
 
 [[files]]
+file = "config/shrink.json5"
+hash = "f425d766957c85beb2a952855341b93ba2992dfb39a7cab079d685a720fcf961"
+
+[[files]]
 file = "config/simplemagnets-common.toml"
 hash = "b0df931e81e13d4e07ef3b8a595d3f07491eead8729d8741ece5e309c2335bbb"
 
@@ -2650,7 +3602,7 @@ hash = "832c788572855cded3a382925dc44af4bd16c17fbd97545879d634787c53e6f0"
 
 [[files]]
 file = "config/skyblockbuilder/data/biomes.txt"
-hash = "c08eb91bc98746a9fb39a99b791b4efcb10245c225114e2cbdc4431d78776b93"
+hash = "0405977a23e872875d7deed90e1838ffaecae3c651f8845f709f985ae8680ad0"
 
 [[files]]
 file = "config/skyblockbuilder/data/carvers.txt"
@@ -2658,7 +3610,7 @@ hash = "3a978e4ee245d2e41e0a908566fc6da7fcd97ee4370a4cd0100a11ebf14ee7a2"
 
 [[files]]
 file = "config/skyblockbuilder/data/dimensions.txt"
-hash = "f048cc4de41f9962b1b1b5a06a73161a3dc6c1e219d125ce2f1e173b8f9b6b95"
+hash = "73012caee307a2944e67ff819715c78fd6d7e1112078eba8995ddd5354fac57d"
 
 [[files]]
 file = "config/skyblockbuilder/data/features.txt"
@@ -2666,7 +3618,7 @@ hash = "f882dc195cb715e0c203a0f169625da4f7eeb8812a78ab8382ecb74fdc82ac4f"
 
 [[files]]
 file = "config/skyblockbuilder/data/structures.txt"
-hash = "f390d3e652cf9d06709c6fb1ac95bc940cf8705a76063b091f1fda1c23751faf"
+hash = "e7a2ec524bb09f0d1a09a99b609f03201ce7ff9fdc53cb7a4531220c00ae8f34"
 
 [[files]]
 file = "config/skyblockbuilder/dimensions.json5"
@@ -2694,7 +3646,7 @@ hash = "7bb03c6856544d7fa7d6aea6b1c68b8b4b18005b422bac07753e7d8be66d42cb"
 
 [[files]]
 file = "config/skyblockbuilder/templates.json5"
-hash = "b09df5e1dd50e8cefe8918fe2bd9b678f797cbf72ac959d26326914a98b30eea"
+hash = "ca377b83a0f0f5d52f8b29b0944ea214d4e8a95f837c0f750b808c336bac096d"
 
 [[files]]
 file = "config/skyblockbuilder/templates/broken_skyblock.nbt"
@@ -2730,7 +3682,7 @@ hash = "a8f25345178d2f733faa3e548bdc54981a66fd2b64749b6a4bdfcc293fdeba32"
 
 [[files]]
 file = "config/sodium-extra-options.json"
-hash = "3e45258c3103e16f128a11f421bdd00745ec74c017aa8f60e0610efd6f5f0dbf"
+hash = "f34cb905d0e67cb3e8fe393a5413588310eac8e298dc00aa2de89f2dc4d698a2"
 
 [[files]]
 file = "config/sodium-extra.properties"
@@ -2738,7 +3690,7 @@ hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
 
 [[files]]
 file = "config/sodium-fingerprint.json"
-hash = "62d9150fc9ccc1aa028064ffece485104aec4d69f9dd35dcf0fedc17f206c2d7"
+hash = "f0c538f82c6d2c080403b9afd6899ff7dbee1309f21323a1e1c7b0fdd3a7b599"
 
 [[files]]
 file = "config/sodium-mixins.properties"
@@ -2746,7 +3698,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "d146211d8b2e5ce545b42fb1dd7e9c1fe59346a298aa1bfa5916dcfe2ee43d93"
+hash = "ff0135f42801a0d4a8a15b868668fa292d57d37b35f273354c699e797939db21"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -2762,7 +3714,7 @@ hash = "12f65a872b73c931b0a192d7e95c7d89f7ef7f1fd33f3ee7ff6bbda12fb8845f"
 
 [[files]]
 file = "config/sophisticatedcore-common.toml"
-hash = "1bebd4f226f73f0842dbdc95d2690dd340911dc82c21cf44bf91094f42936f4e"
+hash = "715d496626333fa50264e2d579080dc477a103e9603dfb8bfde95ecd7ff8ef62"
 
 [[files]]
 file = "config/sophisticatedstorage-client.toml"
@@ -2770,11 +3722,11 @@ hash = "45923fce3aebf26b0932687f1f06048fca5f716a865e98edf6066f5f2e99ec30"
 
 [[files]]
 file = "config/sophisticatedstorage-common.toml"
-hash = "0c721ecf8a9a6fba8402b7ce73bf8580acdd078e9ac9c3b37c42245ca6d8c4b0"
+hash = "eb331790fc7ad942fc9b60e0039b6fe7f612e07c61a3ef810e99f15c769c9f1b"
 
 [[files]]
 file = "config/sophisticatedstorage-server.toml"
-hash = "6b1abc1b3a13c471dcbc4b0b2a992f55f6099e5d0202fbf90d0f7946c36f1273"
+hash = "b3907be442621aa5fdc94e29ca839083ea580afd9c24028a9ceef44c6fa6e424"
 
 [[files]]
 file = "config/sound_physics_remastered/occlusion.properties"
@@ -2786,7 +3738,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "d11577d8031062cbf3a3a2d44949d6e6a17cd4a1d99718cdfc723c1cee43deef"
+hash = "29107e9663f166041a529e5d86e54e50c0f3e7f1d734cb535033bca210b0471e"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -2810,11 +3762,11 @@ hash = "f3c0651656201c0571d3d30b4213e77c8dac4540af969981f085636ad5855db6"
 
 [[files]]
 file = "config/stellarcreateoptimization-client.toml"
-hash = "09ed88d24f54000d8a1cb06a3020c9d3369c8ce214770f6acdf79cad70e20aa7"
+hash = "282e6cfca69df9ed4943cca4da39fd82653ea0a3161d1e5dcf4ef0a37c369c63"
 
 [[files]]
 file = "config/stellarcreateoptimization-server.toml"
-hash = "916ea518810d4b00c62703e34f0dbf5f1f1e4653b24686e5fdd86fc78fea639d"
+hash = "f0247d97a825d1a6c0e9be46daf49712fe1a88ecba0395e9c825969798e46b62"
 
 [[files]]
 file = "config/storagedrawers-client.toml"
@@ -2838,7 +3790,7 @@ hash = "bc7868f9027505c49873a7d207aa6207a94538b85e28ec57e22122b7130c15de"
 
 [[files]]
 file = "config/te4-config.toml"
-hash = "a77f080d347e4d126fa05dd35761ac4b74bf8ce6144629fc498eba8eb38a0585"
+hash = "ee9cab6cde924d588d3d5aae35c81e90bf44763bf7cfe78e4bb811b3b6957060"
 
 [[files]]
 file = "config/threadtearer-common.toml"
@@ -2846,7 +3798,7 @@ hash = "e3bab59b3112faf326ffddefab990d495b939a7824630c2a72404aa8a20d0c8d"
 
 [[files]]
 file = "config/thunderbolt-common.toml"
-hash = "bc7534f1b325e98e3c8b99f63a2f256d4301371a2a7a9e7462fe8b97eff65011"
+hash = "38fcd9ca4226a970e8c13bfd6b1f6fca7f0bfb26a121337e21b5abb66c950571"
 
 [[files]]
 file = "config/titanium/titanium-tags.toml"
@@ -2905,6 +3857,10 @@ file = "config/transition.json"
 hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
 
 [[files]]
+file = "config/transmog.json"
+hash = "67d1027e2398f84b22794425893a57512d6497b9268c591cbc80dca1f5a24e16"
+
+[[files]]
 file = "config/trashcans-common.toml"
 hash = "fb6c4d845cbd973d89a35b4291eb7135b69c2ab9640605828b2bdd3bcea8c2d4"
 
@@ -2926,11 +3882,11 @@ hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
 file = "config/ufo/common.toml"
-hash = "565c4f7117f2972b81b87affe4896fe08333f1bb0e151d07ec7b7c3522916b3d"
+hash = "9108a88ce5b0f02cde0d14e36d3da591ea1096dcba1495e80b8b7a6cb9fb86b7"
 
 [[files]]
 file = "config/ufo/server.toml"
-hash = "65eb34ce2902617609e629dec9f586304f317b40211afd7f720fba936249014f"
+hash = "7cd0e853320f000f789acc7f61e60984d059a6267cdac234fc00213219f2c21d"
 
 [[files]]
 file = "config/ufo/wireless.toml"
@@ -2958,7 +3914,7 @@ hash = "fe4e02ee5b949a2587fc5e846439916205dd5702c58c959da51327521d85dfb6"
 
 [[files]]
 file = "config/visible_energy-common.toml"
-hash = "526688842d6b14879c71963a986fa533b271a08f3980aac21bc04c992302798a"
+hash = "0908f1ca370cc0517d32018d4f90962c320385e1834d04f5f9e3d743b2609f12"
 
 [[files]]
 file = "config/visualworkbench-client.toml"
@@ -2967,6 +3923,34 @@ hash = "d4618e607b629668b7f10e8641667c2104799627546173a142f45317f773b7d3"
 [[files]]
 file = "config/visualworkbench-server.toml"
 hash = "31e78df15ea394de05862d3b24c5031ea3eddf102cd117834f62acd3491314e6"
+
+[[files]]
+file = "config/vjce/editor.json"
+hash = "e428bb3d642fe09743b278b6a85bf19439bf9126c1c81d19fd9e07aecb21a00e"
+
+[[files]]
+file = "config/vjce/projects/new.vjce"
+hash = "ac2a23f37b53ca25fa78ca1b7f2906e11d41ff6232b60d8117c55b25c8a619fd"
+
+[[files]]
+file = "config/vjce/projects/new_1.vjce"
+hash = "98c600a5744624dbb8ac573974917c9c6deaece4d184b52a823ec3ecd5fd0527"
+
+[[files]]
+file = "config/vjce/projects/new_2.vjce"
+hash = "63cd75466fa95cfe832df11fc89b9d3d7dd6d32912b1b9456c7f2432d1cd94b9"
+
+[[files]]
+file = "config/vjce/projects/new_3.vjce"
+hash = "b983c5225836e4339a3cc583cf81a067fc6a1d2efa57b2e6f144b4c6eddf3417"
+
+[[files]]
+file = "config/vjce/projects/new_4.vjce"
+hash = "afcef58b85c2a0255922716782933453f79ab0793d4ee8193f8f59db681a0ad8"
+
+[[files]]
+file = "config/vjce/projects/new_5.vjce"
+hash = "5c802bf7a2e8488aef53ebe35aea4722ee51f76deb4780ee6de7210f7b4eb6d8"
 
 [[files]]
 file = "config/voxy-client.toml"
@@ -2994,7 +3978,7 @@ hash = "7826bfd3bb335d0a87f109f8dedda71c3ddba4838b6e720d90eb3db9ccc5ac85"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "5ea3931a0119ccf5f495db5299be1ef5716f5eed478236fb0ba576b6a9ee8fc0"
+hash = "9b5828d2b4e9aa9a5400ccec751edd3f8cd26356fe6bc46cfff7e9e1fca9ba66"
 
 [[files]]
 file = "config/wcwt-client.toml"
@@ -3002,7 +3986,7 @@ hash = "e8abf1f12973ca66e4f8e04ba3cbda36bede6f2462a1875a984026bc884ada99"
 
 [[files]]
 file = "config/wcwt-server.toml"
-hash = "dfacff201c73cd4a8c7026ec8c3f0be16bcc0261bb14cce9335529ecec63988c"
+hash = "f0b18796f63185a68bf51378a74bc7b4b3d8d657ca8763abd077d5af990fabfc"
 
 [[files]]
 file = "config/world-comment.json"
@@ -5373,8 +6357,8 @@ file = "mods/JEIGuess-1.21.1-0.7.0.jar"
 hash = "ae9d0e7ae2cc8630a8e50815715a9aafc3db5a4bb2ac5233702bc287feccb2a4"
 
 [[files]]
-file = "mods/MaixrCore-1.21.1-2.4.0.jar"
-hash = "69ba128472e7d95a1ae853f4d1ea04cca94e318a6b7ff8b8ffe12da19df90cee"
+file = "mods/MaixrCore-1.21.1-2.7.0.jar"
+hash = "e17e3b0022e5b5c7cdfb1d830949f1067580dc78e8e279f7ec200afcc2880dd8"
 
 [[files]]
 file = "mods/MaixrsPhotoChat-1.0.0.jar"
@@ -5881,8 +6865,8 @@ metafile = true
 hash = "1591ca321939cef00950aa53ae45b4265c1b1bdef5f88e20aabc5ccd51cee774"
 
 [[files]]
-file = "mods/entropy_tech-0.15.6-neoforge+mc1.21.1.jar"
-hash = "6d2712acada9a45d6c7dc9458c1b6a11cc8d8876dc905e82ad7b35d7c4a5d52f"
+file = "mods/entropy_tech-0.18.0-neoforge+mc1.21.1.jar"
+hash = "0804580aa8af07da2495db457e0ed1238d81cd992db87afd5b208b16c989c72e"
 
 [[files]]
 file = "mods/experiencelib.pw.toml"

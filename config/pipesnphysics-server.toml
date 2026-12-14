@@ -68,6 +68,12 @@
 		#pipe-scan cache. Turn off only to rule caching out while debugging odd network
 		#behavior.
 		enableNetworkCache = true
+		#Show Create-style pump pressure on the pipe faces that open onto a machine or an
+		#open end, for mods that read it to tell whether a pump is driving them (the
+		#Loconautics hose needs it). Only those faces carry it, and only while a running
+		#pump can actually reach that end; pipes in between stay clear, so no other mod
+		#can run Create's own transport beside the engine. Off = no pipe carries pressure.
+		publishEndpointPressure = true
 
 	#The numeric tuning of the hydraulics — how fast, how much, and how high
 	#fluid moves. These set the feel of every network.

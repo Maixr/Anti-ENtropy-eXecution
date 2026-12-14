@@ -12,8 +12,8 @@
 			image: "maixr:textures/gui/antientropy_bg.png"
 			rotation: 0.0d
 			width: 80.0d
-			x: 6.0d
-			y: -10.5d
+			x: 4.5d
+			y: -9.0d
 		}
 		{
 			click_action: "none:"
@@ -27,13 +27,15 @@
 			y: -12.0d
 		}
 		{
-			height: 1.0d
-			id: "03CD82C976D26DCF"
-			image: "kubejs:textures/font/icons/vscode.png"
+			click_action: "none:"
+			color: 16732240
+			height: 8.0d
+			id: "022786E6B66C58D8"
+			image: "pneumaticcraft:block/aphorism_tile_border"
 			rotation: 0.0d
-			width: 1.0d
-			x: 11.0d
-			y: -34.0d
+			width: 8.0d
+			x: -5.0d
+			y: -4.0d
 		}
 	]
 	order_index: 0
@@ -587,17 +589,6 @@
 		}
 		{
 			dependencies: ["3AA90BEDA942FF63"]
-			id: "621D9B490E866778"
-			tasks: [{
-				id: "4ED75584893F79AF"
-				item: { count: 1, id: "nexus_ae:quantum_crafting_unit" }
-				type: "item"
-			}]
-			x: 25.5d
-			y: -9.0d
-		}
-		{
-			dependencies: ["3AA90BEDA942FF63"]
 			id: "10518E568ABEF419"
 			tasks: [{
 				id: "5048E527A273FB78"
@@ -816,8 +807,8 @@
 			dependencies: ["7DA10B85A9A9EE37"]
 			id: "54315FC2049ABBBB"
 			tasks: [{
-				id: "2B2DFEDAE8A3FF06"
-				item: { count: 1, id: "mekanicalcreate:simulation_chamber" }
+				id: "2F212A129450EA3B"
+				item: { components: { "mekanism:energy": { energy_containers: [L;25600000L] }, "mekanism:owner": [I; 1031415637, 2012037343, -1751610732, 1737296926 ], "mekanism:security": "trusted", "mekanism:side_config": { config: { energy: { side: { back: "input", bottom: "input", front: "input", left: "input", right: "input", top: "input" } }, items: { eject: 1b, side: { back: "energy", bottom: "extra", front: "input", left: "output", right: "output", top: "input" } } } }, "mekanism_empowered:inserter_config": { side: { back: 0b, bottom: 0b, front: 0b, left: 0b, right: 0b, top: 0b } } }, count: 1, id: "aenx_mekanical_create:infinite_mekanical_factory" }
 				type: "item"
 			}]
 			x: 17.0d
@@ -882,8 +873,8 @@
 			dependencies: ["7DA10B85A9A9EE37"]
 			id: "3BA8FA11B74C89E0"
 			tasks: [{
-				id: "14E7DB48BA0D185A"
-				item: { count: 1, id: "createdieselgenerators:diesel_engine" }
+				id: "10B1B5E1BB019520"
+				item: { count: 1, id: "createaddition:straw" }
 				type: "item"
 			}]
 			x: 19.0d
@@ -998,14 +989,24 @@
 				id: "ftbquests:custom_icon"
 			}
 			id: "40DC0711243BFEA5"
-			rewards: [{
-				id: "3F71846FC9079400"
-				item: {
-					count: 1
-					id: "ae2lt:pigmee_fumo"
+			rewards: [
+				{
+					id: "3F71846FC9079400"
+					item: {
+						count: 1
+						id: "ae2lt:pigmee_fumo"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "79094C6A25B2AFE6"
+					item: {
+						count: 1
+						id: "maixr:milk_doll"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "552F956954293C02"
 				type: "checkmark"
@@ -1100,7 +1101,6 @@
 					type: "item"
 				}
 				{
-					count: 64
 					id: "07F9F235C417596D"
 					item: {
 						count: 1
@@ -1155,22 +1155,6 @@
 			id: "22ECC25E09B6A0F6"
 			rewards: [
 				{
-					id: "1C2A809255DCD56F"
-					item: {
-						count: 1
-						id: "mekanismtools:refined_obsidian_paxel"
-					}
-					type: "item"
-				}
-				{
-					id: "3D1244D498F216EC"
-					item: {
-						count: 1
-						id: "constructionstick:netherite_stick"
-					}
-					type: "item"
-				}
-				{
 					id: "687DA1A8CDF4E843"
 					item: {
 						count: 1
@@ -1183,13 +1167,34 @@
 					table_id: 8548669977852396835L
 					type: "random"
 				}
+				{
+					id: "3C0F5E010E38A18D"
+					item: {
+						count: 1
+						id: "ae2cs:crystal_growth_core"
+					}
+					type: "item"
+				}
+				{
+					id: "513EFEF3B5229187"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								wand_options: { }
+							}
+						}
+						count: 1
+						id: "constructionwand:diamond_wand"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				id: "14F71F0851C8601F"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: -1.0d
+			x: 2.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["4F52B150F14E50AA"]
@@ -1240,6 +1245,7 @@
 			rewards: [{
 				command: "/weather clear"
 				id: "5EF6D8596DAF15BA"
+				permission_level: 3
 				type: "command"
 			}]
 			tasks: [{
@@ -1280,7 +1286,6 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "21BAD179D76EE26C"
 					item: {
 						count: 1
@@ -1295,27 +1300,6 @@
 			}]
 			x: 5.0d
 			y: 0.5d
-		}
-		{
-			dependencies: ["4F52B150F14E50AA"]
-			icon: {
-				id: "avaritia:infinity_ring"
-			}
-			id: "7FDC8842FD8E3315"
-			rewards: [{
-				id: "4FC87D8051127E4B"
-				item: {
-					count: 1
-					id: "avaritia:infinity_ring"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "2E369F122A9223CA"
-				type: "checkmark"
-			}]
-			x: 2.0d
-			y: -2.5d
 		}
 		{
 			dependencies: ["4F52B150F14E50AA"]
@@ -1569,10 +1553,17 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "5970B4D45377EE98"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5970B4D45377EE98"
+					type: "checkmark"
+				}
+				{
+					id: "4DA210BAC99E9607"
+					item: { count: 1, id: "ae2allinone:all_item_cell" }
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: -2.5d
 		}
@@ -1673,6 +1664,260 @@
 			}]
 			x: 26.5d
 			y: -10.0d
+		}
+		{
+			dependencies: ["3AA90BEDA942FF63"]
+			id: "78D2CA650257AC8F"
+			tasks: [{
+				id: "4F1998F37F27F916"
+				item: { count: 1, id: "appliedpneumatics:me_amadron_extended_process_station" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3AA90BEDA942FF63"]
+			id: "1250C876D683F89F"
+			tasks: [{
+				id: "37B011D29C9B1CB8"
+				item: { count: 1, id: "entropy_tech:negi_singularity" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3AA90BEDA942FF63"]
+			id: "7069F783392B9FC2"
+			tasks: [{
+				id: "2B697FDFB4F62B31"
+				item: { count: 1, id: "ae2_pattern_disk:pattern_disk_1k" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["487FA32A202ED508"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "entropy_tech:negi_singularity"
+			}
+			id: "2A3AC7DB296D3AED"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "3A833A116BEB1BEC"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["009BCC0B1CAEF975"]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "7A7A3414884858FC"
+			tasks: [{
+				id: "4BA585AD3DF5313B"
+				item: { count: 1, id: "justdirethings:raw_celestigem_ore" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["7A7A3414884858FC"]
+			id: "28C9D237BF6F99DD"
+			tasks: [{
+				id: "22C60D549E82F1EE"
+				item: { count: 1, id: "jdte:time_fluid_catalyst" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3AA90BEDA942FF63"]
+			id: "4221200963093303"
+			tasks: [{
+				id: "4CF8D43E27E22EA8"
+				item: { count: 1, id: "ae2_gvt:twin_star_hub" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["009BCC0B1CAEF975"]
+			hide_until_deps_complete: true
+			id: "1FE6EB825A6B3917"
+			tasks: [{
+				id: "67311EF7DB6D97B6"
+				item: { count: 1, id: "draconicevolution:reactor_core" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["009BCC0B1CAEF975"]
+			hide_until_deps_complete: true
+			id: "010F5B11139B0C6D"
+			tasks: [{
+				id: "67A0D560DCC8A58F"
+				item: { count: 1, id: "anvilcraft:transcendence_anvil" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["009BCC0B1CAEF975"]
+			hide_until_deps_complete: true
+			id: "5AEADB70491ACD72"
+			tasks: [{
+				id: "584B05E0155E104C"
+				item: { count: 1, id: "enderio:conductive_alloy_ingot" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["5AEADB70491ACD72"]
+			id: "31FA920DF4377C50"
+			tasks: [{
+				id: "0EF2BB10ADB4A2F9"
+				item: { count: 1, id: "enderio_evolution:stellar_alloy_ingot" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -16.5d
+		}
+		{
+			dependencies: ["009BCC0B1CAEF975"]
+			hide_until_deps_complete: true
+			id: "42291E5B7021F514"
+			tasks: [{
+				id: "27B5EFD026FAAA6F"
+				item: { count: 1, id: "kenergyengineering:engine_metal" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["009BCC0B1CAEF975"]
+			hide_until_deps_complete: true
+			id: "27C72BC5C432F487"
+			tasks: [{
+				id: "4E6820DA167E1FF3"
+				item: { count: 1, id: "fluxnetworks:flux_controller" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["487FA32A202ED508"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "2FA34E6F1BD8B411"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "3FA547B721F04000"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2FA34E6F1BD8B411"]
+			id: "7803BDD7A7AE77B0"
+			tasks: [{
+				id: "0CA85023D84916EB"
+				item: { count: 1, id: "extendedae:ex_io_port" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2FA34E6F1BD8B411"]
+			id: "514F0DB0D752796C"
+			tasks: [{
+				id: "70A1266B9B3CD951"
+				item: { count: 1, id: "data_energistics:data_distribution_tower" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2FA34E6F1BD8B411"]
+			id: "54DB2FABA02BAB4B"
+			tasks: [{
+				id: "3D8738949420602C"
+				item: { count: 1, id: "data_energistics:data_sanctum" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2FA34E6F1BD8B411"]
+			id: "4D1F6335D32CFD09"
+			tasks: [{
+				id: "6ED3397C2B9465A3"
+				item: { count: 1, id: "data_energistics:data_mimetic_field" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2FA34E6F1BD8B411"]
+			id: "395C1A2CD7A20E17"
+			tasks: [
+				{
+					id: "662277596D3C1EBB"
+					item: { count: 1, id: "molecularmanipulator:matter_fabrication_controller" }
+					type: "item"
+				}
+				{
+					id: "4789CA45D2710A36"
+					item: { count: 1, id: "neoecoprototype:simplify_storage_component_1m" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2FA34E6F1BD8B411"]
+			id: "0DF950AA4CE209E9"
+			tasks: [{
+				id: "470DAD092CB64797"
+				item: { count: 1, id: "jdte:charged_lightning_rod" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2FA34E6F1BD8B411"]
+			id: "4FA5109A1926D8E2"
+			tasks: [{
+				id: "55D3F9FF1DE583EB"
+				item: { count: 1, id: "jdte:basic_time_accelerator" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
 		}
 	]
 }

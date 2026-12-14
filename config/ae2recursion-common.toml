@@ -1,9 +1,9 @@
 [recursive_proxy_crafter]
 	#Idle power usage of the Recursive Proxy Crafter, in AE/t.
-	#Default 102400 AE/t (idle×100). Lower in config for small ME grids.
+	#Default 1024 AE/t. Lower in config for small ME grids.
 	#递归代理合成器被动耗能（AE/t）。
-	#默认 102400 AE/t（待机耗能×100）。小电网请自行下调。
-	# Default: 102400.0
+	#默认 1024 AE/t。小电网请自行下调。
+	# Default: 1024.0
 	# Range: 0.0 ~ 1000000.0
 	idlePowerAe = 102400.0
 	#Number of recursive-pattern slots on the crafter (1–16).
@@ -47,3 +47,30 @@
 	#  1) ME 网络 FE（FluxKey）  2) 机器 FE 仓  3) 回退 AE
 	#未安装 Applied Flux 时该开关不影响 ME-FE，AE 路径照常。
 	allowMeNetworkFe = false
+	#SKYMirrorCalculation mode (天玑演算模式). Disabled by default.
+	#When enabled, the patterns in the Recursive Proxy Crafter are consumed
+	#and produced for the entire order in one go! No more parallel dispatch!
+	#The Lord has arrived.
+	#天玑演算模式（默认关闭）。
+	#开启后机器递归代理合成器里的样板：整个订单一次性输入并产出！不再按并行发配！主已然到来！
+	SKYMirrorCalculationMode = false
+	#Missing-crafting mode (缺失合成). Disabled by default.
+	#When enabled, on the AE2 crafting-confirm screen, hold Shift while the
+	#Start button is shown on a plan that is missing ingredients: the Start
+	#button becomes clickable and starts the order anyway (force-start). The
+	#crafting CPU then completes the order as materials trickle in.
+	#Reference implementation: ExtendedAE_Plus.
+	#缺失合成模式（默认关闭）。
+	#开启后，在 AE2 合成确认界面，当计划缺料时按住 Shift：开始按钮变为可点，
+	#按下的同时点击即可强制开单（缺失合成）。合成 CPU 会随材料陆续到位逐步把
+	#订单补完。参考实现：ExtendedAE_Plus。
+	MissingCraftingMode = false
+	#Seconds a gap-bearing (missing-crafting) order waits for its missing
+	#materials before the order is auto-canceled. Prevents zombie orders
+	#occupying a crafting CPU forever when a material never arrives.
+	#0 disables the timeout (order waits indefinitely).
+	#缺口单等待补料的最长秒数；超时自动撤单，防止缺料单永远占用合成 CPU。
+	#0 = 永不超时（一直等）。默认 120 秒。
+	# Default: 120
+	# Range: 0 ~ 86400
+	MissingCraftingTimeoutSeconds = 120

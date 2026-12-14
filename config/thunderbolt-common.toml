@@ -7,4 +7,4 @@
 [channel]
 	#When to enable Thunderbolt channel max-flow.
 	#Allowed Values: MOD, DEVICE, ON
-	mode = "MOD"
+	mode = "DEVICE"

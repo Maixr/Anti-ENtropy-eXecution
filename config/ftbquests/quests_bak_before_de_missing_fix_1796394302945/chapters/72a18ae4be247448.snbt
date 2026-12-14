@@ -1,0 +1,594 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "72a18ae4be247448"
+	group: "4CBB0E2A7FDE4848"
+	id: "72A18AE4BE247448"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3738664C8F9F36B4"
+			rewards: [{
+				id: "3A81989E3A126C49"
+				item: {
+					count: 1
+					id: "pneumaticcraft:pressure_tube"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F8857F60788EE93"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3738664C8F9F36B4"
+				"3B7418B69EFDF918"
+				"41ECF0EFE8F823FC"
+				"60FF40D205AF3E69"
+			]
+			id: "397B60CCB0D367C1"
+			rewards: [{
+				count: 16
+				id: "0F30A59F75D7F4D0"
+				item: {
+					count: 1
+					id: "pneumaticcraft:ingot_iron_compressed"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1509F271EE87EE54"
+				item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["397B60CCB0D367C1"]
+			id: "0CA051124E262F62"
+			rewards: [{
+				count: 8
+				id: "439CFF6A7DA85C58"
+				item: {
+					count: 1
+					id: "pneumaticcraft:pressure_tube"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5B19221A69AD4086"
+					item: { count: 1, id: "pneumaticcraft:pressure_tube" }
+					type: "item"
+				}
+				{
+					id: "01A47253592118D6"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_wall" }
+					type: "item"
+				}
+				{
+					id: "02A9DFBFF5F19FFB"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_valve" }
+					type: "item"
+				}
+				{
+					id: "1C82133F394256DC"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_interface" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CA051124E262F62"]
+			id: "0EB5152F6B3DC541"
+			rewards: [{
+				count: 4
+				id: "3CC930E9903B9D8C"
+				item: {
+					count: 1
+					id: "pneumaticcraft:pressure_tube"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "015B1EAA1DDB1612"
+				item: { count: 1, id: "pneumaticcraft:air_compressor" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["68247730C78C152D"]
+			id: "06C2B3A27D4FCA99"
+			rewards: [{
+				count: 8
+				id: "676CCFBB8F70A548"
+				item: {
+					count: 1
+					id: "pneumaticcraft:plastic"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3721EC4EE3936DC4"
+				item: { count: 1, id: "pneumaticcraft:plastic" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0CA051124E262F62"]
+			id: "735054D6DD4B43C2"
+			rewards: [{
+				id: "10A63BEFA6AD7D31"
+				item: {
+					count: 1
+					id: "pneumaticcraft:pcb_blueprint"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "51936FBDD5CE1C0D"
+				item: { count: 1, id: "pneumaticcraft:pcb_blueprint" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["735054D6DD4B43C2"]
+			id: "3B308EDE73277EE5"
+			rewards: [{
+				id: "0D3B3504892D7269"
+				item: {
+					count: 1
+					id: "pneumaticcraft:uv_light_box"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "00168859D3022024"
+				item: { count: 1, id: "pneumaticcraft:uv_light_box" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"06C2B3A27D4FCA99"
+				"3B308EDE73277EE5"
+			]
+			id: "38181D4A30077D7A"
+			rewards: [{
+				count: 3
+				id: "6940A7385C49ED75"
+				item: {
+					count: 1
+					id: "pneumaticcraft:empty_pcb"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "220C32AC36758139"
+				item: { count: 1, id: "pneumaticcraft:printed_circuit_board" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38181D4A30077D7A"]
+			id: "4608321AA89DD81D"
+			rewards: [{
+				id: "536865553FCB4DD6"
+				item: {
+					count: 1
+					id: "pneumaticcraft:assembly_program_drill"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "402DDEFB837F6D3B"
+					item: { count: 1, id: "pneumaticcraft:assembly_controller" }
+					type: "item"
+				}
+				{
+					id: "2A66AE3EE758E8C7"
+					item: { count: 1, id: "pneumaticcraft:assembly_platform" }
+					type: "item"
+				}
+				{
+					id: "789E25BA0560F225"
+					item: { count: 1, id: "pneumaticcraft:assembly_drill" }
+					type: "item"
+				}
+				{
+					id: "7439D905405A848E"
+					item: { count: 1, id: "pneumaticcraft:assembly_laser" }
+					type: "item"
+				}
+				{
+					id: "57A4699153ABA275"
+					item: { count: 1, id: "pneumaticcraft:assembly_io_unit_import" }
+					type: "item"
+				}
+				{
+					id: "7743DBB051FB082A"
+					item: { count: 1, id: "pneumaticcraft:assembly_io_unit_export" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4608321AA89DD81D"]
+			id: "745C65B52834AA22"
+			rewards: [{
+				count: 4
+				id: "3945AC287D9608E0"
+				item: {
+					count: 1
+					id: "pneumaticcraft:reinforced_pressure_tube"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "757F026720E8CAAE"
+				item: { count: 1, id: "pneumaticcraft:reinforced_pressure_tube" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["745C65B52834AA22"]
+			id: "5A7FA324ECBA92D9"
+			rewards: [{
+				count: 4
+				id: "79EC54BB44F3BA50"
+				item: {
+					count: 1
+					id: "pneumaticcraft:advanced_pressure_tube"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "17DC8EE0CC1EAC92"
+				item: { count: 1, id: "pneumaticcraft:advanced_pressure_tube" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A7FA324ECBA92D9"]
+			id: "0A641D0C26D22E8C"
+			rewards: [{
+				count: 2
+				id: "5FE9B1892EB8153D"
+				item: {
+					count: 1
+					id: "pneumaticcraft:reinforced_air_canister"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4870D1AFB304B412"
+				item: { count: 1, id: "pneumaticcraft:reinforced_pressure_chamber_valve" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5A7FA324ECBA92D9"]
+			id: "6C9D3705F01C97F8"
+			rewards: [{
+				id: "339211EE873F56D2"
+				item: {
+					count: 1
+					id: "pneumaticcraft:advanced_air_compressor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7FB171D646E33463"
+				item: { count: 1, id: "pneumaticcraft:advanced_air_compressor" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A641D0C26D22E8C"]
+			id: "666112C349C78CB2"
+			rewards: [{
+				id: "207B823E6C42A071"
+				item: {
+					count: 1
+					id: "ae2:logic_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "597180F80DC62F7E"
+				item: { count: 1, id: "ae2:logic_processor" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["68247730C78C152D"]
+			id: "6243D9E18A894725"
+			rewards: [{
+				id: "6FD3155E22D7B1DA"
+				item: {
+					count: 1
+					id: "anvilcraft:heater"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "76AD171D296CB139"
+				item: { count: 1, id: "anvilcraft:heater" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["666112C349C78CB2"]
+			id: "1FC75A75053ABAEB"
+			rewards: [{
+				id: "0883AF8585AC188E"
+				item: {
+					count: 1
+					id: "ae2:inscriber"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F6EC45D9D5FD4F2"
+				item: { count: 1, id: "ae2:inscriber" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["666112C349C78CB2"]
+			id: "7486CB984A183BFE"
+			rewards: [{
+				id: "73D09DBF074EF3F0"
+				item: {
+					count: 1
+					id: "ae2:pattern_provider"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "75D749C19497F091"
+				item: { count: 1, id: "ae2:pattern_provider" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7486CB984A183BFE"]
+			id: "5F864AE084E36543"
+			rewards: [{
+				id: "1707575CE6B67255"
+				item: {
+					count: 1
+					id: "entropy_tech:rough_crafting_terminal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "436F177FEC55F09E"
+				item: { count: 1, id: "entropy_tech:rough_crafting_terminal" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 0.0d
+		}
+		{
+			id: "7815E07BDB92AEF8"
+			rewards: [{
+				id: "6F18B62198458C7B"
+				item: {
+					count: 1
+					id: "ae2:drive"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C39D2717C46D7CE"
+				item: { count: 1, id: "ae2:drive" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"7815E07BDB92AEF8"
+				"101EFE257A429CF8"
+				"5F864AE084E36543"
+			]
+			id: "0C80FD2BBE1C9B94"
+			rewards: [{
+				id: "2E6C6AF743FA3669"
+				item: {
+					count: 1
+					id: "ae2:controller"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "001964BD355FE1EA"
+				item: { count: 1, id: "ae2:controller" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 0.0d
+		}
+		{
+			id: "101EFE257A429CF8"
+			rewards: [{
+				id: "7DB803493639E162"
+				item: {
+					count: 1
+					id: "anvilcraft:royal_steel_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "517ADE5AEE639892"
+				item: { count: 1, id: "anvilcraft:royal_steel_ingot" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -3.0d
+		}
+		{
+			id: "3B7418B69EFDF918"
+			rewards: [{
+				id: "0EFFC85712006D29"
+				item: {
+					count: 1
+					id: "appliedpneumatics:air_cell_shell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "723EDB0307F8995D"
+				item: { count: 1, id: "appliedpneumatics:air_cell_shell" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "41ECF0EFE8F823FC"
+			rewards: [{
+				id: "14E1F00E95CC376A"
+				item: {
+					count: 1
+					id: "appliedpneumatics:air_cell_4k"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "03DD7AC4C6135BD4"
+				item: { count: 1, id: "appliedpneumatics:air_cell_4k" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			id: "60FF40D205AF3E69"
+			rewards: [{
+				id: "10793F30FCDAC59A"
+				item: {
+					count: 1
+					id: "appliedpneumatics:volume_card"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "793ACE542A5F39B3"
+				item: { count: 1, id: "appliedpneumatics:me_pressure_interface_block" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["60FF40D205AF3E69"]
+			id: "4DFBC26DAA08C4E5"
+			rewards: [{
+				id: "679FB625016E9E38"
+				item: {
+					count: 1
+					id: "appliedpneumatics:volume_card"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "465DE7256C8BA1B1"
+				item: { count: 1, id: "appliedpneumatics:me_temperature_interface" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4DFBC26DAA08C4E5"]
+			id: "29A158F95DE2C2E6"
+			rewards: [{
+				id: "06A4EA1FD1EFDC54"
+				item: {
+					count: 1
+					id: "appliedpneumatics:amadron_wireless_terminal"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0294E24CB7B43720"
+				item: { count: 1, id: "appliedpneumatics:me_amadron_process_station" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0CA051124E262F62"]
+			id: "68247730C78C152D"
+			rewards: [{
+				count: 2
+				id: "58DF3F86DBEBF686"
+				item: {
+					count: 1
+					id: "pneumaticcraft:small_tank"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "386FD0CF16289A41"
+					item: { count: 1, id: "pneumaticcraft:thermopneumatic_processing_plant" }
+					type: "item"
+				}
+				{
+					id: "35C8F50921F83095"
+					item: { count: 1, id: "pneumaticcraft:refinery" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.5d
+		}
+	]
+}

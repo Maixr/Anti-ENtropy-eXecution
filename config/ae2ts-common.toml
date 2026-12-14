@@ -1,0 +1,26 @@
+#Whether to log the dirt block on common setup
+logDirtBlock = true
+#A magic number
+# Default: 42
+# Range: > 0
+magicNumber = 42
+#What you want the introduction message to be for the magic number
+magicNumberIntroduction = "The magic number is... "
+#A list of items to log on common setup.
+items = ["minecraft:iron_ingot"]
+#Maximum distinct resources in one exact crafting snapshot.
+# Default: 65536
+# Range: 8192 ~ 262144
+exactPlannerMaxSnapshotKeys = 65536
+#Maximum solver visits per exact plan; independent of resource count.
+# Default: 1000000
+# Range: 8192 ~ 10000000
+exactPlannerMaxVisits = 1000000
+#Maximum expanded tree addresses retained per exact plan.
+# Default: 131072
+# Range: 8192 ~ 524288
+exactPlannerMaxTreeNodes = 131072
+#Maximum worker calculation time per exact plan in seconds.
+# Default: 15
+# Range: 1 ~ 120
+exactPlannerMaxSeconds = 15

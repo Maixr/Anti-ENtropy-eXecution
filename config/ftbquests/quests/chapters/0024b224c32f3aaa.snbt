@@ -13,8 +13,8 @@
 			order: -1
 			rotation: 0.0d
 			width: 90.0d
-			x: 8.5d
-			y: 3.5d
+			x: 13.0d
+			y: -2.0d
 		}
 		{
 			click_action: "none:"
@@ -51,10 +51,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"7DD89BF73FAC67F5"
-				"08E211E4AF7CB9B3"
-			]
+			dependencies: ["7DD89BF73FAC67F5"]
 			id: "0EE250ECF5277D4B"
 			rewards: [{
 				description: "是的"
@@ -65,7 +62,7 @@
 				id: "52274FC495675872"
 				type: "checkmark"
 			}]
-			x: -3.0d
+			x: -5.0d
 			y: 0.5d
 		}
 		{
@@ -82,7 +79,7 @@
 				item: { count: 1, id: "mekanism:metallurgic_infuser" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -2.5d
 			y: 0.5d
 		}
 		{
@@ -109,7 +106,7 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
+			x: 0.5d
 			y: 0.5d
 		}
 		{
@@ -141,16 +138,26 @@
 		}
 		{
 			id: "08E211E4AF7CB9B3"
-			rewards: [{
-				id: "517874CA6698A87C"
-				item: {
-					count: 1
-					id: "disklocator:disk_locator"
+			rewards: [
+				{
+					id: "517874CA6698A87C"
+					item: {
+						count: 1
+						id: "disklocator:disk_locator"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "4889E25439706AD1"
+					item: {
+						count: 1
+						id: "ae2mm:ae_enchanting_table"
+					}
+					type: "item"
+				}
+			]
 			shape: "gear"
-			size: 1.6d
+			size: 2.5d
 			tasks: [{
 				id: "72BF5F2ABDFC5C45"
 				item: { count: 1, id: "ae2:controller" }
@@ -221,11 +228,11 @@
 			y: -2.5d
 		}
 		{
-			dependencies: [
-				"79B737A3722E9E75"
-				"08E211E4AF7CB9B3"
-			]
+			dependencies: ["79B737A3722E9E75"]
+			dependency_requirement: "all_started"
 			id: "2AD3B9E5BE2D857D"
+			progression_mode: "flexible"
+			require_sequential_tasks: false
 			rewards: [{
 				count: 6
 				id: "1584D852AFCA5588"
@@ -260,60 +267,7 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["08E211E4AF7CB9B3"]
-			id: "44A20D70E02FAB12"
-			rewards: [{
-				count: 4
-				id: "7B136AC3D78DF7CD"
-				item: {
-					count: 1
-					id: "extendedae:entro_seed"
-				}
-				type: "item"
-			}]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "2DCD5D7427D97EE3"
-					item: { count: 1, id: "extendedae:entro_seed" }
-					type: "item"
-				}
-				{
-					id: "28500A48EA1AEEA7"
-					item: { count: 1, id: "extendedae:entro_ingot" }
-					type: "item"
-				}
-			]
-			x: -3.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["44A20D70E02FAB12"]
-			id: "55F49CA8B85C3458"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "42EC5EB558500E53"
-				table_id: 289709801311354444L
-				type: "random"
-			}]
-			shape: "hexagon"
-			tasks: [
-				{
-					id: "610D37771A94E514"
-					item: { count: 1, id: "extendedae:machine_frame" }
-					type: "item"
-				}
-				{
-					id: "3479C5CF42FF68CD"
-					item: { count: 1, id: "extendedae:crystal_assembler" }
-					type: "item"
-				}
-			]
-			x: -1.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["55F49CA8B85C3458"]
+			dependencies: ["2D35B9E629DC80DD"]
 			id: "742A5D1A10FED10F"
 			rewards: [{
 				id: "78A2237BC8DDED2C"
@@ -338,74 +292,6 @@
 			]
 			x: 1.0d
 			y: -2.5d
-		}
-		{
-			dependencies: ["50375021AE748E1D"]
-			id: "648DC715C5F93537"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "003FE836BD526B23"
-				table_id: 289709801311354444L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "736668ED856AFC9C"
-				item: { count: 1, id: "mekanism:energized_smelter" }
-				type: "item"
-			}]
-			x: 2.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["50375021AE748E1D"]
-			id: "3652BB80016FA811"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "21A77CBB2622C8B0"
-				table_id: 289709801311354444L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "3CE2BCB7FB535654"
-				item: { count: 1, id: "mekanism:enrichment_chamber" }
-				type: "item"
-			}]
-			x: 3.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["50375021AE748E1D"]
-			id: "318A2458DB546A1D"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "4A35D2BECAA2251C"
-				table_id: 289709801311354444L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "2985739A0416F20C"
-				item: { count: 1, id: "mekanism:osmium_compressor" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["50375021AE748E1D"]
-			id: "77410466F89BFE27"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "110F0C4084D36AFC"
-				table_id: 289709801311354444L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "24521A4ED42354C5"
-				item: { count: 1, id: "mekanism:crusher" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 3.5d
 		}
 		{
 			dependencies: ["2AD3B9E5BE2D857D"]
@@ -499,15 +385,23 @@
 		{
 			dependencies: ["127CE4F4DF7E56D4"]
 			id: "2EB61EB089A3A816"
-			rewards: [{
-				count: 3
-				id: "3A317E770C1C4AAC"
-				item: {
-					count: 1
-					id: "anvilcraft:neutronium_ingot"
+			rewards: [
+				{
+					count: 3
+					id: "3A317E770C1C4AAC"
+					item: {
+						count: 1
+						id: "anvilcraft:neutronium_ingot"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "0E6994CBDD31E29F"
+					table_id: 289709801311354444L
+					type: "loot"
+				}
+			]
 			tasks: [{
 				id: "64BD03851DA41C71"
 				item: { count: 1, id: "anvilcraft:neutronium_ingot" }
@@ -540,6 +434,17 @@
 					item: {
 						count: 1
 						id: "appgen:singularity_generator_4k"
+					}
+					type: "item"
+				}
+				{
+					id: "2A63DCB925C59AA8"
+					item: {
+						components: {
+							"minecraft:custom_name": "\"棍母\""
+						}
+						count: 1
+						id: "data_energistics:data_carrier"
 					}
 					type: "item"
 				}
@@ -620,15 +525,20 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["518FC99D9C00400F"]
 			id: "7D5AA0CEE7B4D2AF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "60BC23D44BF25F14"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
 			tasks: [{
 				id: "703ACCB4C49CC13C"
 				item: { count: 1, id: "advanced_ae:quantum_unit" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: -4.5d
+			x: 21.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["518FC99D9C00400F"]
@@ -646,23 +556,6 @@
 			}]
 			x: 8.5d
 			y: 1.0d
-		}
-		{
-			dependencies: ["7D5AA0CEE7B4D2AF"]
-			id: "22C8818F5CEE7A17"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "18124035A83D03A1"
-				table_id: 289709801311354444L
-				type: "loot"
-			}]
-			tasks: [{
-				id: "139E305636A46019"
-				item: { count: 1, id: "nexus_ae:quantum_processing_unit" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: -6.5d
 		}
 		{
 			dependencies: ["54E8CA62D2EF6000"]
@@ -881,8 +774,6 @@
 								{ }
 							]
 						}
-						"data_energistics:processing_pattern_matching": { }
-						"data_energistics:processing_pattern_recipe_type": "minecraft:crafting"
 						"minecraft:custom_name": "\"不是最好，但是最大7x7的合成矩阵\""
 					}
 					count: 1
@@ -902,7 +793,7 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
+			x: -2.0d
 			y: 3.5d
 		}
 		{
@@ -947,16 +838,11 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
+			x: -2.0d
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"648DC715C5F93537"
-				"318A2458DB546A1D"
-				"77410466F89BFE27"
-				"3652BB80016FA811"
-			]
+			dependencies: ["50375021AE748E1D"]
 			dependency_requirement: "one_completed"
 			icon_scale: 1.5d
 			id: "401A4B54ED9B9FED"
@@ -981,7 +867,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 6.0d
+			y: 2.4d
 		}
 		{
 			dependencies: ["401A4B54ED9B9FED"]
@@ -998,7 +884,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 7.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["490AA4118889CE79"]
@@ -1015,7 +901,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: 8.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["55D51292CF99BDE6"]
@@ -1156,7 +1042,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: 6.0d
+			y: 4.0d
 		}
 		{
 			dependencies: [
@@ -1425,8 +1311,6 @@
 								{ }
 							]
 						}
-						"data_energistics:processing_pattern_matching": { }
-						"data_energistics:processing_pattern_recipe_type": "jei_mekanism_multiblocks:multiblock.mekanismgenerators.fission_reactor"
 						"minecraft:custom_name": "\"16*16*18反应堆\""
 					}
 					count: 1
@@ -1594,16 +1478,22 @@
 		{
 			dependencies: ["7D5AA0CEE7B4D2AF"]
 			id: "3F5BABAF3A225D3C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "184B6023C6EA3F39"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
 			tasks: [{
 				id: "388CF4BD4049538D"
 				item: { count: 1, id: "advanced_ae:quantum_storage_128" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -6.5d
+			x: 21.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["1F54D872ECE8AEE2"]
+			dependencies: ["4B4BACE5454D999A"]
 			id: "4AD2AF8D240F4442"
 			rewards: [{
 				id: "54A77213778CE428"
@@ -1614,8 +1504,8 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "55D3A1579CF00093"
-				item: { count: 1, id: "ae2_overclocked:parallel_card" }
+				id: "682DCF41B9E66CAD"
+				item: { count: 1, id: "mmcr:circuit_assembler_controller" }
 				type: "item"
 			}]
 			x: 17.5d
@@ -1648,8 +1538,19 @@
 			y: -0.5d
 		}
 		{
-			dependencies: ["383576C508AF6B92"]
+			dependencies: [
+				"383576C508AF6B92"
+				"0A21A93E57A23F19"
+			]
 			id: "0441A29C09772B1F"
+			rewards: [{
+				id: "406D98B1C99494FF"
+				item: {
+					count: 1
+					id: "anvilcraft:large_cake"
+				}
+				type: "item"
+			}]
 			shape: "hexagon"
 			size: 1.6d
 			tasks: [{
@@ -1663,18 +1564,29 @@
 		{
 			dependencies: ["3F5BABAF3A225D3C"]
 			id: "0A21A93E57A23F19"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "10467652A98431DD"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
 			tasks: [{
 				id: "746E3C1BAED7694F"
 				item: { count: 1, id: "advanced_ae:quantum_storage_256" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: -8.5d
+			x: 21.5d
+			y: -0.5d
 		}
 		{
+			disable_toast: true
 			id: "0B988F94639C5A59"
 			rewards: [{
+				auto: "enabled"
 				description: ""
+				icon: {
+					id: "minecraft:tropical_fish"
+				}
 				id: "7FB8EBD0E441D900"
 				type: "toast"
 			}]
@@ -1705,7 +1617,7 @@
 				item: { count: 1, id: "advanced_ae:quantum_multi_threader" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 23.5d
 			y: -4.0d
 		}
 		{
@@ -1725,7 +1637,7 @@
 				item: { count: 1, id: "advanced_ae:data_entangler" }
 				type: "item"
 			}]
-			x: 22.5d
+			x: 23.5d
 			y: -1.0d
 		}
 		{
@@ -1740,27 +1652,50 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["518FC99D9C00400F"]
 			id: "5C747D614D18C056"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "407BCFE974DA4296"
+				table_id: 289709801311354444L
+				type: "random"
+			}]
 			tasks: [{
 				id: "0D1E5259FCB90C1E"
 				item: { count: 1, id: "ae2cs:meteorite_pattern_provider" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: -0.5d
+			x: 11.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5D632F4CD9D56EC2"]
 			id: "259C59506541289E"
-			rewards: [{
-				id: "4A77D0F170A3A408"
-				item: {
-					count: 1
-					id: "ae2cs:ender_linker"
+			rewards: [
+				{
+					id: "4A77D0F170A3A408"
+					item: {
+						count: 1
+						id: "ae2cs:ender_linker"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "53BEAE58892DC77A"
+					item: {
+						count: 1
+						id: "insaneae:fluix_compressed_dense_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "1F51E5DED95E7580"
+					item: {
+						count: 1
+						id: "insaneae:fluix_hyper_cable"
+					}
+					type: "item"
+				}
+			]
 			tasks: [
 				{
 					id: "4A1EA371E6BDFCF3"
@@ -1836,7 +1771,7 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
+			x: -2.0d
 			y: 8.0d
 		}
 		{
@@ -1858,7 +1793,7 @@
 				item: { count: 1, id: "neoecoae:integrated_working_station" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -2.0d
 			y: 10.0d
 		}
 		{
@@ -1912,6 +1847,12 @@
 		{
 			dependencies: ["1673A3172E9B92C2"]
 			id: "110C957DD7D8B010"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3DA6E687F761B1A3"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "13F370B783DCA956"
 				item: { count: 1, id: "ae2_pattern_disk:pattern_disk_256k" }
@@ -1923,6 +1864,40 @@
 		{
 			dependencies: ["2AD3B9E5BE2D857D"]
 			id: "4173C4DF67D123BA"
+			rewards: [
+				{
+					id: "1D4785B5FB7DE093"
+					item: {
+						count: 1
+						id: "avaritia_expand:blaze_boots"
+					}
+					type: "item"
+				}
+				{
+					id: "7ED734E403F500D1"
+					item: {
+						count: 1
+						id: "avaritia_expand:blaze_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "041AA41653DE59B4"
+					item: {
+						count: 1
+						id: "avaritia_expand:blaze_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "0E01CDC7C52B83E5"
+					item: {
+						count: 1
+						id: "avaritia_expand:blaze_helmet"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "1FBA1AD42FF5D5FF"
 				item: { count: 1, id: "avaritia:nether_crafting_table" }
@@ -1939,7 +1914,7 @@
 				item: { count: 1, id: "neoecoae:storage_system_l4" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -2.0d
 			y: 12.0d
 		}
 		{
@@ -1950,7 +1925,7 @@
 				item: { count: 1, id: "neoecoae:storage_system_l6" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -2.0d
 			y: 13.5d
 		}
 		{
@@ -1961,7 +1936,7 @@
 				item: { count: 1, id: "neoecoae:computation_system_l4" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: -4.0d
 			y: 12.0d
 		}
 		{
@@ -1972,7 +1947,7 @@
 				item: { count: 1, id: "neoecoae:computation_system_l6" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: -4.0d
 			y: 13.5d
 		}
 		{
@@ -1983,7 +1958,7 @@
 				item: { count: 1, id: "neoecoae:crafting_system_l4" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: 0.0d
 			y: 12.0d
 		}
 		{
@@ -1994,7 +1969,7 @@
 				item: { count: 1, id: "neoecoae:crafting_system_l6" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: 0.0d
 			y: 13.5d
 		}
 		{
@@ -2078,7 +2053,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["61BA8D5A12D81C04"]
@@ -2095,7 +2070,7 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: 10.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["66EF1C7EA0FBEB78"]
@@ -2106,7 +2081,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 13.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["401A4B54ED9B9FED"]
@@ -2126,7 +2101,7 @@
 				type: "item"
 			}]
 			x: 1.0d
-			y: 8.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["2441F7403EBFAC29"]
@@ -2137,7 +2112,7 @@
 				type: "item"
 			}]
 			x: 1.0d
-			y: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["61BA8D5A12D81C04"]
@@ -2148,7 +2123,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 12.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["66EF1C7EA0FBEB78"]
@@ -2316,8 +2291,8 @@
 				item: { count: 1, id: "mekanism_utilities:submaterial_converter" }
 				type: "item"
 			}]
-			x: 3.5d
-			y: 13.0d
+			x: 2.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["61BA8D5A12D81C04"]
@@ -2335,8 +2310,8 @@
 				item: { count: 1, id: "mekanism_utilities:tweaked_energized_smelter" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 13.0d
+			x: 2.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["66EF1C7EA0FBEB78"]
@@ -2347,7 +2322,7 @@
 				type: "item"
 			}]
 			x: 5.5d
-			y: 13.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["37C0756F43D75869"]
@@ -2435,35 +2410,14 @@
 		{
 			dependencies: ["6FF10B5C011FF139"]
 			id: "2549AB7098A64179"
-			rewards: [
-				{
-					count: 9
-					id: "177BA38D12F7B26B"
-					item: {
-						count: 1
-						id: "appliedagristics:planter_speed_module"
-					}
-					type: "item"
+			rewards: [{
+				id: "26E6CF277E51E081"
+				item: {
+					count: 1
+					id: "appliedagristics:me_infusion_altar"
 				}
-				{
-					count: 8
-					id: "4391B06FB53A499D"
-					item: {
-						count: 1
-						id: "appliedagristics:planter_parallel_module"
-					}
-					type: "item"
-				}
-				{
-					count: 4
-					id: "2C9A47BDE832D68C"
-					item: {
-						count: 1
-						id: "appliedagristics:cultivation_chamber"
-					}
-					type: "item"
-				}
-			]
+				type: "item"
+			}]
 			tasks: [{
 				id: "0CAE7A41B85BE54B"
 				item: { count: 1, id: "appliedagristics:network_planter" }
@@ -2482,6 +2436,466 @@
 			}]
 			x: 11.5d
 			y: -0.5d
+		}
+		{
+			dependencies: ["56CC88D9898BC1D1"]
+			id: "05AB596AC47FB78B"
+			rewards: [
+				{
+					count: 8
+					id: "21E36E2C60EB008E"
+					item: {
+						count: 1
+						id: "anvilcraft:confinement_chamber"
+					}
+					type: "item"
+				}
+				{
+					id: "679213E8B501E245"
+					item: {
+						count: 1
+						id: "dreammod:dream_disc_06"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3967E8FE4216D078"
+				item: { count: 1, id: "anvilcraft:confinement_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["127CE4F4DF7E56D4"]
+			id: "56CC88D9898BC1D1"
+			rewards: [{
+				count: 2
+				id: "168558F58B18802B"
+				item: {
+					count: 1
+					id: "anvilcraft:transcendium_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5D797238BDA728B0"
+					item: { count: 1, id: "anvilcraft:transcendium_ingot" }
+					type: "item"
+				}
+				{
+					id: "30B14D07D7484702"
+					item: { count: 1, id: "anvilcraft:transcendium_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["05AB596AC47FB78B"]
+			id: "6E9BD522CE71CADF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E0B5E5EBA558654"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "3ED28125F9B6F28D"
+				item: { count: 1, id: "anvilcraft:confined_time_anvilon" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["05AB596AC47FB78B"]
+			id: "61A6DEC7BEA9547A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BAE83E81597BBCB"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "35B54505CD9FC6C4"
+				item: { count: 1, id: "anvilcraft:confined_space_anvilon" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["05AB596AC47FB78B"]
+			id: "49735FDAE2CAAC36"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C6DFAE31F09D03C"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "0336F8EFE29B215A"
+				item: { count: 1, id: "anvilcraft:confined_mass_anvilon" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["05AB596AC47FB78B"]
+			id: "63E7F68DB5C0B066"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56ED3095152FB0BD"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "6314CBB4CA737CC5"
+				item: { count: 1, id: "anvilcraft:confined_energy_anvilon" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["6688983C44984B48"]
+			id: "58F3E6D8D236B8CC"
+			tasks: [{
+				id: "058806C86EC9D3FD"
+				item: { count: 1, id: "nep:infused_awakening_matrix" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: -5.5d
+		}
+		{
+			id: "539E0C78758C5A60"
+			tasks: [
+				{
+					id: "7E3E23D078D440D1"
+					item: { count: 1, id: "ae2cs:meteor_seed" }
+					type: "item"
+				}
+				{
+					id: "2B38DA5967E1CC79"
+					item: { count: 1, id: "ae2cs:purified_meteor_crystal" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			id: "164CFDC9D4F8F1FB"
+			tasks: [
+				{
+					id: "35388DF482C6BC8D"
+					item: { count: 1, id: "ae2cs:ender_quartz_seed" }
+					type: "item"
+				}
+				{
+					id: "085F49F4B9132E7C"
+					item: { count: 1, id: "ae2cs:purified_ender_quartz" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"164CFDC9D4F8F1FB"
+				"539E0C78758C5A60"
+			]
+			id: "2D35B9E629DC80DD"
+			rewards: [{
+				id: "55F63693BDDD7F24"
+				item: {
+					count: 1
+					id: "ae2cs:purified_resonating_crystal"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1CC0F2EBA1F2D308"
+					item: { count: 1, id: "ae2cs:resonating_crystal_dust" }
+					type: "item"
+				}
+				{
+					id: "1D688D6085E5539B"
+					item: { count: 1, id: "ae2cs:resonating_seed" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["742A5D1A10FED10F"]
+			id: "0B247C6A2EC3BE37"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "337DE9EBD7403082"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "469D7F39A0130AEF"
+				item: { count: 1, id: "ae2cs:circuit_etcher" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6047737DC94CCAA7"]
+			id: "67E371109EE42857"
+			rewards: [
+				{
+					count: 64
+					id: "29F58364DBDD18C8"
+					item: {
+						count: 1
+						id: "molecularmanipulator:matter_fabrication_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1B9519359B735F2A"
+					item: {
+						count: 1
+						id: "molecularmanipulator:matter_fabrication_glass"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "71232F2A29C41372"
+					item: {
+						count: 1
+						id: "molecularmanipulator:matter_fabrication_coil"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "160C4759EC805250"
+					item: {
+						count: 1
+						id: "molecularmanipulator:matter_fabrication_stabilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "678795A591BDB8BA"
+					item: {
+						count: 1
+						id: "molecularmanipulator:matter_fabrication_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1113901F92C7F356"
+					item: {
+						count: 1
+						id: "molecularmanipulator:matter_fabrication_casing"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E86A18E5E4AB4B1"
+					table_id: 289709801311354444L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1477614607AF51F7"
+				item: { count: 1, id: "molecularmanipulator:matter_fabrication_controller" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["321E9815F88EB430"]
+			id: "6688983C44984B48"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5AD3664F9C91ED38"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "1CFBADFBF4D67911"
+				item: { count: 1, id: "ae2mm:ae_infusion_pedesta" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["50375021AE748E1D"]
+			id: "4D11FB31145474BD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CD7F9A96BCAD853"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "316D32F14D1CC62C"
+				item: { count: 1, id: "ae2mm:ae_factory_casing" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4D11FB31145474BD"]
+			id: "63FB3020101CEE2A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CF18D446BA04DC5"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "0BE3F856C9E1FD29"
+				item: { count: 1, id: "ae2mm:ae_factory_controller" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["518FC99D9C00400F"]
+			id: "1966BF3640138043"
+			rewards: [
+				{
+					id: "1DD9F72387475496"
+					item: {
+						count: 1
+						id: "ae2:singularity"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D76DC2558D057C0"
+					table_id: 289709801311354444L
+					type: "loot"
+				}
+			]
+			tasks: [
+				{
+					id: "1E21CA4A726B1172"
+					item: { count: 1, id: "ae2ts:entropy_whisper_seed" }
+					type: "item"
+				}
+				{
+					id: "72E7A91A69CD9F3D"
+					item: { count: 1, id: "ae2ts:time_press" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1966BF3640138043"]
+			id: "4142818CD6516EAD"
+			rewards: [{
+				id: "132EDD13EBF6B56F"
+				item: {
+					count: 1
+					id: "ae2ts:time_crystal_block"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "1570F20D65BA080A"
+				item: { count: 1, id: "ae2ts:time_crystal" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4142818CD6516EAD"]
+			id: "06C2455A573E86DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1A3D8FA0820FABD7"
+				table_id: 289709801311354444L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "305B238AC4157ADE"
+				item: { count: 1, id: "ae2ts:time_injector" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["06C2455A573E86DA"]
+			id: "67490CD4A9FD3BCD"
+			tasks: [{
+				id: "6B54288C5B9B0B44"
+				item: { count: 1, id: "ae2ts:conjugate_pattern_provider" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -8.5d
+		}
+		{
+			id: "4C99F8A7B2BE1B00"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "18BB1C0AD8273DD5"
+				item: { count: 1, id: "mmcr:giant_anvil_controller" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -16.0d
+		}
+		{
+			id: "59E992C7B22C9108"
+			rewards: [{
+				count: 16
+				id: "3722873E5E3B995D"
+				item: {
+					count: 1
+					id: "mekanism_incomparable:advanced_control_matrix"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "0F0A79FB7ECCF9E8"
+				item: { count: 1, id: "mmcr:chemical_manipulator_controller" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 6.0d
 		}
 	]
 }

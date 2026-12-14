@@ -103,7 +103,7 @@
 	#★ 服务端也需要安装本 mod，开关在服务端的 serverconfig/jeiguess-server.toml；
 	#  服务端没装时客户端全程保持沉默，不会有任何报错
 	[suggest.server]
-		hotWords = true
+		hotWords = false
 
 	#推荐词池：上面的 random 配额会从这里随机抽取
 	#可以填物品名（如 '钻石'）、搜索词（如 '机械动力'）或 JEI 前缀（如 '@mekanism'）

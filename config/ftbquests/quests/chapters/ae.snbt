@@ -221,10 +221,10 @@
 					type: "item"
 				}
 				{
-					id: "0940D52F5E1A6D70"
+					id: "42C0FC05F1109C44"
 					item: {
 						count: 1
-						id: "anvilcraft:large_crate"
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
 					}
 					type: "item"
 				}
@@ -374,6 +374,14 @@
 					}
 					type: "item"
 				}
+				{
+					id: "6CC936B9B9AC04E0"
+					item: {
+						count: 1
+						id: "ae2mm:ae_container_protection"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				id: "77BB800FFF953134"
@@ -448,15 +456,49 @@
 		{
 			id: "20A2EC05E80FF089"
 			optional: true
-			rewards: [{
-				count: 8
-				id: "101482A9C69245DF"
-				item: {
-					count: 1
-					id: "dreammod:dream_gem"
+			rewards: [
+				{
+					count: 8
+					id: "101482A9C69245DF"
+					item: {
+						count: 1
+						id: "dreammod:dream_gem"
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "371C42A86BC20CA5"
+					item: {
+						count: 1
+						id: "pasterdream:qin_armor_boots"
+					}
+					type: "item"
+				}
+				{
+					id: "066A7DB7DA8D009D"
+					item: {
+						count: 1
+						id: "pasterdream:qin_armor_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "1BF01E592CC97532"
+					item: {
+						count: 1
+						id: "pasterdream:qin_armor_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "3D004C3193B979C6"
+					item: {
+						count: 1
+						id: "pasterdream:qin_armor_chestplate"
+					}
+					type: "item"
+				}
+			]
 			tasks: [{
 				id: "61374C3681494955"
 				item: { count: 1, id: "dreammod:dream_crystal_block" }
@@ -521,6 +563,195 @@
 			}]
 			x: 8.0d
 			y: -1.0d
+		}
+		{
+			dependencies: ["57A9C87B59BD5673"]
+			id: "7B25CEE1896F065F"
+			rewards: [
+				{
+					id: "4B342A23CF22A06C"
+					item: {
+						components: {
+							"patchouli:book": "mmcr:modular_guide"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					type: "item"
+				}
+				{
+					id: "4B836552D03D6479"
+					item: {
+						components: {
+							"ae2:encoded_processing_pattern": {
+								sparseInputs: [
+									{
+										"#": 814L
+										"#t": "ae2:i"
+										id: "minecraft:mossy_stone_bricks"
+									}
+									{
+										"#": 449L
+										"#t": "ae2:i"
+										id: "minecraft:prismarine"
+									}
+									{
+										"#": 156L
+										"#t": "ae2:i"
+										id: "minecraft:packed_ice"
+									}
+									{
+										"#": 121L
+										"#t": "ae2:i"
+										id: "minecraft:snow_block"
+									}
+									{
+										"#": 64L
+										"#t": "ae2:i"
+										id: "minecraft:prismarine_bricks"
+									}
+									{
+										"#": 40L
+										"#t": "ae2:i"
+										id: "minecraft:sea_lantern"
+									}
+									{
+										"#": 1L
+										"#t": "ae2:i"
+										id: "mmcr:flood_eye_controller"
+									}
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+								]
+								sparseOutputs: [
+									{
+										"#": 1L
+										"#t": "ae2:i"
+										components: {
+											"minecraft:custom_name": "{\"translate\":\"machine.aenx.flood_eye\"}"
+										}
+										id: "mmcr:blueprint"
+									}
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+									{ }
+								]
+							}
+							"data_energistics:processing_pattern_matching": { }
+							"data_energistics:processing_pattern_recipe_type": "mmcr:multiblock_structure"
+							"minecraft:custom_data": {
+								encodePlayer: "Maixr"
+							}
+						}
+						count: 1
+						id: "ae2:processing_pattern"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "09A543EC08A78C3C"
+				item: { count: 1, id: "mmcr:flood_eye_controller" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.0d
 		}
 	]
 }

@@ -1,0 +1,397 @@
+{
+  "screens": {
+    "net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen": {
+      "open": true
+    },
+    "cn.howxu.mmcr.client.gui.MachineControllerScreen": {
+      "open": true
+    },
+    "cn.howxu.mmcr.client.gui.CombinedPortScreen": {
+      "open": true
+    },
+    "appeng.client.gui.me.networktool.NetworkStatusScreen": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.machine.GuiCompactAPT": {
+      "open": true
+    },
+    "net.minecraft.client.gui.screens.inventory.BeaconScreen": {
+      "open": true
+    },
+    "com.raishxn.ufo.screen.StellarNexusControllerScreen": {
+      "open": true
+    },
+    "net.minecraft.client.gui.screens.inventory.InventoryScreen": {
+      "open": true
+    },
+    "appeng.client.gui.implementations.InterfaceScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.GuiThermoelectricBoiler": {
+      "open": true
+    },
+    "mekanism.generators.client.gui.GuiFissionReactor": {
+      "open": true
+    },
+    "com.jerry.mekextras.client.gui.machine.GuiExtraFactory": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.machine.GuiSmallDigitalReactionChamber": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.FactoryControllerScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.FactoryPatternScreen": {
+      "open": true
+    },
+    "com.moakiee.ae2lt.client.gui.FrequencyScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiAntiprotonicNucleosynthesizer": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiNutritionalLiquifier": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.MultiblockDisplayScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.EnergyHubScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.EnergyHubCardScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.WorldInteractionScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.InfusionPedestaScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.AEEnchantingTableScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.AdaptiveCompactFactoryScreen": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.AEHiddenBackupPowerScreen": {
+      "open": true
+    },
+    "appeng.client.gui.implementations.InscriberScreen": {
+      "open": true
+    },
+    "com.fish_dan_.data_energistics.client.screen.research.ResearchStationScreen": {
+      "open": true
+    },
+    "appeng.client.gui.me.items.PatternEncodingTermScreen": {
+      "open": true
+    },
+    "com.maixr.entropytech.content.machine.client.PrimitiveDriveScreen": {
+      "open": true
+    },
+    "top.theillusivec4.curios.client.gui.CuriosScreen": {
+      "open": true
+    },
+    "org.ae2ts.ae2ts.meinterface.TimeTechInterfaceScreen": {
+      "open": true
+    },
+    "net.minecraft.client.gui.screens.inventory.FurnaceScreen": {
+      "open": true
+    },
+    "org.ae2ts.ae2ts.logic.SpacetimeLogicGateScreen": {
+      "open": true
+    },
+    "net.mcreator.patternparcel.client.ParcelTerminalScreen": {
+      "open": true
+    },
+    "com.maixr.entropytech.content.machine.client.PrimitiveTerminalScreen": {
+      "open": true
+    },
+    "org.ae2ts.ae2ts.injector.TimeInjectorScreen": {
+      "open": true
+    },
+    "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageScreen": {
+      "open": true
+    },
+    "appeng.client.gui.implementations.CellWorkbenchScreen": {
+      "open": true
+    },
+    "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": {
+      "open": true
+    },
+    "io.github.lounode.ae2pattern.client.gui.CellManagementTermScreen": {
+      "open": true
+    },
+    "org.ae2ts.ae2ts.assembly.client.SpacetimeAssemblyScreen": {
+      "open": true
+    },
+    "org.ae2ts.ae2ts.provider.ConjugatePatternProviderScreen": {
+      "open": true
+    },
+    "org.ae2ts.ae2ts.hollow.HollowScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.GuiEnergyCube": {
+      "open": true
+    },
+    "cn.dancingsnow.neoecoprototype.client.EnergizedMEChestScreen": {
+      "open": true
+    },
+    "appeng.client.gui.implementations.MEChestScreen": {
+      "open": true
+    },
+    "appeng.client.gui.me.common.MEStorageScreen": {
+      "open": true
+    },
+    "io.github.langqi99.mekanicalcreate.client.SimulationChamberScreen": {
+      "open": true
+    },
+    "io.github.langqi99.mekanicalcreate.client.FluidMekanicalFactoryScreen": {
+      "open": true
+    },
+    "dev.dubhe.anvilcraft.client.gui.screen.TranscendenceAnvilScreen": {
+      "open": true
+    },
+    "appeng.client.gui.implementations.DriveScreen": {
+      "open": true
+    },
+    "cn.howxu.mmcr.client.gui.UpgradeBusScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiResistiveHeater": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiFactory": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.MysticProjectionScreen": {
+      "open": true
+    },
+    "com.lowdragmc.lowdraglib2.gui.holder.ModularUIContainerScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.GuiChemicalTank": {
+      "open": true
+    },
+    "cn.howxu.mmcr.client.gui.ExtendedItemScreen": {
+      "open": true
+    },
+    "cn.howxu.mmcr.client.gui.ExtendedCombinedScreen": {
+      "open": true
+    },
+    "mekanism.generators.client.gui.GuiWindGenerator": {
+      "open": true
+    },
+    "net.blay09.mods.cookingforblockheads.client.gui.screen.KitchenScreen": {
+      "open": true
+    },
+    "com.moakiee.ae2lt.client.tianshu.TianshuSeedStorageScreen": {
+      "open": true
+    },
+    "net.minecraft.client.gui.screens.inventory.ContainerScreen": {
+      "open": true
+    },
+    "cn.howxu.mmcr.client.gui.ItemBusScreen": {
+      "open": true
+    },
+    "com.loliball.appliedcreate.energy.MEGearboxScreen": {
+      "open": true
+    },
+    "com.jdte.client.screens.LargeGreenhouseScreen": {
+      "open": true
+    },
+    "dev.dubhe.anvilcraft.client.gui.screen.CelestialForgingAnvilScreen": {
+      "open": true
+    },
+    "sonar.fluxnetworks.client.gui.GuiFluxDeviceHome": {
+      "open": true
+    },
+    "com.jerry.mekextras.client.gui.machine.GuiExtraAdvancedFactory": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.machine.GuiChemicalCutter": {
+      "open": true
+    },
+    "com.moakiee.ae2lt.client.machine.TeslaCoilScreen": {
+      "open": true
+    },
+    "io.github.lounode.ae2pattern.client.gui.PatternDiskManagementTermScreen": {
+      "open": true
+    },
+    "io.github.lounode.ae2pattern.client.integration.extendedae_plus.ExtendedAEPlusUploadScreen": {
+      "open": true
+    },
+    "appeng.client.gui.me.items.CraftingTermScreen": {
+      "open": true
+    },
+    "com.jerry.meklm.client.gui.machine.GuiLargeRotaryCondensentrator": {
+      "open": true
+    },
+    "net.minecraft.client.gui.screens.inventory.CraftingScreen": {
+      "open": true
+    },
+    "com.pasterdream.pasterdreammod.client.screen.DreamnotesGui0Screen": {
+      "open": true
+    },
+    "com.github.alexmodguy.alexscaves.client.gui.SpelunkeryTableScreen": {
+      "open": true
+    },
+    "com.simibubi.create.content.equipment.toolbox.ToolboxScreen": {
+      "open": true
+    },
+    "de.maxhenkel.corpse.gui.CorpseInventoryScreen": {
+      "open": true
+    },
+    "net.blay09.mods.waystones.client.gui.screen.WaystoneEditScreen": {
+      "open": true
+    },
+    "net.blay09.mods.waystones.client.gui.screen.SharestoneSelectionScreen": {
+      "open": true
+    },
+    "com.maixr.entropytech.content.meteor.client.MeteorBreedingChamberScreen": {
+      "open": true
+    },
+    "com.maixr.entropytech.content.meteor.client.CentrifugalDegradationRoomScreen": {
+      "open": true
+    },
+    "net.pedroksl.ae2addonlib.client.screens.OutputDirectionScreen": {
+      "open": true
+    },
+    "de.maxhenkel.pipez.gui.ExtractScreen": {
+      "open": true
+    },
+    "de.mari_023.ae2wtlib.wet.WETScreen": {
+      "open": true
+    },
+    "appeng.client.gui.implementations.WirelessAccessPointScreen": {
+      "open": true
+    },
+    "com.glodblock.github.extendedae.client.gui.GuiExDrive": {
+      "open": true
+    },
+    "committee.nova.mods.avaritia.client.screen.craft.EndCraftScreen": {
+      "open": true
+    },
+    "net.minecraft.client.gui.screens.inventory.AnvilScreen": {
+      "open": true
+    },
+    "com.lumina.ae2_gvt.client.screen.GravityFactoryScreen": {
+      "open": true
+    },
+    "fixdol.mekanismelements.client.gui.machine.GuiChemicalDemolitionMachine": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiChemicalInfuser": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiRotaryCondensentrator": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.machine.GuiSubMaterialConverter": {
+      "open": true
+    },
+    "com.fish_dan_.data_energistics.client.screen.machine.anvil.MeDigitalAnvilScreen": {
+      "open": true
+    },
+    "com.pasterdream.pasterdreammod.client.screen.WorkshopAnvilScreen": {
+      "open": true
+    },
+    "cn.dancingsnow.neoecoprototype.client.ProcessorAssemblerScreen": {
+      "open": true
+    },
+    "dev.rylex.nep.compat.create.SequencedAssemblyMatrixScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.GuiFluidTank": {
+      "open": true
+    },
+    "com.appliedmoremachines.client.TimeCrystalGrowerScreen": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.factory.GuiExtraEnergizedSmeltingFactory": {
+      "open": true
+    },
+    "dev.anvilcraft.pigsplus.client.gui.screen.AdjustablePowerConverterScreen": {
+      "open": true
+    },
+    "io.github.sapporo1101.appgen.client.gui.SmelterScreen": {
+      "open": true
+    },
+    "org.ae2craftcore.client.screen.MeMachineInterfaceScreen": {
+      "open": true
+    },
+    "com.lhy.createpackage.client.screen.CreatePackagePatternProviderScreen": {
+      "open": true
+    },
+    "appeng.client.gui.implementations.PatternProviderScreen": {
+      "open": true
+    },
+    "io.github.lounode.ae2cs.client.gui.CrystalInfuserGUI": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.machine.GuiSmallDigitalAssembler": {
+      "open": true
+    },
+    "com.jerry.mekmm.client.gui.machine.GuiAmbientGasCollector": {
+      "open": true
+    },
+    "net.pedroksl.advanced_ae.client.gui.ReactionChamberScreen": {
+      "open": true
+    },
+    "io.github.lounode.ae2cs.client.gui.EntropyVariationReactionChamberGUI": {
+      "open": true
+    },
+    "com.lumina.ae2_gvt.client.screen.FusionControllerScreen": {
+      "open": true
+    },
+    "com.lumina.ae2_gvt.client.screen.FusionCapScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiElectricMachine": {
+      "open": true
+    },
+    "com.hamburger0abcde.mekanismsun.client.gui.GuiAlloyer": {
+      "open": true
+    },
+    "com.enderio.enderio.client.content.machines.gui.screen.AlloySmelterScreen": {
+      "open": true
+    },
+    "com.raishxn.ufo.screen.QuantumCryoforgeControllerScreen": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.misc.GuiUniversalStorage": {
+      "open": true
+    },
+    "fr.iglee42.evolvedmekanism.client.gui.GuiFluidAlloyer": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.machine.GuiBiChemicalToObjectMachine": {
+      "open": true
+    },
+    "com.moakiee.ae2lt.client.machine.OverloadProcessingFactoryScreen": {
+      "open": true
+    },
+    "com.takenokoshi.mekin.gui.machine.GuiAET": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiPRC": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiIsotopicCentrifuge": {
+      "open": true
+    },
+    "com.takenokoshi.mekut.gui.machine.GuiCompactSPS": {
+      "open": true
+    },
+    "committee.nova.mods.avaritia.client.screen.ExtremeSmithingScreen": {
+      "open": true
+    },
+    "committee.nova.mods.avaritia.client.screen.craft.ExtremeCraftScreen": {
+      "open": true
+    },
+    "mekanism.client.gui.machine.GuiCombiner": {
+      "open": true
+    }
+  }
+}

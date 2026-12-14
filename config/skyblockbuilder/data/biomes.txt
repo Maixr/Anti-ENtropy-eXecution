@@ -1,5 +1,6 @@
 ae2:spatial_storage
 ae2_gvt:shattered_starfield
+ae2ts:time_collapse_field
 alexscaves:abyssal_chasm
 alexscaves:candy_cavity
 alexscaves:forlorn_hollows

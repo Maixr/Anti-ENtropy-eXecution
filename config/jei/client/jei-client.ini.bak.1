@@ -107,7 +107,7 @@
 	# Description: jei.config.client.lists.navigationVisibility.description
 	# Valid Values: [ENABLED, AUTO_HIDE, DISABLED]
 	# Default Value: ENABLED
-	navigationVisibility = ENABLED
+	navigationVisibility = AUTO_HIDE
 
 	# Name: jei.config.client.lists.shrinkToFit
 	# Description: jei.config.client.lists.shrinkToFit.description
@@ -147,13 +147,7 @@
 	# Description: jei.config.client.ingredientList.layoutMode.description
 	# Valid Values: [RECTANGULAR, MAXIMIZE_AVAILABLE_SPACE]
 	# Default Value: RECTANGULAR
-	layoutMode = RECTANGULAR
-
-	# Name: jei.config.client.ingredientList.overlaysEnabled
-	# Description: jei.config.client.ingredientList.overlaysEnabled.description
-	# Valid Values: [true, false]
-	# Default Value: true
-	overlaysEnabled = true
+	layoutMode = MAXIMIZE_AVAILABLE_SPACE
 
 	# Name: jei.config.client.ingredientList.ingredientSortStages
 	# Description: jei.config.client.ingredientList.ingredientSortStages.description
@@ -176,12 +170,6 @@
 	# Valid Values: [true, false]
 	# Default Value: true
 	compactInventoryEffects = true
-
-	# Name: jei.config.client.ingredientList.hideIngredientsWhenNotSearching
-	# Description: jei.config.client.ingredientList.hideIngredientsWhenNotSearching.description
-	# Valid Values: [true, false]
-	# Default Value: false
-	hideIngredientsWhenNotSearching = false
 
 
 # Name: jei.config.client.bookmarkList
@@ -215,7 +203,7 @@
 	# Description: jei.config.client.bookmarkList.layoutMode.description
 	# Valid Values: [RECTANGULAR, MAXIMIZE_AVAILABLE_SPACE]
 	# Default Value: RECTANGULAR
-	layoutMode = RECTANGULAR
+	layoutMode = MAXIMIZE_AVAILABLE_SPACE
 
 	# Name: jei.config.client.bookmarkList.addBookmarksToFrontEnabled
 	# Description: jei.config.client.bookmarkList.addBookmarksToFrontEnabled.description
@@ -387,7 +375,7 @@
 	# Description: jei.config.client.lookups.maxRows.description
 	# Valid Values: An integer in the range [1, 7] (inclusive)
 	# Default Value: 2
-	maxRows = 2
+	maxRows = 4
 
 	# Name: jei.config.client.lookups.maxColumns
 	# Description: jei.config.client.lookups.maxColumns.description
@@ -444,5 +432,11 @@
 	# Valid Values: [true, false]
 	# Default Value: true
 	recipeSyncWarningEnabled = true
+
+	# Name: jei.config.client.advanced.lowMemorySlowSearchEnabled
+	# Description: jei.config.client.advanced.lowMemorySlowSearchEnabled.description
+	# Valid Values: [true, false]
+	# Default Value: false
+	lowMemorySlowSearchEnabled = false
 
 

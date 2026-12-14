@@ -105,6 +105,15 @@ disabled_traits = []
 # Default: 0
 # Range: > 0
 internal_balance_revision = 4
+#已驯养猫死亡处理：0=不生成猫饼（物品栏和饰品正常掉落），1=掉落猫饼物品，2=转变为猫饼生物。
+#默认1。后两项保留主人与随身物品，并使用死亡属性设置；遵守doMobLoot，蟑螂分裂优先。
+# Default: 1
+# Range: 0 ~ 2
+cat_death_outcome = 1
+#Maximum world cat painting PNG storage in bytes; existing paintings are never deleted.
+# Default: 1073741824
+# Range: 0 ~ 1099511627776
+painting_world_quota_bytes = 1073741824
 
 #世界/服务器配置。游戏内按 V -> 世界设置；仅 OP 等级2及以上或单人世界主人可修改。
 #倍率只缩放实际能力公式中的属性输入，不修改基础属性、培养上限或遗传数据。

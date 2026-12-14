@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "zones": [
+    {
+      "id": "bf92d711-62d1-47ab-89a3-2d92a64b08f4",
+      "name": "111",
+      "collapsed": false,
+      "items": [
+        "createmoremachines:netherite_casing",
+        "ae2_pattern_disk:pattern_disk_16k",
+        "mekltgt:voltage_drop_probe"
+      ]
+    },
+    {
+      "id": "957e533e-13c0-4e1d-bb52-b0c198fabf20",
+      "name": "222",
+      "collapsed": false,
+      "items": [
+        "ae2:controller",
+        "anvilcraft:transcendence_anvil"
+      ]
+    }
+  ],
+  "favorites": [
+    "entropy_tech:negentropy_yunkuang",
+    "createmoremachines:netherite_casing",
+    "ae2_pattern_disk:pattern_disk_16k",
+    "mekltgt:voltage_drop_probe",
+    "ae2:controller",
+    "anvilcraft:transcendence_anvil"
+  ],
+  "otherCollapsed": false
+}

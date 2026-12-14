@@ -6,15 +6,14 @@
 	maximumPerPlayer = 5
 	#Allows someone to be a network super admin. Otherwise, no one can access a flux device or delete a network without permission.
 	enableSuperAdmin = true
-	#See ops.json. If the player has permission level equal or greater to the value set here they will be able to activate Super Admin.
+	#See ops.json. If player has permission level equal or greater to the value set here they will be able to activate Super Admin.
 	#Setting this to 0 will allow anyone to active Super Admin. Single player can bypass this limit.
-	#Players have permission level 3 or 4 can use commands to set others as Super Admin whether others have this permission level or not.
 	# Default: 1
 	# Range: 0 ~ 3
 	superAdminRequiredPermission = 1
 
 [general]
-	#Enables redstone being compressed with the bedrock and obsidian to get flux dusts.
+	#Enables redstone being compressed with bedrock and obsidian to get flux dusts.
 	enableFluxRecipe = true
 	#Allows flux devices to enable chunk loading.
 	enableChunkLoading = true
@@ -54,3 +53,22 @@
 	# Default: 720000
 	# Range: 0 ~ 9223372036854775807
 	gargantuanTransfer = 720000
+	#The default transfer limit for unknown mods (in FE). Default: Long.MAX_VALUE - 1
+	# Default: 9223372036854775806
+	# Range: 0 ~ 9223372036854775807
+	defaultTransferLimit = 9223372036854775806
+	#Log10 magnitude difference at which the smaller symbolic energy value is ignored
+	# Default: 20
+	# Range: 0 ~ 1000000
+	swallowThreshold = 20
+	#Maximum completed M cycles before advancing one digit slot.
+	#Valid range: 1..Integer.MAX_VALUE. Recommended maximum: 100000.
+	# Default: 16384
+	# Range: > 1
+	maxK = 16384
+	#Transfer limits per mod. Format: modid:limit
+	#Example: mekanism:1000000000000 (1T FE for Mekanism)
+	#Use 'max' for Long.MAX_VALUE - 1
+	#Use 'bigint' for BigInteger level (unlimited)
+	#The modid is matched against the block entity's class name
+	modTransferLimits = ["mekanism:1000000000000", "gregtech:bigint", "gtceu:bigint"]

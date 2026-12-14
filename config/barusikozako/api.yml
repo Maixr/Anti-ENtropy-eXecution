@@ -1,0 +1,30 @@
+# BaruSikoZako integration authorization (advanced)
+# BaruSikoZako 集成授权（高级功能）
+#
+# Authorization is off by default: no allowlist is checked and every discovered
+# integration receives full rights. Only enable it when third-party integrations
+# of unknown origin are installed.
+# 授权默认关闭：不检查任何名单，所有被发现的外部集成都会获得全部权限。
+# 只有安装了来源不明的第三方集成时才需要开启。
+
+# Configuration schema version
+# 配置格式版本
+schema: "1"
+
+authorization:
+  # Enable allowlist checks for integrations; when off, every discovered integration is activated with full rights
+  # 是否启用集成授权名单；关闭时所有被发现的集成都会获得全部权限
+  enabled: "false"
+
+  # Allowed integration IDs, comma separated (only used when enabled)
+  # 允许的集成标识，逗号分隔（仅在启用时生效）
+  integrations: ""
+
+  # Integration IDs additionally allowed to restore and delete
+  # 额外允许恢复与删除的集成标识
+  maintenanceIntegrations: ""
+
+  # Lifecycle integration IDs
+  # 生命周期集成标识
+  lifecycleIntegrations: ""
+

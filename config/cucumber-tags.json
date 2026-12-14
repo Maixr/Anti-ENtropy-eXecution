@@ -16,5 +16,12 @@
   "c:dusts/niter": "null",
   "c:rubbers": "null",
   "c:gems/peridot": "null",
-  "c:ingots/nickel": "kenergyengineering:nickel_ingot"
+  "c:ingots/nickel": "kenergyengineering:nickel_ingot",
+  "c:raw_materials/nickel": "kenergyengineering:raw_nickel",
+  "c:raw_materials/silver": "mekmm:raw_silver",
+  "c:raw_materials/aluminum": "neoecoae:raw_aluminum_ore",
+  "c:raw_materials/silicon": "mekanism_utilities:raw_silicon",
+  "c:ingots/lumium": "null",
+  "c:ingots/enderium": "null",
+  "c:ingots/signalum": "null"
 }

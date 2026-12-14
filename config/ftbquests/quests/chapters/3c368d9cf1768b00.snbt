@@ -12,8 +12,8 @@
 		order: -1
 		rotation: 0.0d
 		width: 120.0d
-		x: 10.5d
-		y: 13.0d
+		x: 4.0d
+		y: 5.0d
 	}]
 	order_index: 2
 	quest_links: [ ]
@@ -1908,7 +1908,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -15.0d
+			y: -16.0d
 		}
 		{
 			id: "0266E79A257A4B33"
@@ -1963,7 +1963,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: -12.0d
+			y: -15.0d
 		}
 		{
 			id: "2CB40255EEF83208"
@@ -2029,7 +2029,7 @@
 				type: "item"
 			}]
 			x: -1.0d
-			y: -12.0d
+			y: -15.0d
 		}
 		{
 			id: "050AC56D019BE1B8"
@@ -2083,7 +2083,7 @@
 				item: { count: 1, id: "pasterdream:charged_amethyst" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: 0.0d
 			y: -15.0d
 		}
 		{
@@ -2095,7 +2095,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: -12.0d
+			y: -14.0d
 		}
 		{
 			id: "5E34A59A76D9104A"
@@ -2116,8 +2116,8 @@
 				item: { count: 1, id: "ufo:uu_matter_crystal" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -11.0d
+			x: -1.0d
+			y: -17.0d
 		}
 		{
 			id: "57BA1520B4350F2D"
@@ -2127,8 +2127,8 @@
 				item: { count: 1, id: "dreammod:dream_gem" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -14.0d
+			x: -1.0d
+			y: -16.0d
 		}
 		{
 			id: "558B644FFEE3BC36"
@@ -2161,7 +2161,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: -11.0d
+			y: -17.0d
 		}
 		{
 			id: "6EF5AAE9C313D0DC"
@@ -2194,7 +2194,7 @@
 				type: "item"
 			}]
 			x: -2.0d
-			y: -15.0d
+			y: -16.0d
 		}
 		{
 			icon: {
@@ -2416,7 +2416,6 @@
 			y: 17.0d
 		}
 		{
-			dependencies: ["495A3E2D884E5F80"]
 			id: "228FA2992785B91C"
 			shape: "rsquare"
 			tasks: [{
@@ -2425,7 +2424,7 @@
 				type: "item"
 			}]
 			x: 13.5d
-			y: 19.0d
+			y: 21.0d
 		}
 		{
 			dependencies: ["2CA4A8D5032172F2"]
@@ -2611,7 +2610,7 @@
 			y: 20.0d
 		}
 		{
-			dependencies: ["495A3E2D884E5F80"]
+			dependencies: ["228FA2992785B91C"]
 			id: "6CCD8C1494EDE65F"
 			shape: "rsquare"
 			tasks: [{
@@ -2619,8 +2618,8 @@
 				item: { count: 1, id: "mekanism_incomparable:nebular_control_circuit" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 20.0d
+			x: 14.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["6CCD8C1494EDE65F"]
@@ -2631,8 +2630,8 @@
 				item: { count: 1, id: "mekanism_incomparable:galactic_control_circuit" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 20.0d
+			x: 15.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["6812C1CEE21DED9D"]
@@ -2643,8 +2642,8 @@
 				item: { count: 1, id: "mekanism_incomparable:intersteller_control_circuit" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 20.0d
+			x: 16.5d
+			y: 21.0d
 		}
 		{
 			dependencies: ["224377C9F0773C51"]
@@ -3505,39 +3504,6 @@
 			y: 23.5d
 		}
 		{
-			id: "1437FE26743357EE"
-			shape: "rsquare"
-			tasks: [{
-				id: "2E717861F187A2FE"
-				item: { components: { "ftbquests:missing_item": "compactmekanismmachinesplus:compact_thermoelectric_boiler" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -8.5d
-			y: 23.5d
-		}
-		{
-			id: "0D1F70235BFB6274"
-			shape: "rsquare"
-			tasks: [{
-				id: "076DEF397AEA59DD"
-				item: { components: { "ftbquests:missing_item": "compactmekanismmachinesplus:compact_sps" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -9.5d
-			y: 23.5d
-		}
-		{
-			id: "12F16829BD8044C1"
-			shape: "rsquare"
-			tasks: [{
-				id: "1474D7017ED9987F"
-				item: { components: { "ftbquests:missing_item": "compactmekanismmachinesplus:compact_fusion_reactor" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: -10.5d
-			y: 23.5d
-		}
-		{
 			id: "141DF65A499E9F4C"
 			shape: "rsquare"
 			tasks: [{
@@ -3882,7 +3848,6 @@
 			dependencies: [
 				"7FAD65E816E37523"
 				"424399DB81855323"
-				"228FA2992785B91C"
 			]
 			id: "079DCCBD30C5FA6C"
 			shape: "octagon"
@@ -4179,8 +4144,8 @@
 				item: { count: 1, id: "evolvedmekanism:sortifichantor" }
 				type: "item"
 			}]
-			x: -13.5d
-			y: 20.5d
+			x: -10.5d
+			y: 23.5d
 		}
 		{
 			id: "4421FAA63914EC55"
@@ -4189,8 +4154,8 @@
 				item: { count: 1, id: "mekanism:solar_neutron_activator" }
 				type: "item"
 			}]
-			x: -13.5d
-			y: 21.5d
+			x: -9.5d
+			y: 23.5d
 		}
 		{
 			id: "6C0A8498F99004DC"
@@ -4199,8 +4164,8 @@
 				item: { count: 1, id: "evolvedmekanism:lunar_neutron_activator" }
 				type: "item"
 			}]
-			x: -13.5d
-			y: 22.5d
+			x: -8.5d
+			y: 23.5d
 		}
 		{
 			id: "344380CFA5DB2459"
@@ -4451,6 +4416,106 @@
 			}]
 			x: -15.5d
 			y: -1.5d
+		}
+		{
+			id: "0EFBFF3E32566B42"
+			tasks: [{
+				id: "4C35D17788DF2397"
+				item: { count: 1, id: "aewireless:wireless_transceiver" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 10.0d
+		}
+		{
+			id: "7373BFBC42F8BBD4"
+			tasks: [{
+				id: "3A97C81DCF22B0B2"
+				item: { count: 1, id: "extendedae_plus:wireless_transceiver" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 8.0d
+		}
+		{
+			id: "55BB70D92259959F"
+			tasks: [{
+				id: "2804B9B6C7270608"
+				item: { count: 1, id: "appex:experience_acceptor" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 9.0d
+		}
+		{
+			id: "32B5EDD5608D67DB"
+			tasks: [{
+				id: "19DE0145187138F0"
+				item: { count: 1, id: "ae2lt:wireless_receiver" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 9.0d
+		}
+		{
+			id: "728F4D26AD7D9E3C"
+			tasks: [{
+				id: "32598D6461FBBCBD"
+				item: { count: 1, id: "ae2:energy_acceptor" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 10.0d
+		}
+		{
+			id: "640C44D4DF876D30"
+			tasks: [{
+				id: "204C62E2CD33BD22"
+				item: { count: 1, id: "molecularmanipulator:star_marrow_crystal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -11.0d
+		}
+		{
+			id: "1A9DA77F920DB16A"
+			tasks: [{
+				id: "19281360478D1BFC"
+				item: { count: 1, id: "ae2cs:meteor_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -11.0d
+		}
+		{
+			id: "7A953EBFFC277042"
+			tasks: [{
+				id: "761DCD76C4A93BF9"
+				item: { count: 1, id: "ae2cs:link_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			id: "47083CB1AE0F368F"
+			tasks: [{
+				id: "473E462946DC270B"
+				item: { count: 1, id: "ae2cs:quantum_crystal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -12.0d
+		}
+		{
+			id: "3DCD52C9275A9FC3"
+			tasks: [{
+				id: "64D3B322B1B030EA"
+				item: { count: 1, id: "ae2cs:resonating_crystal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -12.0d
 		}
 	]
 }

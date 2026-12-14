@@ -1,0 +1,36 @@
+#Material transfer intervals in game ticks. Single player uses the local file; dedicated servers use their own file.
+#Supports 0.1, 0.2, 0.5, 1, 2, 5, 10, 11, 12 ... and arbitrary decimals up to 2147483647.
+#Below one tick executes multiple attempts within a server tick; no offline catch-up.
+#Applies to vector block interfaces and cable-mounted parts. Does not change production, machine acceleration, FE bridges or native stocking.
+#Existing per-tick input limits and storage capacity remain effective.
+[materialTransfer]
+
+	[materialTransfer.time]
+		#Ticks between material input attempts (target -> return buffer).
+		# Default: 10.0
+		# Range: 0.1 ~ 2.147483647E9
+		inputIntervalTicks = 10.0
+		#Ticks between material output attempts (stock -> target).
+		# Default: 10.0
+		# Range: 0.1 ~ 2.147483647E9
+		outputIntervalTicks = 10.0
+
+	[materialTransfer.catchup]
+		#Ticks between material input attempts (target -> return buffer).
+		# Default: 10.0
+		# Range: 0.1 ~ 2.147483647E9
+		inputIntervalTicks = 10.0
+		#Ticks between material output attempts (stock -> target).
+		# Default: 10.0
+		# Range: 0.1 ~ 2.147483647E9
+		outputIntervalTicks = 10.0
+
+	[materialTransfer.surpass]
+		#Ticks between material input attempts (target -> return buffer).
+		# Default: 10.0
+		# Range: 0.1 ~ 2.147483647E9
+		inputIntervalTicks = 10.0
+		#Ticks between material output attempts (stock -> target).
+		# Default: 10.0
+		# Range: 0.1 ~ 2.147483647E9
+		outputIntervalTicks = 10.0

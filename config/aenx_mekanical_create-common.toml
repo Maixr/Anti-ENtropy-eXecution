@@ -1,0 +1,3 @@
+#Require Create rotational stress for Mekanical machines.
+#When disabled, machines process at their normal rate without rotation.
+enableStressRequirement = true

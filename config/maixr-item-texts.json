@@ -1,0 +1,129 @@
+{
+  "ae2ts:entropy": {
+    "name": "时之熵"
+  },
+  "emextras:absolute_overclocked_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "emextras:cosmic_dense_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "emextras:infinite_multiversal_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "emextras:supreme_quantum_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "evolvedmekanism:creative_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "evolvedmekanism:dense_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "evolvedmekanism:max_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "evolvedmekanism:multiversal_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "evolvedmekanism:overclocked_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "evolvedmekanism:quantum_tier_installer": {
+    "intro": [
+      "----------------------------------",
+      "在一般情况下，我们建议使用MekExtra的工厂升级"
+    ]
+  },
+  "mekanism_incomparable:neutron_star_fragment": {
+    "name": "熵星"
+  },
+  "mekanism_utilities:amethyst_dust": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "mekanism_utilities:augment_control_circuit": {
+    "name": "增强控制电路"
+  },
+  "mekanism_utilities:enriched_amethyst": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "mekanism_utilities:enriched_glowstone": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "mekanism_utilities:enriched_lapis_lazuli": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "mekanism_utilities:refined_lapis_lazuli_dust": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "mekanism_utilities:xp_crystal": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "minecraft:amethyst_shard": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "minecraft:glowstone_dust": {
+    "intro": [
+      "将此材料转化为化学品需要\u0027亚材料转化器\u0027"
+    ]
+  },
+  "mmcr:giant_anvil_controller": {
+    "intro": [
+      "兼容铁砧工艺配方",
+      "一一一一一一一一一一一一",
+      "1.序列加工 2.多方块转化",
+      "3.固液反应 4.时移",
+      "5.精密电磁 6.通灵蔓生",
+      "7.铁砧撞击 8.超限合金和钚粒",
+      "一一一一一一一一一一一一"
+    ]
+  },
+  "mmcr:meteor_catcher_controller": {
+    "name": "淘星者",
+    "intro": [
+      "!!!不要预览它，这是为了你的电脑考虑!!!",
+      "最高放置高度为y\u003d194 否则超世界高度上限"
+    ]
+  }
+}

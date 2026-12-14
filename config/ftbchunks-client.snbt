@@ -127,8 +127,8 @@
 		compass: true
 		
 		# Enable minimap
-		# Default: true
-		enabled: true
+		# Default: false
+		enabled: false
 		
 		# Show entities on minimap
 		# Default: true
@@ -138,80 +138,126 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:drowned": true
-			"minecraft:iron_golem": true
-			"minecraft:ghast": true
-			"touhou_little_maid:fairy": true
-			"minecraft:pig": true
-			"minecraft:zombified_piglin": true
-			"minecraft:donkey": true
-			"minecraft:cod": false
-			"minecraft:phantom": true
-			"minecraft:bat": true
-			"minecraft:armadillo": true
-			"minecraft:witch": true
 			"minecraft:panda": true
-			"minecraft:guardian": true
-			"minecraft:wolf": true
-			"minecraft:ender_dragon": true
-			"mekanismadditions:baby_wither_skeleton": true
-			"minecraft:silverfish": true
-			"minecraft:elder_guardian": true
-			"minecraft:creeper": true
-			"minecraft:wither": true
-			"minecraft:zombie_villager": true
-			"minecraft:camel": true
-			"touhou_little_maid:maid": true
-			"minecraft:squid": true
-			"minecraft:horse": true
-			"minecraft:dolphin": true
-			"minecraft:bee": true
-			"minecraft:rabbit": true
-			"minecraft:skeleton_horse": true
-			"pasterdream:spore_entity": true
-			"minecraft:fox": true
-			"minecraft:wither_skeleton": true
-			"minecraft:magma_cube": true
-			"minecraft:zombie": true
 			"pasterdream:terrorbeak": true
-			"minecraft:skeleton": true
-			"minecraft:cat": true
-			"minecraft:glow_squid": true
-			"minecraft:salmon": false
-			"pasterdream:shadow_golem": true
-			"pasterdream:black_beetle": true
-			"minecraft:enderman": true
+			"pasterdream:spore_entity": true
+			"alexscaves:tremorsaurus": true
+			"the_sift:dark_sniffer": true
 			"minecraft:pufferfish": false
-			"minecraft:tropical_fish": false
-			"minecraft:stray": true
-			"minecraft:blaze": true
-			"minecraft:sheep": true
-			"mekanismadditions:baby_skeleton": true
-			"minecraft:ocelot": true
-			"minecraft:shulker": true
-			"minecraft:cow": true
+			"minecraft:magma_cube": true
 			"minecraft:piglin": true
-			"minecraft:pillager": true
-			"minecraft:llama": true
-			"mekanismadditions:baby_enderman": true
-			"minecraft:axolotl": true
-			"mekanismadditions:baby_creeper": true
-			"minecraft:polar_bear": true
+			"laowu:giant_cat_boss": true
+			"pasterdream:black_beetle": true
+			"alexscaves:gumbeeper": true
 			"minecraft:turtle": true
-			"minecraft:endermite": true
-			"minecraft:spider": true
-			"minecraft:strider": true
-			"minecraft:wandering_trader": true
-			"minecraft:villager": true
-			"minecraft:trader_llama": true
-			"minecraft:frog": true
-			"minecraft:zoglin": true
-			"minecraft:chicken": true
-			"minecraft:slime": true
-			"minecraft:allay": true
-			"dreammod:miner_nightmare": true
+			"minecraft:bat": true
+			"minecraft:hoglin": true
 			"minecraft:warden": true
+			"alexscaves:subterranodon": true
+			"alexscaves:gloomoth": true
+			"minecraft:skeleton_horse": true
+			"the_sift:seedling": true
+			"minecraft:cat": true
+			"minecraft:pig": true
+			"laowu:butter_cat": true
+			"minecraft:stray": true
+			"alexscaves:corrodent": true
+			"minecraft:trader_llama": true
+			"alexscaves:gummy_bear": true
+			"avaritia_expand:extreme_wither": true
+			"mekanismadditions:baby_creeper": true
+			"alexscaves:relicheirus": true
+			"minecraft:slime": true
+			"alexscaves:forsaken": true
+			"betternether:firefly": true
+			"minecraft:cow": true
+			"the_sift:blub": true
+			"minecraft:silverfish": true
+			"minecraft:witch": true
+			"minecraft:skeleton": true
+			"minecraft:breeze": true
+			"the_sift:nuzzle": true
+			"minecraft:glow_squid": true
+			"alexscaves:caniac": true
+			"the_sift:slabber": true
+			"minecraft:rabbit": true
+			"alexscaves:gingerbread_man": true
+			"alexscaves:gum_worm": true
+			"minecraft:zoglin": true
+			"minecraft:camel": true
+			"the_sift:stalker": true
+			"mekanismadditions:baby_wither_skeleton": true
+			"minecraft:elder_guardian": true
+			"pasterdream:shadow_golem": true
+			"minecraft:bee": true
+			"minecraft:wither": true
+			"alexscaves:candicorn": true
+			"minecraft:endermite": true
+			"alexscaves:trilocaris": true
+			"minecraft:fox": true
+			"minecraft:husk": true
+			"minecraft:zombie": true
+			"alexscaves:grottoceratops": true
+			"minecraft:spider": true
+			"minecraft:frog": true
+			"minecraft:donkey": true
+			"alexscaves:vesper": true
+			"minecraft:axolotl": true
+			"minecraft:dolphin": true
+			"minecraft:shulker": true
+			"minecraft:piglin_brute": true
+			"minecraft:blaze": true
+			"minecraft:villager": true
+			"mekanismadditions:baby_skeleton": true
+			"minecraft:iron_golem": true
+			"minecraft:sniffer": true
+			"minecraft:drowned": true
+			"pasterdream:pink_slime": true
+			"minecraft:enderman": true
+			"minecraft:tropical_fish": false
+			"alexscaves:underzealot": true
+			"minecraft:squid": true
+			"the_sift:pollinator": true
+			"alexscaves:sweetish_fish": true
+			"dreammod:miner_nightmare": true
+			"minecraft:ghast": true
+			"minecraft:bogged": true
+			"minecraft:zombified_piglin": true
 			"minecraft:mooshroom": true
+			"minecraft:creeper": true
+			"minecraft:guardian": true
+			"minecraft:ocelot": true
+			"ae2ts:fluix_infected_zombie": true
+			"the_sift:echo_golem": true
+			"pasterdream:meltdream_crystal": true
+			"minecraft:llama": true
+			"minecraft:phantom": true
+			"minecraft:wandering_trader": true
+			"the_sift:scavenger": true
+			"alexscaves:watcher": true
+			"the_sift:nester": true
+			"minecraft:zombie_villager": true
+			"minecraft:cave_spider": true
+			"touhou_little_maid:maid": true
+			"minecraft:armadillo": true
+			"minecraft:wither_skeleton": true
+			"minecraft:pillager": true
+			"minecraft:sheep": true
+			"minecraft:wolf": true
+			"minecraft:salmon": false
+			"minecraft:ender_dragon": true
+			"minecraft:chicken": true
+			"alexscaves:vallumraptor": true
+			"minecraft:horse": true
+			"minecraft:allay": true
+			"alexscaves:caramel_cube": true
+			"touhou_little_maid:fairy": true
+			"betternether:hydrogen_jellyfish": true
+			"minecraft:strider": true
+			"minecraft:polar_bear": true
+			"alexscaves:licowitch": true
+			"mekanismadditions:baby_enderman": true
+			"minecraft:cod": false
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

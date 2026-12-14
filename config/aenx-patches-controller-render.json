@@ -1,0 +1,68 @@
+{
+  "enabled": true,
+  "viewDistance": 64,
+  "machines": [
+    "aenx:circuit_assembler"
+  ],
+  "defaults": {
+    "fullbright": true,
+    "offset": [
+      0,
+      0,
+      3
+    ],
+    "scale": 6,
+    "baseDegPerTick": 3,
+    "axis": "y"
+  },
+  "perMachine": {},
+  "perRecipe": {},
+  "visuals": {
+    "viewDistance": 512,
+    "floodEye": {
+      "enabled": true,
+      "radius": 10,
+      "coreRadius": 9.25,
+      "shells": 3,
+      "shellStep": 0.035,
+      "shellAlpha": 0.12,
+      "rotationDegPerTick": 0.1,
+      "pulse": 0.05,
+      "fadeTicks": 20,
+      "lodNear": 64,
+      "lodFar": 256,
+      "coronaScale": 1.55,
+      "centerOffset": null,
+      "fullbright": true
+    },
+    "antiEntropy": {
+      "enabled": true,
+      "edge": 12,
+      "degPerTick": 2.25,
+      "fadeTicks": 20,
+      "lodNear": 96,
+      "lodFar": 320,
+      "centerOffset": null,
+      "onlineWhenCrafting": true,
+      "bob": 0.55,
+      "beatSpeed": 0.12,
+      "pulseMin": 10,
+      "pulseMax": 14
+    },
+    "targetCollider": {
+      "enabled": true,
+      "size": 44,
+      "alpha": 0.8,
+      "glowAlpha": 0.35,
+      "degPerTick": 1.2,
+      "fadeTicks": 40,
+      "centerOffset": null
+    },
+    "clock": {
+      "enabled": true,
+      "imageSize": 180,
+      "alpha": 1,
+      "fadeTicks": 20
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "5ce19a461f2b55d4"
+	group: "4B28AF7297340C54"
+	id: "5CE19A461F2B55D4"
+	images: [{
+		click_action: "none:"
+		height: 45.0d
+		id: "1CB1AF322A13C014"
+		image: "maixr:textures/gui/antientropy_bg.png"
+		rotation: 0.0d
+		width: 80.0d
+		x: 3.0d
+		y: 29.0d
+	}]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5C36896D6073401E"
+			size: 8.0d
+			tasks: [{
+				id: "44A7A8BDA5048FDA"
+				item: { count: 1, id: "maixr:maixr_skin_doll_max" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 32.0d
+		}
+		{
+			id: "50ECE1E26F3981BB"
+			tasks: [{
+				id: "6DCD890ED55A5D33"
+				item: { count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 30.5d
+		}
+		{
+			dependencies: ["54C05B69D6898965"]
+			id: "522E890696437614"
+			rewards: [{
+				id: "474499621463D768"
+				item: {
+					count: 1
+					id: "mekanism_incomparable:apex_control_matrix"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "644CAC8681DDFEE2"
+				item: { count: 1, id: "mekanism_incomparable:apex_control_matrix" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 32.0d
+		}
+		{
+			id: "54C05B69D6898965"
+			tasks: [{
+				id: "3D39DF03CA0B45AC"
+				item: { count: 1, id: "mekanism_incomparable:photonic_alloy" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 32.0d
+		}
+		{
+			id: "4952E54A7C68B48E"
+			tasks: [{
+				id: "68F0C4388848082A"
+				item: { count: 1, id: "molecularmanipulator:event_horizon_singularity_hub" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 25.0d
+		}
+		{
+			id: "62078F81A91B31CB"
+			tasks: [{
+				id: "124D9CCD8D7FCF29"
+				item: { count: 1, id: "mekanism_incomparable:luminous_alloy" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 29.0d
+		}
+		{
+			dependencies: ["62078F81A91B31CB"]
+			id: "3AED6BF9C2778C93"
+			tasks: [{
+				id: "649129B7442E238A"
+				item: { count: 1, id: "mekanism_incomparable:steller_alloy" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 29.0d
+		}
+		{
+			dependencies: ["3AED6BF9C2778C93"]
+			id: "2CF3E9C98E13F9E9"
+			tasks: [{
+				id: "75A21059AFF244A4"
+				item: { count: 1, id: "mekanism_incomparable:cosmic_alloy" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 29.0d
+		}
+		{
+			dependencies: ["2CF3E9C98E13F9E9"]
+			id: "24784DDAC4A334AD"
+			tasks: [{
+				id: "1209BADDEE826D62"
+				item: { count: 1, id: "mekanism_incomparable:astral_alloy" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 29.0d
+		}
+		{
+			id: "5C4438D6C080D8CB"
+			tasks: [{
+				id: "2C282F7870493A4B"
+				item: { count: 1, id: "mekanism_incomparable:alpha_alloy" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["5C4438D6C080D8CB"]
+			id: "1B1473D85964E233"
+			tasks: [{
+				id: "521E5A724725D35B"
+				item: { count: 1, id: "mekanism_incomparable:beta_alloy" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["1B1473D85964E233"]
+			id: "75040CAFD3CC1F39"
+			tasks: [{
+				id: "7DDEFCC0B601EF29"
+				item: { count: 1, id: "mekanism_incomparable:gamma_alloy" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["75040CAFD3CC1F39"]
+			id: "6146E718F11BE8EB"
+			tasks: [{
+				id: "15B0202D0C49B1F9"
+				item: { count: 1, id: "mekanism_incomparable:delta_alloy" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 27.0d
+		}
+		{
+			id: "5CA3EBDD07A48B76"
+			rewards: [
+				{
+					id: "226D7F23A8312805"
+					item: {
+						count: 1
+						id: "avaritia_integration:alloy_neutron"
+					}
+					type: "item"
+				}
+				{
+					id: "386B9229821DD695"
+					item: {
+						count: 1
+						id: "mekanism_incomparable:polonium_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "0B972A25F2863BFD"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					id: "06512E0A93394AED"
+					item: {
+						count: 1
+						id: "evolvedmekanism:alloy_exoversal"
+					}
+					type: "item"
+				}
+				{
+					id: "6F4263EE703188FF"
+					item: {
+						count: 1
+						id: "avaritia_integration:alloy_infinity"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26E4A42CB8BFB96A"
+				item: { count: 1, id: "avaritia_integration:alloy_infinity" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 30.5d
+		}
+	]
+}

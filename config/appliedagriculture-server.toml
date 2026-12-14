@@ -1,0 +1,9 @@
+[machines]
+	#Output multiplier per upgrade card (Amplification / Yield Synthesis)
+	# Default: 3
+	# Range: 1 ~ 10
+	upgradeMultiplier = 3
+	#Power consumption multiplier (base 200 AE per operation)
+	# Default: 1
+	# Range: > 1
+	powerCostMultiplier = 1

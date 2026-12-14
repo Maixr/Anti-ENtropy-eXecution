@@ -1,6 +1,6 @@
 #Log detailed distributor / crafting bridge activity for debugging.
 enableDebugLogging = false
-#How long a package distributor waits after starting a sequenced-assembly round before treating no output as an empty probability result and attempting a refill.
+#How long package distributors and kinetic pattern providers wait after starting a craft round before treating no output as an empty probability result and attempting a refill. This is real game ticks, independent of AE2's slower idle tick rate.
 # Default: 1200
 # Range: 20 ~ 36000
 emptyOutputRefillTimeoutTicks = 1200
@@ -8,8 +8,8 @@ emptyOutputRefillTimeoutTicks = 1200
 # Default: 30
 # Range: 1 ~ 1800
 missingRefillNoticeIntervalSeconds = 30
-#Number of active jobs provided by each Parallel Card in an Advanced Package Distributor.
-# Default: 4
+#Number of active jobs provided by each Parallel Card in an Advanced Package Distributor. Defaults to 16, matching the Kinetic Pattern Provider.
+# Default: 16
 # Range: 1 ~ 64
 advancedDistributorParallelCardCapacity = 4
 #Hard timeout for one package-distributor craft job before it is marked timed out.
@@ -20,7 +20,7 @@ distributorMaxJobTicks = 12000
 # Default: 6000
 # Range: 600 ~ 72000
 kineticMaxJobTicks = 6000
-#How often craft bridges retry a blocked probabilistic refill while waiting for materials or target space.
+#How often package distributors and kinetic pattern providers retry a blocked probabilistic refill while waiting for materials or target space. This is real game ticks.
 # Default: 100
 # Range: 5 ~ 1200
 refillRetryTicks = 100
@@ -44,3 +44,5 @@ autoRouteAllowLShaped = true
 extendedKineticProviderPageMultiplier = 1
 #When enabled, craft bridges treat a full empty-output timeout as a failed probability roll and attempt a refill round.
 enableProbabilisticEmptyRefill = true
+#When a probabilistic refill is missing inputs that already have AE2 patterns, automatically order those crafts into network storage. Off by default.
+enableRefillAutoCraft = false

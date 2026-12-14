@@ -2,12 +2,14 @@
   "ae2_autorequester": {
     "autorequester_info": true
   },
-  "fluiddrawerslegacy": {
-    "controller": true,
-    "fluiddrawer": true
+  "ae2ts": {
+    "machine_status": true,
+    "factory_progress": true,
+    "yggdrasil_status": true
   },
   "neoecoprototype": {
     "simplify_storage_controller": true,
+    "wireless_links": true,
     "simplify_crafting_system": true,
     "simplify_drive": true,
     "simplify_computation_drive": true
@@ -26,7 +28,9 @@
     "part_name": true
   },
   "dimension_tech": {
-    "structure_miner_status": true
+    "fluid_input_chamber": true,
+    "structure_miner_status": true,
+    "item_output_chamber": true
   },
   "extendedae_plus": {
     "wt_locked": true,
@@ -65,6 +69,7 @@
     "waystone": true
   },
   "jdte": {
+    "solar_panel_status": true,
     "advanced_energy_transmitter_status": true,
     "greenhouse_status": true,
     "installed_upgrades": true,
@@ -78,6 +83,7 @@
     "digital_storage_depot": true,
     "data_teleport_anchor": true,
     "data_reassembler": true,
+    "digital_supply_interface": true,
     "data_sanctum.mode": false,
     "data_sanctum_interface": true,
     "data_extractor": true,
@@ -131,6 +137,40 @@
   "pattern_archive": {
     "node_status": true
   },
+  "ae2mm": {
+    "world_machine_grid": true,
+    "core_grid_node": true,
+    "core_power_storage": true,
+    "fluid_laser_power_storage": true,
+    "dissolution_power_storage": true,
+    "latex_power_storage": true,
+    "fish_power_storage": true,
+    "dissolution_grid_node": true,
+    "time_crystal_grower_power_storage": true,
+    "world_machine_power": true,
+    "altar_power_storage": true,
+    "fluid_laser_grid_node": true,
+    "brewing_power_storage": true,
+    "brewing_grid_node": true,
+    "fish_grid_node": true,
+    "hidden_grid_node": true,
+    "hidden_power_storage": true,
+    "world_machine_rod": true,
+    "latex_grid_node": true,
+    "adaptive_grid_node": true,
+    "altar_grid_node": true,
+    "adaptive_power_storage": true,
+    "multiblock_display_name": true,
+    "time_crystal_grower_grid_node": true
+  },
+  "anvilcraft_pigsplus": {
+    "beam_heat_converter": true,
+    "celestial_reformer": true,
+    "soulbound_campfire": true,
+    "precision_magnetic_pivot": true,
+    "electric_enchanting_table": true,
+    "wireless_transmitter": true
+  },
   "balm": {
     "jade": true
   },
@@ -138,6 +178,19 @@
     "paradox_mixer": true,
     "stabilizer": true,
     "echoing_budding": true
+  },
+  "ae2_gvt": {
+    "fusion": true,
+    "energy_port": true,
+    "gravity_hole": true,
+    "generator": true
+  },
+  "mmcr": {
+    "ae2_input_interface_grid": true,
+    "machine_controller": true,
+    "parallel_controller": true,
+    "recipe_output": true,
+    "air_port": true
   },
   "anvilcraft": {
     "ruby_prism": true,
@@ -154,8 +207,8 @@
     "item_detector": true,
     "collector": true,
     "power_provider": true,
+    "cauldron_processing_preview": true,
     "redstone_wire": true,
-    "fluid_tank": true,
     "discharger_provider": true,
     "space_overcompressor": true,
     "wip_block": true,
@@ -229,6 +282,7 @@
     "entity_health.icons_per_line": 10,
     "total_enchantment_power": true,
     "potion_effects": true,
+    "fluid_storage.potion_effects": "OFF",
     "painting": true,
     "chiseled_bookshelf": true
   },
@@ -257,6 +311,9 @@
     "crafting_table": true,
     "compressor": true
   },
+  "entropy_tech": {
+    "blaze_study_room_status": true
+  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
@@ -269,6 +326,7 @@
     "mod_name": true
   },
   "ae2recursion": {
+    "stranded": true,
     "status": true
   },
   "extendedae": {
@@ -300,12 +358,6 @@
   "industrial_platform": {
     "common": true
   },
-  "storagedrawers": {
-    "display.stacklimit": true,
-    "main": true,
-    "display.content": true,
-    "display.status": true
-  },
   "framedblocks": {
     "framed_item_frame": true,
     "framed_block_generic": true
@@ -321,7 +373,9 @@
     "eco_crafting_worker": true,
     "eco_storage_system": true,
     "eco_crafting_system": true,
-    "eco_computation_drive": true
+    "smart_cooling_module": true,
+    "eco_computation_drive": true,
+    "large_workstation_core": true
   },
   "kenergyengineering": {
     "channel_status": true,
@@ -342,7 +396,7 @@
     "equipment_requirement": ""
   },
   "enderio_conduit_opt": {
-    "item_conduit_info": true
+    "conduit_info": true
   },
   "betterend": {
     "plant_growth": true
@@ -353,7 +407,6 @@
   },
   "ae2cs": {
     "ender_emitter": true,
-    "ender_channels": true,
     "ender_broadcaster": true,
     "mirror_pattern_provider": true
   },

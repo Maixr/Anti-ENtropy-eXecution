@@ -29,3 +29,13 @@
 [Machine]
 	#If true, the ME Spawner requires a redstone signal to operate
 	requireRedstone = false
+
+[Liquefier]
+	#Upgrade card multiplier: each speed card divides the processing interval by this value
+	# Default: 3
+	# Range: 1 ~ 10
+	speedCardMultiplier = 3
+	#Power cost multiplier: multiplies the AE cost per processing
+	# Default: 1
+	# Range: > 1
+	powerCostMultiplier = 1

@@ -1,0 +1,6 @@
+#Vertical offset in blocks applied to the beacon beam, model and halos.
+#Raise it for maid models that are taller than the vanilla hitbox,
+#lower it for smaller ones.
+# Default: 0.0
+# Range: -2.0 ~ 4.0
+render_y_offset = 0.0

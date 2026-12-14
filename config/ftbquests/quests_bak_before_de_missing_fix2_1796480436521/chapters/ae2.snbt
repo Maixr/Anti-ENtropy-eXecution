@@ -1,0 +1,20 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae2"
+	group: "5D5B5172F1886469"
+	id: "380C04A2C6BC6D88"
+	images: [ ]
+	order_index: 18
+	quest_links: [ ]
+	quests: [{
+		id: "75D0C34806349E24"
+		tasks: [{
+			id: "1B5FA5B93F6F3539"
+			item: { count: 1, id: "ae2mm:ae_adaptive_compact_factory" }
+			type: "item"
+		}]
+		x: 0.5d
+		y: -0.5d
+	}]
+}

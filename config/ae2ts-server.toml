@@ -1,0 +1,4 @@
+#Allow time storage components to replace supported storage/crafting components in recipes and CPU embedding.
+#允许时间存储组件替代适配范围内的存储/合成组件（配方及右键嵌入CPU）。
+#Restart the server/world after changing this value. Existing components retain their dismantling refunds.
+allowTimeComponentSubstitution = true

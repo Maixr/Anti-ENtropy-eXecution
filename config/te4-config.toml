@@ -34,24 +34,24 @@
 	enableFarmManager = true
 
 [energyUnit]
-	#Energy Unit item configuration
-	#Maximum energy storage of the Energy Unit
+	#Energy Module item configuration
+	#Maximum energy storage of the Energy Module
 	# Default: 400000
 	# Range: 1000 ~ 100000000
 	maxEnergy = 400000
-	#Energy Unit charge rate (FE/t)
+	#Energy Module charge rate (FE/t)
 	# Default: 2000
 	# Range: 1 ~ 100000
 	chargeRate = 2000
-	#Energy Unit input rate (FE/t)
+	#Energy Module input rate (FE/t)
 	# Default: 2000
 	# Range: 1 ~ 100000
 	inputRate = 2000
-	#Energy Unit output rate (FE/t)
+	#Energy Module output rate (FE/t)
 	# Default: 2000
 	# Range: 1 ~ 100000
 	outputRate = 2000
-	#Default charging mode for new Energy Units
+	#Default charging mode for new Energy Modules
 	chargingDefault = false
 
 [farm]

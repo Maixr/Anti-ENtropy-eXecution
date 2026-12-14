@@ -14,7 +14,14 @@ share_guide_only_in_team = false
 # Default: 750
 # Range: 100 ~ 5000
 item_binding_hold_duration_ms = 750
-#The scaling ratio of the interface
-# Default: 2
-# Range: 1 ~ 4
+#Continuous guide zoom from 0.5 to 4.0 (for example 0.75 or 1.25); applies to open guides
+# Default: 2.0
+# Range: 0.5 ~ 4.0
 scale = 2
+#Directory panel position: LEFT puts navigation left and content right; RIGHT reverses them. Applies to open guides
+#Allowed Values: LEFT, RIGHT
+directory_side = "LEFT"
+#Use dark guide layouts; applies to open guides and persists across pages
+dark_mode = false
+#Reduce motion in structure GUI previews; keep gentle fades
+reduced_motion = false
