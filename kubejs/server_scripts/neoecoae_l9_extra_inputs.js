@@ -61,4 +61,32 @@ ServerEvents.recipes(event => {
     }).id('neoecoae:crafting_system_l9')
     console.info('[neoecoae-l9] crafting_system_l9 已加 2x crafting_system_l9 + 1x chaotic_energy_core')
 
+
+    // ─────────────────────────────────────────────────────────
+    //  migration_drive_6_9（neoecoprototype）
+    //  原配方：data/neoecoprototype/recipe/integrated_working_station/migration_drive_6_9.json
+    //    energy 640000
+    //    1x migration_drive_4_6 + 8x computation_parallel_core_l9
+    //    + 8x crafting_parallel_core_l9 + 11x eco_cell_component_256m
+    //    → 1x migration_drive_6_9
+    //  追加：4x ae2lt:lightning_collapse_matrix + 2x draconicevolution:chaotic_energy_core
+    //  输入数 4 → 6（该配方类型上限 9，安全）
+    // ─────────────────────────────────────────────────────────
+    event.remove({ id: 'neoecoprototype:integrated_working_station/migration_drive_6_9' })
+
+    event.custom({
+        type: 'neoecoae:integrated_working_station',
+        energy: 640000,
+        inputItems: [
+            { count: 1, item: 'neoecoprototype:migration_drive_4_6' },
+            { count: 8, item: 'neoecoae:computation_parallel_core_l9' },
+            { count: 8, item: 'neoecoae:crafting_parallel_core_l9' },
+            { count: 11, item: 'neoecoae:eco_cell_component_256m' },
+            { count: 4, item: 'ae2lt:lightning_collapse_matrix' },
+            { count: 2, item: 'draconicevolution:chaotic_energy_core' }
+        ],
+        itemOutput: { count: 1, id: 'neoecoprototype:migration_drive_6_9' }
+    }).id('neoecoprototype:integrated_working_station/migration_drive_6_9')
+
+    console.info('[neoecoae-l9] migration_drive_6_9 已追加 4x lightning_collapse_matrix + 2x chaotic_energy_core')
 })

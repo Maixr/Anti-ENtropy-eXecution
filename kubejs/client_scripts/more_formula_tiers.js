@@ -8,6 +8,7 @@
 
 const TIERS = {
     "maixr:fix_flawed_drive": 1,
+    "maixr:create_blaze_rod": 1,
     "maixr:netherite_alloy": 1,
     "maixr:flawed_ctrl": 2,
     "maixr:lvjin": 2,

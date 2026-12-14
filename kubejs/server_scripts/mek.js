@@ -220,15 +220,15 @@ event.shaped(Item.of('mekanism:sps_casing',4),
                 'GHI'
             ],
             {
-                A: 'evolvedmekanism:ingot_plaslitherite',
+                A: 'mekanism_utilities:stardust_alloy',
                 B: 'mekanism:pellet_plutonium',
-                C: 'evolvedmekanism:ingot_plaslitherite',
+                C: 'mekanism_utilities:stardust_alloy',
                 D: 'mekanism:pellet_plutonium',
                 E: 'mekanismgenerators:fusion_reactor_frame',
                 F: 'mekanism:pellet_plutonium',
-                G: 'evolvedmekanism:ingot_plaslitherite',
+                G: 'mekanism_utilities:stardust_alloy',
                 H: 'mekanism:pellet_plutonium',
-                I: 'evolvedmekanism:ingot_plaslitherite'
+                I: 'mekanism_utilities:stardust_alloy'
             }
     ).id('maixr:sps_casing');
     event.remove({output:'mekanism:sps_port'});
@@ -251,7 +251,7 @@ event.shaped(Item.of('mekanism:sps_port'),
             }
     ).id('maixr:sps_port');
     event.remove({output:'mekmm:large_antiprotonic_nucleosynthesizer'});
-event.shaped(Item.of('mekmm:large_antiprotonic_nucleosynthesizer',4),
+event.shaped(Item.of('mekmm:large_antiprotonic_nucleosynthesizer'),
             [
                 'ABC',
                 'DEF',
@@ -288,6 +288,144 @@ event.shaped(Item.of('mekanism:enrichment_chamber'),
                 I: 'create:andesite_alloy'
             }
     ).id('maixr:enrichment_chamber');
+    event.remove({id:'alexscaves:block_of_uranium'})
+    event.remove({id:'alexscaves:uranium_from_block'})
+    event.remove({id:'ae2cs:aggregator/singularity'})
+  
+event.smelting(Item.of('ae2cs:silicon_block',4), 'mekanism_extras:ingot_naquadah').id('maixr:silicon_block_smelting_1');
+event.smelting(Item.of('ae2cs:silicon_block'), 'mekanism_incomparable:dirty_naquadah_crystal').id('maixr:silicon_block_smelting_2');
+event.smelting(Item.of('ae2cs:silicon_block',64), 'mekanism_incomparable:charged_naquadah_shard').id('maixr:silicon_block_smelting_3');
+
+event.shaped(Item.of('avaritia:infinity_catalyst',4),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'avaritia:eternal_singularity',
+                B: 'evolvedmekanism:alloy_exoversal',
+                C: 'avaritia:eternal_singularity',
+                D: 'mekanism_extras:alloy_spectrum',
+                E: 'avaritia:infinity_catalyst',
+                F: 'mekanism_extras:alloy_spectrum',
+                G: 'avaritia:eternal_singularity',
+                H: 'evolvedmekanism:alloy_exoversal',
+                I: 'avaritia:eternal_singularity'
+            }
+    ).id('maixr:infinity_catalyst_clone');
+    event.remove({output:'mekanismsun:transmutator'});
+event.shaped(Item.of('mekanismsun:transmutator'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'justdynathings:charged_shadowpulse_goo',
+                B: 'entropy_tech:entropy_assembler',
+                C: 'justdynathings:energized_goo',
+                D: 'evolvedmekanism:alloy_exoversal',
+                E: 'mekanism_utilities:compact_antimatter_protomolecular_transmutator',
+                F: 'evolvedmekanism:alloy_exoversal',
+                G: 'entropy_tech:finale_yunkuang',
+                H: 'entropy_tech:entropy_assembler',
+                I: 'entropy_tech:finale_yunkuang'
+            }
+    ).id('maixr:transmutator');
+    event.remove({output:'mekanismsun:artificial_sun_casing'});
+event.shaped(Item.of('mekanismsun:artificial_sun_casing',4),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'mekanismsun:supernova_alloy',
+                B: 'mekanismsun:tungstensteel_ingot',
+                C: 'mekanismsun:supernova_alloy',
+                D: 'mekanismsun:tungstensteel_ingot',
+                E: 'mekanismsun:supernova_control_circuit',
+                F: 'mekanismsun:tungstensteel_ingot',
+                G: 'mekanismsun:supernova_alloy',
+                H: 'mekanismsun:tungstensteel_ingot',
+                I: 'mekanismsun:supernova_alloy'
+            }
+    ).id('maixr:artificial_sun_casing');
+    event.remove({output:'mekanismsun:artificial_sun_port'});
+event.shaped(Item.of('mekanismsun:artificial_sun_port'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'mekanismsun:advance_induction_port',
+                B: 'mekanismsun:artificial_sun_casing',
+                C: 'mekanismsun:advance_induction_port',
+                D: 'mekanismsun:artificial_sun_casing',
+                E: 'mekanism_incomparable:prime_control_matrix',
+                F: 'mekanismsun:artificial_sun_casing',
+                G: 'mekanismsun:advance_induction_port',
+                H: 'mekanismsun:artificial_sun_casing',
+                I: 'mekanismsun:advance_induction_port'
+            }
+    ).id('maixr:artificial_sun_port');
+    event.remove({output:'mekanismsun:advance_induction_casing'});
+event.shaped(Item.of('mekanismsun:advance_induction_casing',2),
+            [
+                ' B ',
+                'DEF',
+                ' H '
+            ],
+            {
+                B: 'mekanism:induction_casing',
+                D: 'mekanism:induction_casing',
+                E: 'ufo:entropy_assembler_core_casing',
+                F: 'mekanism:induction_casing',
+                H: 'mekanism:induction_casing'
+            }
+    ).id('maixr:advance_induction_casing');
+    event.remove({output:'mekanism_extras:upgrade_stack'});
+event.shaped(Item.of('mekanism_extras:upgrade_stack'),
+            [
+                ' B ',
+                'DEF',
+                ' H '
+            ],
+            {
+                B: 'molecularmanipulator:black_hole',
+                D: 'avaritia:neutron',
+                E: 'sophisticatedbackpacks:stack_upgrade_omega_tier',
+                F: 'avaritia:neutron',
+                H: 'mekanism:pellet_antimatter'
+            }
+    ).id('maixr:upgrade_stack');
+    event.remove({output:'mekanism_utilities:stellar_genesis_chamber'});
+event.shaped(Item.of('mekanism_utilities:stellar_genesis_chamber'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'mekanism_utilities:comet_control_circuit',
+                B: 'avaritia:star_fuel_block',
+                C: 'mekanism_utilities:comet_control_circuit',
+                D: 'mekanismsun:artificial_sun_port',
+                E: 'enderio_evolution:stellar_alloy_block',
+                F: 'mekanismsun:artificial_sun_port',
+                G: 'mekanism_utilities:comet_control_circuit',
+                H: 'avaritia:star_fuel_block',
+                I: 'mekanism_utilities:comet_control_circuit'
+            }
+    ).id('maixr:stellar_genesis_chamber');
+    event.remove({id:'mekanismelements:/condensentrating/rotary/antimatter_fluid'})
+    event.remove({id:'mekanism:control_circuit/neutron'})
+    event.remove({id:'ufo:universal/qmf/infinity_cell/infinity_antimatter_pellet_cell'})
+    event.remove({id:'mekanismgenerators:infinity_solar_generator'})
+
+    
 })
 
 // ------------------------------------------------------------

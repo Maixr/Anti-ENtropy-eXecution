@@ -484,9 +484,9 @@ event.shaped(Item.of('mespawner:me_spawner'),
                 A: 'anvilcraft:frost_metal_ingot',
                 B: 'mysticalagriculture:soulium_spawner',
                 C: 'anvilcraft:ember_metal_ingot',
-                D: 'ae2:fluix_block',
+                D: 'minecraft:spawner',
                 E: 'ae2:singularity',
-                F: 'ae2:fluix_block',
+                F: 'minecraft:spawner',
                 G: 'anvilcraft:cursed_gold_block',
                 H: 'enderio:ensouled_chassis',
                 I: 'anvilcraft:cursed_gold_block'
@@ -511,13 +511,9 @@ event.shaped(Item.of('advanced_ae:quantum_storage_128'),
                 I: 'advanced_ae:shattered_singularity'
             }
     ).id('maixr:quantum_storage_128');
-event.remove({output:'nexus_ae:quantum_processing_unit'});
-event.shapeless(Item.of('nexus_ae:quantum_processing_unit'),
-            ['ae2:singularity',
-            'ae2:crafting_accelerator',
-            'advanced_ae:quantum_unit',
-            'ae2:quantum_ring']
-    ).id('maixr:quantum_processing_unit');
+// [2026-11-27] 移除 nexus_ae:quantum_processing_unit 配方：该模组已不在包内，引用会导致 KubeJS 报错
+// event.remove({output:'nexus_ae:quantum_processing_unit'});
+// event.shapeless(...).id('maixr:quantum_processing_unit');
 event.remove({output:'extendedae:void_cell'});
 event.shaped(Item.of('extendedae:void_cell'),
             [
@@ -1030,11 +1026,11 @@ event.shaped(Item.of('extendedae_plus:infinity_core'),
                 B: 'extendedae_plus:quantum_storage_core',
                 C: 'ultracell:wuji_fluid_component',
                 D: 'extendedae_plus:storage_core',
-                E: 'ultracell:wuji_chemical_component',
+                E: 'neoecoae:eco_infinite_cell_component',
                 F: 'extendedae_plus:energy_storage_core',
-                G: 'avaritia:enhancement_core',
+                G: 'massivecells:cell_component_256g',
                 H: 'extendedae_plus:spatial_core',
-                I: 'avaritia:enhancement_core'
+                I: 'ultracell:wuji_chemical_component'
             }
     ).id('maixr:infinity_core');
     event.remove({output:'entropy_tech:centrifugal_degradation_room'});
@@ -1056,9 +1052,635 @@ event.shaped(Item.of('entropy_tech:centrifugal_degradation_room'),
                 I: 'ae2:matter_ball'
             }
     ).id('maixr:centrifugal_degradation_room');
+event.remove({id:'extendedae_plus:basic_core'})
+event.remove({output:'ae2_gvt:gravity_processing_factory'});
+event.shaped(Item.of('ae2_gvt:gravity_processing_factory'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2_gvt:gravity_alloy_dust',
+                B: 'ufo:dimensional_matter_assembler',
+                C: 'ae2_gvt:antigravity_alloy_dust',
+                D: 'anvilcraft:celestial_forging_anvil_amplifier',
+                E: 'ae2_gvt:chaos_matter',
+                F: 'anvilcraft:celestial_forging_anvil_amplifier',
+                G: 'ae2_gvt:paradox_block',
+                H: 'ae2_gvt:paradox_block',
+                I: 'ae2_gvt:paradox_block'
+            }
+    ).id('maixr:gravity_processing_factory');
+//ecoP的奇点改成俘虏珍珠
+event.remove({output:'neoecoprototype:simplify_computation_interface'});
+event.shaped(Item.of('neoecoprototype:simplify_computation_interface'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'neoecoprototype:simplify_computation_casing',
+                B: 'ae2:calculation_processor',
+                C: 'neoecoprototype:simplify_computation_casing',
+                D: 'ae2:fluix_pearl',
+                E: 'ae2:interface',
+                F: 'ae2:fluix_pearl',
+                G: 'neoecoprototype:simplify_computation_casing',
+                H: 'ae2:calculation_processor',
+                I: 'neoecoprototype:simplify_computation_casing'
+            }
+    ).id('maixr:simplify_computation_interface');
+event.remove({output:'neoecoprototype:simplify_storage_interface'});
+event.shaped(Item.of('neoecoprototype:simplify_storage_interface'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'neoecoprototype:simplify_storage_casing',
+                B: 'ae2:logic_processor',
+                C: 'neoecoprototype:simplify_storage_casing',
+                D: 'ae2:fluix_pearl',
+                E: 'ae2:interface',
+                F: 'ae2:fluix_pearl',
+                G: 'neoecoprototype:simplify_storage_casing',
+                H: 'ae2:logic_processor',
+                I: 'neoecoprototype:simplify_storage_casing'
+            }
+    ).id('maixr:simplify_storage_interface');
+    event.remove({output:'neoecoprototype:simplify_crafting_interface'});
+event.shaped(Item.of('neoecoprototype:simplify_crafting_interface'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'neoecoprototype:simplify_crafting_casing',
+                B: 'ae2:engineering_processor',
+                C: 'neoecoprototype:simplify_crafting_casing',
+                D: 'ae2:fluix_pearl',
+                E: 'ae2:interface',
+                F: 'ae2:fluix_pearl',
+                G: 'neoecoprototype:simplify_crafting_casing',
+                H: 'ae2:engineering_processor',
+                I: 'neoecoprototype:simplify_crafting_casing'
+            }
+    ).id('maixr:simplify_crafting_interface');
+    event.remove({output:'ae2cs:circuit_etcher'});
+event.shaped(Item.of('ae2cs:circuit_etcher'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2cs:purified_meteor_crystal',
+                B: 'ae2cs:crystal_aggregator',
+                C: 'ae2cs:purified_meteor_crystal',
+                D: 'ae2cs:resonating_processor',
+                E: 'extendedae:circuit_cutter',
+                F: 'ae2cs:resonating_processor',
+                G: 'ae2cs:resonating_pulverizer_factory',
+                H: 'ae2cs:blank_print_press',
+                I: 'ae2cs:pulse_centrifuge'
+            }
+    ).id('maixr:circuit_etcher');
+    event.remove({output:'ae2_gvt:graviton_collector'});
+event.shaped(Item.of('ae2_gvt:graviton_collector'),
+            [
+                'ABC',
+                'DEF',
+                'D F'
+            ],
+            {
+                A: 'anvilcraft:multiphase_transcendium',
+                B: 'ufo:dimensional_processor',
+                C: 'anvilcraft:multiphase_transcendium',
+                D: 'ae2_gvt:gravity_block',
+                E: 'ae2lt:overloaded_interface',
+                F: 'ae2_gvt:antigravity_block',
+            }
+    ).id('maixr:graviton_collector');
+    event.remove({output:'molecularmanipulator:primordial_crystal_core'});
+event.shapeless(Item.of('molecularmanipulator:primordial_crystal_core'),
+            ['ae2cs:resonating_crystal_dust',
+            'ae2cs:quantum_crystal_dust',
+            'ae2cs:irradiated_crystal_dust',
+            'ae2cs:link_crystal_dust',
+            'data_energistics:data_dust',
+            'extendedae_plus:lattra_dust',
+            'neoecoae:energized_fluix_crystal_dust',
+            'ae2lt:overload_crystal_dust',
+            'ae2_gvt:paradox_dust']
+    ).id('maixr:primordial_crystal_core');
 
+event.shaped(Item.of('ae2:cell_component_1k',64),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'entropy_tech:pure_yunkuang_2x',
+                B: 'advanced_ae:quantum_structure',
+                C: 'entropy_tech:compressed_yunkuang_2x',
+                D: 'ae2omnicells:multidimensional_expansion_processor',
+                E: 'mekanism:ultimate_control_circuit',
+                F: 'ae2omnicells:multidimensional_expansion_processor',
+                G: 'entropy_tech:compressed_yunkuang_2x',
+                H: 'ae2omnicells:multidimensional_expansion_processor',
+                I: 'entropy_tech:pure_yunkuang_2x'
+            }
+    ).id('maixr:cell_component_1k_64');
+    event.remove({output:'ae2:cell_component_256k'});
+event.shaped(Item.of('ae2:cell_component_256k'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'entropy_tech:pure_yunkuang',
+                B: 'ae2:calculation_processor',
+                C: 'entropy_tech:pure_yunkuang',
+                D: 'ae2:cell_component_64k',
+                E: 'neoecoprototype:simplify_green_crystal_matrix',
+                F: 'ae2:cell_component_64k',
+                G: 'entropy_tech:pure_yunkuang',
+                H: 'ae2:cell_component_64k',
+                I: 'entropy_tech:pure_yunkuang'
+            }
+    ).id('maixr:cell_component_256k');
+event.shapeless(Item.of('minecraft:ink_sac',4),
+            ['#c:dusts/obsidian',
+            'ae2:black_paint_ball']
+    ).id('maixr:ink_sac');
 
+event.shaped(Item.of('ae2:blank_pattern',8),
+            [
+                ' B ',
+                'DEF',
+                'GHI'
+            ],
+            {
+                B: 'entropy_tech:negentropy_yunkuang',
+                D: 'mekanism:ultimate_control_circuit',
+                E: 'ae2omnicells:multidimensional_expansion_processor',
+                F: 'mekanism:ultimate_control_circuit',
+                G: 'kenergyengineering:chlorium_plate',
+                H: 'pneumaticcraft:printed_circuit_board',
+                I: 'kenergyengineering:chlorium_plate'
+            }
+    ).id('maixr:blank_pattern_8');
+    event.remove({output:'molecularmanipulator:matter_fabrication_controller'});
+event.shaped(Item.of('molecularmanipulator:matter_fabrication_controller'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'extendedae_plus:assembler_matrix_hybrid_plus',
+                B: 'ae2:spatial_cell_component_128',
+                C: 'extendedae_plus:assembler_matrix_hybrid_plus',
+                D: 'mekanism_incomparable:advanced_control_matrix',
+                E: 'insaneae:hyperdense_energy_cell',
+                F: 'mekanism_incomparable:digital_control_matrix',
+                G: 'extendedae_plus:assembler_matrix_hybrid_plus',
+                H: 'nep:matrix_circuitry',
+                I: 'extendedae_plus:assembler_matrix_hybrid_plus'
+            }
+    ).id('maixr:matter_fabrication_controller');
+    event.remove({output:'ae2lt:tianshu_supercomputer_port'});
+event.shaped(Item.of('ae2lt:tianshu_supercomputer_port'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2lt:tianshu_supercomputer_casing',
+                B: 'ae2lt:overloaded_cable',
+                C: 'ae2lt:tianshu_supercomputer_casing',
+                D: 'ae2lt:lightning_collapse_matrix',
+                E: 'mekanismsun:artificial_sun_port',
+                F: 'ae2lt:lightning_collapse_matrix',
+                G: 'ae2lt:tianshu_supercomputer_casing',
+                H: 'ae2lt:overloaded_cable',
+                I: 'ae2lt:tianshu_supercomputer_casing'
+            }
+    ).id('maixr:tianshu_supercomputer_port');
+    event.remove({output:'ae2lt:matter_warping_matrix_port'});
+event.shaped(Item.of('ae2lt:matter_warping_matrix_port'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2lt:matter_warping_matrix_casing',
+                B: 'ae2lt:overloaded_cable',
+                C: 'ae2lt:matter_warping_matrix_casing',
+                D: 'ae2lt:lightning_collapse_matrix',
+                E: 'mekanismsun:artificial_sun_port',
+                F: 'ae2lt:lightning_collapse_matrix',
+                G: 'ae2lt:matter_warping_matrix_casing',
+                H: 'ae2lt:overloaded_cable',
+                I: 'ae2lt:matter_warping_matrix_casing'
+            }
+    ).id('maixr:matter_warping_matrix_port');
+    event.remove({output:'ae2lt:tianshu_supercomputer_controller'});
+event.shaped(Item.of('ae2lt:tianshu_supercomputer_controller'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2lt:tianshu_supercomputer_casing',
+                B: 'extendedae_plus:basic_core',
+                C: 'ae2lt:tianshu_supercomputer_casing',
+                D: 'ae2lt:overload_processor',
+                E: 'avaritia:enhancement_core',
+                F: 'ae2lt:overload_processor',
+                G: 'ae2lt:tianshu_supercomputer_casing',
+                H: 'extendedae_plus:basic_core',
+                I: 'ae2lt:tianshu_supercomputer_casing'
+            }
+    ).id('maixr:tianshu_supercomputer_controller');
+    event.remove({output:'ae2lt:matter_warping_matrix_controller'});
+event.shaped(Item.of('ae2lt:matter_warping_matrix_controller'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2lt:matter_warping_matrix_constraint_frame',
+                B: 'extendedae_plus:basic_core',
+                C: 'ae2lt:matter_warping_matrix_constraint_frame',
+                D: 'ae2lt:overload_processor',
+                E: 'avaritia:enhancement_core',
+                F: 'ae2lt:overload_processor',
+                G: 'ae2lt:matter_warping_matrix_constraint_frame',
+                H: 'extendedae_plus:basic_core',
+                I: 'ae2lt:matter_warping_matrix_constraint_frame'
+            }
+    ).id('maixr:matter_warping_matrix_controller');
+    event.remove({output:'molecularmanipulator:star_sea_calculation_mainframe'});
+event.shaped(Item.of('molecularmanipulator:star_sea_calculation_mainframe'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'neoecoae:eco_computation_cell_l9',
+                B: 'molecularmanipulator:simulation_lantern',
+                C: 'neoecoae:eco_computation_cell_l9',
+                D: 'ae2lt:hyperdimensional_topological_lattice',
+                E: 'molecularmanipulator:star_signal_storage_component',
+                F: 'ae2lt:hyperdimensional_topological_lattice',
+                G: 'molecularmanipulator:star_computation_engine_core',
+                H: 'mekanism_incomparable:prime_control_matrix',
+                I: 'molecularmanipulator:star_computation_engine_core'
+            }
+    ).id('maixr:star_sea_calculation_mainframe');
+    event.remove({output:'massivecells:cell_component_256g'});
+event.shaped(Item.of('massivecells:cell_component_256g'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'megacells:accumulation_processor',
+                B: 'mekanismsun:tungstensteel_ingot',
+                C: 'megacells:accumulation_processor',
+                D: 'massivecells:cell_component_64g',
+                E: 'avaritia:enhancement_core',
+                F: 'massivecells:cell_component_64g',
+                G: 'ae2:quantum_entangled_singularity',
+                H: 'massivecells:cell_component_64g',
+                I: 'ae2:quantum_entangled_singularity'
+            }
+    ).id('maixr:cell_component_256g');
+    event.remove({output:'massivecells:cell_component_64g'});
+event.shaped(Item.of('massivecells:cell_component_64g'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'megacells:accumulation_processor',
+                B: 'mekanismsun:tungstensteel_ingot',
+                C: 'megacells:accumulation_processor',
+                D: 'massivecells:cell_component_16g',
+                E: 'avaritia:infinity_catalyst',
+                F: 'massivecells:cell_component_16g',
+                G: 'ae2:quantum_entangled_singularity',
+                H: 'massivecells:cell_component_16g',
+                I: 'ae2:quantum_entangled_singularity'
+            }
+    ).id('maixr:cell_component_64g');
+    event.remove({output:'massivecells:cell_component_16g'});
+event.shaped(Item.of('massivecells:cell_component_16g'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'megacells:accumulation_processor',
+                B: 'megacells:sky_osmium_ingot',
+                C: 'megacells:accumulation_processor',
+                D: 'massivecells:cell_component_4g',
+                E: 'avaritia:endest_pearl',
+                F: 'massivecells:cell_component_4g',
+                G: 'ae2:quantum_entangled_singularity',
+                H: 'massivecells:cell_component_4g',
+                I: 'ae2:quantum_entangled_singularity'
+            }
+    ).id('maixr:cell_component_16g');
+    event.remove({output:'massivecells:cell_component_4g'});
+event.shaped(Item.of('massivecells:cell_component_4g'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'megacells:accumulation_processor',
+                B: 'megacells:sky_osmium_ingot',
+                C: 'megacells:accumulation_processor',
+                D: 'massivecells:cell_component_1g',
+                E: 'avaritia:neutron_pile',
+                F: 'massivecells:cell_component_1g',
+                G: 'ae2:singularity',
+                H: 'massivecells:cell_component_1g',
+                I: 'ae2:singularity'
+            }
+    ).id('maixr:cell_component_4g');
+event.shapeless(Item.of('massivecells:cell_component_1g'),
+            ['insaneae:cell_component_1g',
+            'megacells:cell_component_256m']
+    ).id('maixr:cell_component_1g');
+    event.remove({output:'appliedagristics:planter_frame'});
+event.shaped(Item.of('appliedagristics:planter_frame',4),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2cs:purified_meteor_crystal',
+                B: 'ae2cs:crystal_growth_chamber',
+                C: 'ae2cs:purified_meteor_crystal',
+                D: 'mysticalagriculture:soul_glass',
+                E: 'mysticalagriculture:soulium_seed_base',
+                F: 'mysticalagriculture:soul_glass',
+                G: 'ae2cs:purified_meteor_crystal',
+                H: 'appliedagristics:early_planter',
+                I: 'ae2cs:purified_meteor_crystal'
+            }
+    ).id('maixr:planter_frame');
+    event.remove({output:'appliedagristics:network_planter'});
+event.shaped(Item.of('appliedagristics:network_planter'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'appliedagristics:planter_frame',
+                B: 'mekanism_extras:supreme_control_circuit',
+                C: 'appliedagristics:planter_frame',
+                D: 'appliedagriculture:crop_assembly_chamber',
+                E: 'ae2:controller',
+                F: 'appliedagriculture:crop_assembly_chamber',
+                G: 'appliedagristics:planter_frame',
+                H: 'appliedagriculture:crop_assembly_chamber',
+                I: 'appliedagristics:planter_frame'
+            }
+    ).id('maixr:network_planter');
+    event.remove({output:'appliedagristics:planter_input_port'});
+event.shaped(Item.of('appliedagristics:planter_input_port'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'appliedagristics:planter_frame',
+                B: 'mysticalagriculture:soulium_seed_base',
+                C: 'appliedagristics:planter_frame',
+                D: 'appliedagristics:empty_bio_seed',
+                E: 'mysticalagriculture:supremium_essence',
+                F: 'appliedagristics:empty_bio_seed',
+                G: 'appliedagristics:planter_frame',
+                H: 'mysticalagriculture:soulium_seed_base',
+                I: 'appliedagristics:planter_frame'
+            }
+    ).id('maixr:planter_input_port');
+    event.remove({output:'appliedagristics:me_network_access'});
+event.shaped(Item.of('appliedagristics:me_network_access'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'appliedagristics:planter_frame',
+                B: 'ae2:fluix_smart_dense_cable',
+                C: 'appliedagristics:planter_frame',
+                D: 'extendedae:mod_storage_bus',
+                E: 'bigger_ae2:digital_singularity_cell_component',
+                F: 'extendedae:mod_storage_bus',
+                G: 'appliedagristics:planter_frame',
+                H: 'ae2:fluix_smart_dense_cable',
+                I: 'appliedagristics:planter_frame'
+            }
+    ).id('maixr:me_network_access');
+    event.remove({output:'appliedagristics:bio_sampler'});
+event.shaped(Item.of('appliedagristics:bio_sampler'),
+            [
+                ' BC',
+                ' EF',
+                'G  '
+            ],
+            {
+                B: 'minecraft:string',
+                C: 'minecraft:string',
+                E: 'minecraft:stick',
+                F: 'minecraft:string',
+                G: 'mysticalagriculture:prosperity_seed_base'
+            }
+    ).id('maixr:bio_sampler');
+    event.remove({output:'appliedagristics:planter_speed_module'});
+event.shaped(Item.of('appliedagristics:planter_speed_module'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'appliedagristics:planter_frame',
+                B: 'mysticalagriculture:awakened_supremium_essence',
+                C: 'appliedagristics:planter_frame',
+                D: 'insaneae:hypersonic_card',
+                E: 'ae2_overclocked:overclock_card',
+                F: 'insaneae:hypersonic_card',
+                G: 'appliedagristics:planter_frame',
+                H: 'mysticalagriculture:awakened_supremium_essence',
+                I: 'appliedagristics:planter_frame'
+            }
+    ).id('maixr:planter_speed_module');
+    event.remove({output:'appliedagristics:planter_parallel_module'});
+event.shaped(Item.of('appliedagristics:planter_parallel_module'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'appliedagristics:planter_frame',
+                B: 'mysticalagriculture:awakened_supremium_essence',
+                C: 'appliedagristics:planter_frame',
+                D: 'ae2_overclocked:parallel_card_64x',
+                E: 'bigger_ae2:1024_core_crafting_accelerator',
+                F: 'ae2_overclocked:parallel_card_64x',
+                G: 'appliedagristics:planter_frame',
+                H: 'mysticalagriculture:awakened_supremium_essence',
+                I: 'appliedagristics:planter_frame'
+            }
+    ).id('maixr:planter_parallel_module');
+    event.remove({output:'appliedagriculture:amplification_card'});
+event.shaped(Item.of('appliedagriculture:amplification_card'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'appliedagriculture:crop_assembly_chamber',
+                B: 'ae2_overclocked:parallel_card_64x',
+                C: 'appliedagriculture:crop_assembly_chamber',
+                D: 'appliedagristics:cultivation_chamber',
+                E: 'ae2:advanced_card',
+                F: 'appliedagristics:cultivation_chamber',
+                G: 'appliedagriculture:crop_assembly_chamber',
+                H: 'ae2cs:overload_card',
+                I: 'appliedagriculture:crop_assembly_chamber'
+            }
+    ).id('maixr:amplification_card');
+event.shaped(Item.of('cell4:infinity_item_cell[custom_data={cell4item:["ae2lt:firmament_dust"],cell4name:"苍穹之外"}]'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2lt:firmament_superconducting_wire',
+                B: 'ae2lt:firmament_superconducting_wire',
+                C: 'ae2lt:firmament_superconducting_wire',
+                D: 'ae2lt:overload_module_base',
+                E: 'ufo:infinity_sky_stone_cell',
+                F: 'ae2lt:overload_module_base',
+                G: 'ae2lt:firmament_alloy_ingot',
+                H: 'ae2lt:firmament_alloy_ingot',
+                I: 'ae2lt:firmament_alloy_ingot'
+            }
+    ).id('maixr:infinity_item_cell_cq');
+    event.remove({id:'mekanism:control_circuit/neutron'});
+event.shapeless(Item.of('ae2lt:mysterious_cell'),
+            ['ae2lt:bulk_lightning_storage_component',
+            'entropy_tech:overload_yunkuang']
+    ).id('maixr:mysterious_cell');
+    event.remove({output:'ae2ts:entropy_reduced_damaged_time_crystal_mother_rock'});
+event.shaped(Item.of('ae2ts:entropy_reduced_damaged_time_crystal_mother_rock'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'justdirethings:time_crystal',
+                B: 'ae2ts:time_crystal_dust',
+                C: 'justdirethings:time_crystal',
+                D: 'ae2ts:time_crystal_dust',
+                E: 'ae2:flawless_budding_quartz',
+                F: 'ae2ts:time_crystal_dust',
+                G: 'justdirethings:time_crystal',
+                H: 'ae2:singularity',
+                I: 'justdirethings:time_crystal'
+            }
+    ).id('maixr:entropy_reduced_damaged_time_crystal_mother_rock');
+    event.remove({output:'ae2_pattern_disk:batch_molecular_assembler'});
+event.shaped(Item.of('ae2_pattern_disk:batch_molecular_assembler'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2:calculation_processor',
+                B: 'ae2_pattern_disk:pattern_disk_assembler',
+                C: 'ae2:calculation_processor',
+                D: 'ae2_pattern_disk:pattern_disk_assembler',
+                E: 'advanced_ae:shattered_singularity',
+                F: 'ae2_pattern_disk:pattern_disk_assembler',
+                G: 'ae2_pattern_disk:pattern_disk_64k',
+                H: 'ae2_pattern_disk:pattern_disk_assembler',
+                I: 'ae2_pattern_disk:pattern_disk_64k'
+            }
+    ).id('maixr:batch_molecular_assembler');
+event.shapeless(Item.of('ufo:scrap_box'),
+            ['mekmm:scrap_box','sophisticatedstorage:packing_tape']
+    ).id('maixr:scrap_box');
 
+    event.remove({output:'mekanism_incomparable:prime_small_digital_reaction_chamber'});
+event.shaped(Item.of('mekanism_incomparable:prime_small_digital_reaction_chamber'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'enderio_evolution:stellar_alloy_ingot',
+                B: 'mekanism_utilities:small_digital_reaction_chamber',
+                C: 'enderio_evolution:stellar_alloy_ingot',
+                D: 'data_energistics:data_asynchronous_processing_factory',
+                E: 'mekanism_incomparable:potent_small_digital_assembler',
+                F: 'ae2lt:overload_processing_factory',
+                G: 'enderio_evolution:stellar_alloy_ingot',
+                H: 'mekanism_utilities:small_digital_reaction_chamber',
+                I: 'enderio_evolution:stellar_alloy_ingot'
+            }
+    ).id('maixr:prime_small_digital_reaction_chamber');
+    event.remove({output:'ae2ts:time_injector'});
+event.shaped(Item.of('ae2ts:time_injector'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'ae2ts:time_crystal_block',
+                B: 'mekanism_incomparable:basic_control_matrix',
+                C: 'ae2ts:time_crystal_block',
+                D: 'ae2mm:inscriber_x8',
+                E: 'extendedae_plus:oblivion_singularity',
+                F: 'ae2mm:inscriber_x8',
+                G: 'ae2ts:time_crystal_block',
+                H: 'mekanism_incomparable:basic_control_matrix',
+                I: 'ae2ts:time_crystal_block'
+            }
+    ).id('maixr:time_injector');
 
 })
 

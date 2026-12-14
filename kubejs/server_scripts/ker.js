@@ -23,9 +23,9 @@ ServerEvents.recipes(event =>{
             ],
             {
                 B: 'mekanism:ingot_tin',
-                D: 'create:andesite_alloy',
+                D: 'entropy_tech:entropy_processor',
                 E: 'kenergyengineering:redstone_gear',
-                F: 'create:andesite_alloy',
+                F: 'entropy_tech:entropy_processor',
                 H: 'mekanism:ingot_tin'
             }
     ).id('maixr:redstone_converter');

@@ -98,4 +98,45 @@ event.shaped(Item.of('easy_villagers:villager'),
                 I: 'ae2lt:pigmee_fumo'
             }
     ).id('maixr:villager');
+    event.remove({output:'minecraft:ghast_tear'});
+event.shaped(Item.of('minecraft:ghast_tear'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'pasterdream:soul_dust',
+                B: 'pasterdream:soul_dust',
+                C: 'pasterdream:soul_dust',
+                D: 'mysticalagriculture:soulium_dust',
+                E: 'enderio:soul_powder',
+                F: 'mysticalagriculture:soulium_dust',
+                G: 'minecraft:soul_sand',
+                H: 'pasterdream:guiding_drug',
+                I: 'minecraft:soul_sand'
+            }
+    ).id('maixr:ghast_tear');
+event.smelting(Item.of('minecraft:leather'), 'minecraft:rotten_flesh').id('maixr:leather_smelting');
+
+
+event.shaped(Item.of('alexscaves:galena',16),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'minecraft:calcite',
+                B: 'minecraft:calcite',
+                C: 'minecraft:calcite',
+                D: 'minecraft:calcite',
+                E: 'mekanism:ingot_lead',
+                F: 'minecraft:calcite',
+                G: 'minecraft:calcite',
+                H: 'minecraft:calcite',
+                I: 'minecraft:calcite'
+            }
+    ).id('maixr:galena');
+
 })

@@ -1,0 +1,14 @@
+{
+   "neoforge:conditions": [
+      {
+         "type": "neoforge:mod_loaded",
+         "modid": "anvilcraft"
+      }
+   ],
+   "type": "pneumaticcraft:heat_properties",
+   "block": "anvilcraft:incandescent_netherite_block",
+   "temperature": 1800,
+   "thermalResistance": 250,
+   "heatCapacity": 10000,
+   "description": "pneumaticcraft.gui.jei.description.create_blaze_burner.seething"
+}

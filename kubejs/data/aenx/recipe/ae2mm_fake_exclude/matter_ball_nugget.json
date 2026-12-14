@@ -1,0 +1,11 @@
+{
+  "type": "ae2mm:machine_processing",
+  "machine": "fake",
+  "replaces": "ae2mm:fake/matter_ball_nugget",
+  "inputs": [],
+  "outputs": [],
+  "energy": -1,
+  "ticks": 0,
+  "operation": "",
+  "energy_only": false
+}

@@ -146,5 +146,33 @@ event.shaped(Item.of('anvilcraft:stamping_platform'),
                 I: 'minecraft:iron_ingot'
             }
     ).id('maixr:stamping_platform');
+event.custom({//time
+    type: 'anvilcraft:item_inject',
+    block_ingredient: { blocks: 'anvilcraft:confinement_chamber' },
+    ingredients: [{ items: 'ae2craftcore:recipe_cell_component_16k' }],
+    block_result: { block: 'anvilcraft:confined_time_anvilon'}
+}).id('maixr:item_inject/confined_time_anvilon')
+
+event.custom({//space
+    type: 'anvilcraft:item_inject',
+    block_ingredient: { blocks: 'anvilcraft:confinement_chamber' },
+    ingredients: [{ items: 'appliedcreate:stress_storage_component_16k' }],
+    block_result: { block: 'anvilcraft:confined_space_anvilon'}
+}).id('maixr:item_inject/confined_space_anvilon')
+
+event.custom({ //mass
+    type: 'anvilcraft:item_inject',
+    block_ingredient: { blocks: 'anvilcraft:confinement_chamber' },
+    ingredients: [{ items: 'ae2omnicells:complex_omni_cell_component_16k' }],
+    block_result: { block: 'anvilcraft:confined_mass_anvilon'}
+}).id('maixr:item_inject/confined_mass_anvilon')
+
+event.custom({//energe
+    type: 'anvilcraft:item_inject',
+    block_ingredient: { blocks: 'anvilcraft:confinement_chamber' },
+    ingredients: [{ items: 'appflux:core_16k' }],
+    block_result: { block: 'anvilcraft:confined_energy_anvilon'}
+}).id('maixr:item_inject/confined_energy_anvilon')
+
 
 })

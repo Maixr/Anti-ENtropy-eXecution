@@ -21,7 +21,27 @@ ServerEvents.recipes(event => {
     'minecraft:netherite_ingot',
     'neoecoprototype:simplify_green_crystal_matrix',
     'ae2:network/crafting/patterns_blank',
-    'alloyed:mixing/steel_ingot'
+    'alloyed:mixing/steel_ingot',
+    'ufo:quantum_energy_cell',
+    'ufo:pulsar_chamber_singularity',
+    'ufo:neutron_star_reservoir_singularity',
+    'ufo:white_dwarf_cell_singularity',
+    'mekanismelements:/condensentrating/rotary/antimatter_fluid',
+    // 注意：ae2mm:fake 不是 RecipeManager 配方，event.remove 对这些 id 无效。
+    // 真正的排除规则在 kubejs/data/aenx/recipe/ae2mm_fake_exclude/。
+    'ae2mm:fake/matter_ball_nugget',
+    'ae2mm:fake/matter_ball_ingot',
+    'ae2mm:fake/singularity',
+    'ae2mm:fake/matter_ball_block',
+    'ae2mm:fake/elytra',
+    'ae2mm:fake/dragon_head',
+    'ae2mm:fake/end_portal_frame',
+    'ae2mm:fake/dragon_egg',
+    'ae2mm:fake/breeze_rod_from_27',
+    'ae2mm:fake/blaze_rod_from_26',
+    'ae2mm:fake/netherite_ingot_from_23',
+    'ae2mm:ae_factory_controller',
+    'ae2mm:ae_factory_pattern'
   ]
   bannedRecipeIds.forEach(id => event.remove({ id: id }));
 

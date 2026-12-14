@@ -131,4 +131,81 @@ ServerEvents.recipes(event => {
         result: { count: 30, id: 'ae2lt:overload_alloy_blank' }
     }).id('maixr:ae2lt_overload_alloy_blank')
 
+    
+
+
+    // ─────────────────────────────────────────────────────────
+    //  5. 无线过载控制器（ae2lt:wireless_overloaded_controller）
+    //     原配方：ae2lt:lightning_assembly/wireless_overloaded_controller
+    //       闪电装配机：16 过载控制器 + 256 萤光珍珠 + 4 过载机框
+    //                   + 4 终极过载核心 + 1 非神秘立方体 → 1 个
+    //
+    //     现改为：终焉工作台（tier 4 / 9×9）→ 4 个
+    //     材料（存档实测 avaritia:mod_craft_tile @ -21,95,-11 的 81 格）：
+    //       24 纠缠拓扑晶格 / 16 宇宙致密控制电路 / 16 中子锭 / 12 纠缠拓扑晶格…
+    //     准确清单：24 C + 16 B + 16 D + 12 A + 8 F + 4 E + 1 G
+    // ─────────────────────────────────────────────────────────
+    event.remove({ id: 'ae2lt:lightning_assembly/wireless_overloaded_controller' })
+    
+    event.remove({ id: 'avaritia:ae2_creative_energy_cell' })
+    event.custom({
+        type: 'avaritia:shaped_table',
+        tier: 4,
+        key: {
+            A: { item: 'ae2lt:entangled_topological_lattice' },
+            B: { item: 'emextras:cosmic_dense_control_circuit' },
+            C: { item: 'ae2lt:overloaded_controller' },
+            D: { item: 'avaritia:neutron_ingot' },
+            E: { item: 'draconicevolution:awakened_core' },
+            F: { item: 'ae2lt:lightning_collapse_matrix' },
+            G: { item: 'ufo:stellar_field_generator_t3' }
+        },
+        pattern: [
+            'AABCCDEFA',
+            'FABCDDFAA',
+            'EFBCDBBBB',
+            'DDBCCCCCC',
+            'CDDCGCDDC',
+            'CCCCCCBDD',
+            'BBBBDCBFE',
+            'AAFDDCBAF',
+            'AFEDCCBAA'
+        ],
+        result: { count: 4, id: 'ae2lt:wireless_overloaded_controller' }
+    }).id('maixr:wireless_overloaded_controller_from_extreme_table')
+
+
+    // ─────────────────────────────────────────────────────────
+    //  4. avaritia:enhancement_core（增强核心）
+    //     原配方最中心 E = avaritia:endest_pearl
+    //     改为 emextras:infinite_multiversal_control_circuit（无限多元控制电路）
+    //     其余 8 行图案与 A/B/C/N/P/X 键完全沿用模组原版（tier 4 / 9×9）
+    // ─────────────────────────────────────────────────────────
+    event.remove({ id: 'avaritia:enhancement_core' })
+    event.custom({
+        type: 'avaritia:shaped_table',
+        tier: 4,
+        key: {
+            A: { item: 'avaritia:crystal_matrix' },
+            B: { item: 'avaritia:infinity_nugget' },
+            C: { item: 'avaritia:crystal_matrix_ingot' },
+            E: { item: 'emextras:infinite_multiversal_control_circuit' },
+            N: { item: 'avaritia:neutron_ingot' },
+            P: { item: 'avaritia:neutron_pile' },
+            X: { item: 'avaritia:infinity_catalyst' }
+        },
+        pattern: [
+            '   PPP   ',
+            ' NPCCCPN ',
+            ' PABBBAP ',
+            'PCBBXBBCP',
+            'PCBXEXBCP',
+            'PCBBXBBCP',
+            ' PABBBAP ',
+            ' NPCCCPN ',
+            '   PPP   '
+        ],
+        result: { count: 1, id: 'avaritia:enhancement_core' }
+    }).id('avaritia:enhancement_core')
+    console.info('[avaritia] 已移除闪电装配机的无线过载控制器配方，改为终焉工作台 9×9 → 4 个')
 })

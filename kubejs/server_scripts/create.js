@@ -26,48 +26,27 @@ ServerEvents.recipes(event => {
             G: 'ae2:sky_dust', H: 'ae2:sky_dust', I: 'ae2:sky_dust'
         }
     ).id('maixr:andesite_alloy_from_meteorite_dust')
-
-    // 手搓锤子
-    event.remove({output:'createdieselgenerators:hammer'});
-    event.shaped(Item.of('createdieselgenerators:hammer'),
-            [
-                'ABC',
-                'DEF',
-                ' H '
-            ],
-            {
-                A: 'minecraft:iron_block',
-                B: 'ae2:smooth_sky_stone_block',
-                C: 'minecraft:iron_block',
-                D: 'ae2:smooth_sky_stone_block',
-                E: 'minecraft:stick',
-                F: 'ae2:smooth_sky_stone_block',
-                H: 'minecraft:stick'
-            }
-    ).id('maixr:hammer');
     // ---- 移除原版安山合金 & 铜压板 ----
     event.remove({ id: 'create:crafting/materials/andesite_alloy_from_zinc' })
     event.remove({ id: 'create:crafting/materials/andesite_alloy' })
     event.remove({ id: 'anvilcraft:copper_pressure_plate_from_copper_ingot' })
     event.remove({ id: 'anvilcraft:stamping/copper_pressure_plate' })
 
-    // 安山合金：抛光安山岩 + 铜板（1 个）
-    event.shaped(Item.of('create:andesite_alloy'),
-        [
-            ' B ',
-            'DEF',
-            ' H '
-        ],
-        {
-            B: 'minecraft:polished_andesite',
-            D: 'minecraft:polished_andesite',
-            E: 'create:copper_sheet',
-            F: 'minecraft:polished_andesite',
-            H: 'minecraft:polished_andesite'
-        }
-    ).id('maixr:andesite_alloy_from_polished')
-event.remove({output:'mekanicalcreate:simulation_chamber'});
-event.shaped(Item.of('mekanicalcreate:simulation_chamber'),
+event.shaped(Item.of('create:andesite_alloy',2),
+            [
+                'AB ',
+                'DE ',
+                '   '
+            ],
+            {
+                A: 'anvilcraft:royal_steel_nugget',
+                B: 'minecraft:andesite',
+                D: 'minecraft:andesite',
+                E: 'anvilcraft:royal_steel_nugget'
+            }
+    ).id('maixr:andesite_alloy');
+event.remove({output:'aenx_mekanical_create:simulation_chamber'});
+event.shaped(Item.of('aenx_mekanical_create:simulation_chamber'),
             [
                 'ABC',
                 'DEF',
@@ -85,8 +64,21 @@ event.shaped(Item.of('mekanicalcreate:simulation_chamber'),
                 I: 'create:andesite_alloy'
             }
     ).id('maixr:simulation_chamber');
-    event.remove({output:'mekanicalcreate:basic_mekanical_factory'});
-event.shaped(Item.of('mekanicalcreate:basic_mekanical_factory'),
+    event.remove({output:'aenx_mekanical_create:mekanical_factory_stress_interface'});
+event.shaped(Item.of('aenx_mekanical_create:mekanical_factory_stress_interface'),
+            [
+                ' B ',
+                ' E ',
+                ' H '
+            ],
+            {
+                B: 'create_connected:kinetic_bridge',
+                E: 'aenx_mekanical_create:mekanical_factory_casing',
+                H: 'dndecor:industrial_cogwheel'
+            }
+    ).id('maixr:mekanical_factory_stress_interface');
+    event.remove({output:'aenx_mekanical_create:basic_mekanical_factory'});
+event.shaped(Item.of('aenx_mekanical_create:basic_mekanical_factory'),
             [
                 'ABC',
                 'DEF',
@@ -97,15 +89,15 @@ event.shaped(Item.of('mekanicalcreate:basic_mekanical_factory'),
                 B: 'appliedcreate:stress_processor',
                 C: 'minecraft:redstone',
                 D: 'create:brass_ingot',
-                E: 'mekanicalcreate:simulation_chamber',
+                E: 'aenx_mekanical_create:simulation_chamber',
                 F: 'create:brass_ingot',
                 G: 'minecraft:redstone',
                 H: 'appliedcreate:stress_processor',
                 I: 'minecraft:redstone'
             }
     ).id('maixr:basic_mekanical_factory');
-    event.remove({output:'mekanicalcreate:advanced_mekanical_factory'});
-event.shaped(Item.of('mekanicalcreate:advanced_mekanical_factory'),
+    event.remove({output:'aenx_mekanical_create:advanced_mekanical_factory'});
+event.shaped(Item.of('aenx_mekanical_create:advanced_mekanical_factory'),
             [
                 'ABC',
                 'DEF',
@@ -116,7 +108,7 @@ event.shaped(Item.of('mekanicalcreate:advanced_mekanical_factory'),
                 B: 'appliedcreate:advanced_stress_processor',
                 C: 'createmoremachines:netherite_alloy',
                 D: 'mekanism:ingot_osmium',
-                E: 'mekanicalcreate:basic_mekanical_factory',
+                E: 'aenx_mekanical_create:basic_mekanical_factory',
                 F: 'mekanism:ingot_osmium',
                 G: 'createmoremachines:netherite_alloy',
                 H: 'appliedcreate:advanced_stress_processor',
@@ -223,7 +215,7 @@ event.shaped(Item.of('mekanicalcreate:advanced_mekanical_factory'),
             Fluid.of('create_dragons_plus:dragon_breath',2000)]
         ).heated()
         .tier(2)
-        .id('maixr:end_alloy')
+        .id('maixr:end_alloy')//末地合金id记得变
 
     MoreFormula.setTier('createmoremachines:pressing/netherite_sheet', 1)
 
@@ -235,7 +227,7 @@ event.shapeless(Item.of('entropy_tech:flawed_pattern_terminal'),
             'appliedcreate:stress_processor']
     ).id('maixr:flawed_pattern_terminal');
 
-        const T1 = 'entropy_tech:flawed_controller';
+        const T1 = 'entropy_tech:flawed_controller';//中间产物
     event.recipes.create.sequenced_assembly(
         'entropy_tech:simple_controller',
         'entropy_tech:flawed_controller',
@@ -285,7 +277,7 @@ event.recipes.create.mixing(
 event.recipes.create.mixing(
     'minecraft:echo_shard',
     ['16x betternether:gloomwood_leaves',
-    Fluid.of('createdieselgenerators:plant_oil',1000)
+    Fluid.of('minecraft:water', 1000)
     ]
 ).tier(2)
 .id('maixr:echosharp_1')
@@ -296,8 +288,8 @@ event.recipes.create.cutting(
   
 ).tier(2)
 .id('maixr:echosharp_2')
-event.remove({output:'mekanicalcreate:fluid_mekanical_factory'});
-event.shaped(Item.of('mekanicalcreate:fluid_mekanical_factory'),
+event.remove({output:'aenx_mekanical_create:fluid_mekanical_factory'});
+event.shaped(Item.of('aenx_mekanical_create:fluid_mekanical_factory'),
             [
                 'ABC',
                 'DEF',
@@ -308,15 +300,15 @@ event.shaped(Item.of('mekanicalcreate:fluid_mekanical_factory'),
                 B: 'create:spout',
                 C: 'mekanism:ingot_osmium',
                 D: 'create:fluid_tank',
-                E: 'mekanicalcreate:basic_mekanical_factory',
+                E: 'aenx_mekanical_create:basic_mekanical_factory',
                 F: 'create:fluid_tank',
                 G: 'mekanism:ingot_osmium',
                 H: 'create:item_drain',
                 I: 'mekanism:ingot_osmium'
             }
     ).id('maixr:fluid_mekanical_factory');
-    event.remove({output:'mekanicalcreate:mekanical_factory_casing'});
-event.shaped(Item.of('mekanicalcreate:mekanical_factory_casing',4),
+    event.remove({output:'aenx_mekanical_create:mekanical_factory_casing'});
+event.shaped(Item.of('aenx_mekanical_create:mekanical_factory_casing',4),
             [
                 'ABC',
                 'DEF',
@@ -334,8 +326,8 @@ event.shaped(Item.of('mekanicalcreate:mekanical_factory_casing',4),
                 I: 'mekanism:ingot_osmium'
             }
     ).id('maixr:mekanical_factory_casing');
-    event.remove({output:'mekanicalcreate:mekanical_factory_port'});
-event.shaped(Item.of('mekanicalcreate:mekanical_factory_port'),
+    event.remove({output:'aenx_mekanical_create:mekanical_factory_port'});
+event.shaped(Item.of('aenx_mekanical_create:mekanical_factory_port'),
             [
                 ' B ',
                 'DEF',
@@ -344,13 +336,13 @@ event.shaped(Item.of('mekanicalcreate:mekanical_factory_port'),
             {
                 B: 'create:andesite_tunnel',
                 D: 'create:fluid_pipe',
-                E: 'mekanicalcreate:mekanical_factory_casing',
+                E: 'aenx_mekanical_create:mekanical_factory_casing',
                 F: 'create:fluid_pipe',
                 H: 'create:portable_storage_interface'
             }
     ).id('maixr:mekanical_factory_port');
-    event.remove({output:'mekanicalcreate:mekanical_factory_energy_core'});
-event.shaped(Item.of('mekanicalcreate:mekanical_factory_energy_core',2),
+    event.remove({output:'aenx_mekanical_create:mekanical_factory_energy_core'});
+event.shaped(Item.of('aenx_mekanical_create:mekanical_factory_energy_core',2),
             [
                 'ABC',
                 'D F',
@@ -367,8 +359,8 @@ event.shaped(Item.of('mekanicalcreate:mekanical_factory_energy_core',2),
                 I: 'create:brass_ingot'
             }
     ).id('maixr:mekanical_factory_energy_core');
-    event.remove({output:'mekanicalcreate:mekanical_factory_fluid_core'});
-event.shaped(Item.of('mekanicalcreate:mekanical_factory_fluid_core',2),
+    event.remove({output:'aenx_mekanical_create:mekanical_factory_fluid_core'});
+event.shaped(Item.of('aenx_mekanical_create:mekanical_factory_fluid_core',2),
             [
                 'ABC',
                 'DEF',
@@ -386,8 +378,8 @@ event.shaped(Item.of('mekanicalcreate:mekanical_factory_fluid_core',2),
                 I: 'create:brass_ingot'
             }
     ).id('maixr:mekanical_factory_fluid_core');
-    event.remove({output:'mekanicalcreate:mekanical_factory_speed_core'});
-event.shaped(Item.of('mekanicalcreate:mekanical_factory_speed_core',4),
+    event.remove({output:'aenx_mekanical_create:mekanical_factory_speed_core'});
+event.shaped(Item.of('aenx_mekanical_create:mekanical_factory_speed_core',4),
             [
                 'ABC',
                 'DEF',
@@ -405,8 +397,8 @@ event.shaped(Item.of('mekanicalcreate:mekanical_factory_speed_core',4),
                 I: 'create:brass_ingot'
             }
     ).id('maixr:mekanical_factory_speed_core');
-    event.remove({output:'mekanicalcreate:mekanical_factory_catalyst_core'});
-event.shaped(Item.of('mekanicalcreate:mekanical_factory_catalyst_core',2),
+    event.remove({output:'aenx_mekanical_create:mekanical_factory_catalyst_core'});
+event.shaped(Item.of('aenx_mekanical_create:mekanical_factory_catalyst_core',2),
             [
                 'ABC',
                 'D F',
@@ -423,6 +415,86 @@ event.shaped(Item.of('mekanicalcreate:mekanical_factory_catalyst_core',2),
                 I: 'create:brass_ingot'
             }
     ).id('maixr:mekanical_factory_catalyst_core');
+    event.remove({output:'create:experience_nugget'});
+event.shaped(Item.of('create:experience_nugget'),
+            [
+                ' B ',
+                'DEF',
+                ' H '
+            ],
+            {
+                B: 'mysticalagriculture:inferium_essence',
+                D: 'mysticalagriculture:inferium_essence',
+                E: 'enderio:powdered_ender_pearl',
+                F: 'mysticalagriculture:inferium_essence',
+                H: 'mysticalagriculture:inferium_essence'
+            }
+    ).id('maixr:experience_nugget_1');
+    event.remove({output:'create:experience_nugget'});
+event.shaped(Item.of('create:experience_nugget'),
+            [
+                ' B ',
+                'DEF',
+                ' H '
+            ],
+            {
+                B: 'mysticalagriculture:inferium_essence',
+                D: 'mysticalagriculture:prosperity_shard',
+                E: 'enderio:powdered_ender_pearl',
+                F: 'mysticalagriculture:prosperity_shard',
+                H: 'mysticalagriculture:prosperity_shard'
+            }
+    ).id('maixr:experience_nugget');
+    event.remove({output:'create_hand_made:mortar'});
+event.shaped(Item.of('create_hand_made:mortar'),
+            [
+                '   ',
+                'DEF',
+                ' H '
+            ],
+            {
+                D: 'minecraft:deepslate',
+                E: 'kenergyengineering:azure_glass',
+                F: 'minecraft:deepslate',
+                H: 'minecraft:deepslate'
+            }
+    ).id('maixr:mortar');
+event.shapeless(Item.of('createmoremachines:netherite_alloy',9),
+            ['createmoremachines:netherite_alloy_block']
+    ).id('maixr:netherite_alloy');
+    // ── 炽焰燃烧器 → 3 炽焰棒 + 4 铁粒 + 2 下界面粉（研磨 / milling）──
+    //   ⚠ 为什么不是辊压：create:pressing 硬限制 = 1 物品输入 + 最多 2 物品产物，
+    //     3 产物会报 "Recipe has more item outputs (3) than supported (2)"。
+    //     研磨机（milling）= 1 输入 + 最多 3 产物，正好装得下。
+    event.custom({
+        type: 'create:milling',
+        ingredients: [
+            { item: 'create:blaze_burner' }
+        ],
+        results: [
+            { id: 'minecraft:blaze_rod', count: 3 },
+            { id: 'minecraft:iron_nugget', count: 4 },
+            { id: 'create:cinder_flour', count: 2 }
+        ],
+        processing_time: 200
+    }).id('maixr:create_blaze_rod')
+        .tier(1)
+
+    // ── 备选：如果其实要「3 炽焰棒 + 4 铁粒 + 2 下界面粉 → 炽焰燃烧器」──
+    //   辊压同样做不到（3 种输入），要用机械合成台（3×3）。取消注释即可启用，
+    //   注意同时把上面那条 milling 注释掉，否则会形成互逆配方。
+    // event.custom({
+    //     type: 'create:mechanical_crafting',
+    //     accept_mirrored: false,
+    //     key: {
+    //         A: { item: 'minecraft:blaze_rod' },
+    //         B: { item: 'minecraft:iron_nugget' },
+    //         C: { item: 'create:cinder_flour' }
+    //     },
+    //     pattern: ['ABC', 'BAC', 'BBA'],
+    //     result: { count: 1, id: 'create:blaze_burner' }
+    // }).id('maixr:create_blaze_burner')
+    //     .tier(2)
 // ── 【已删除】粉碎轮 → 物质球（辊压 tier 2）──────────────────
 //   按需求移除。想恢复就把下面 3 行的 // 去掉。
 // event.recipes.create.pressing('ae2:matter_ball', 'create:crushing_wheel')

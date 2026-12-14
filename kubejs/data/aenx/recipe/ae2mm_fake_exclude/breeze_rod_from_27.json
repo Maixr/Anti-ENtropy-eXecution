@@ -1,0 +1,11 @@
+{
+  "type": "ae2mm:machine_processing",
+  "machine": "fake",
+  "replaces": "ae2mm:fake/breeze_rod_from_27",
+  "inputs": [],
+  "outputs": [],
+  "energy": -1,
+  "ticks": 0,
+  "operation": "",
+  "energy_only": false
+}

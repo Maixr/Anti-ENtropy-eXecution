@@ -96,4 +96,23 @@ ServerEvents.recipes(event => {
             'entropy_tech:pure_yunkuang_4x',
             'entropy_tech:pure_yunkuang_4x']
     ).id('maixr:dyedream_yunkuang_self');
+  
+event.shaped(Item.of('entropy_tech:primordial_yunkuang'),
+            [
+                'ABC',
+                'DEF',
+                'GHI'
+            ],
+            {
+                A: 'entropy_tech:pure_yunkuang_9x',
+                B: 'entropy_tech:pure_yunkuang_9x',
+                C: 'entropy_tech:pure_yunkuang_9x',
+                D: 'entropy_tech:pure_yunkuang_9x',
+                E: 'entropy_tech:finale_yunkuang',
+                F: 'entropy_tech:compressed_yunkuang_9x',
+                G: 'entropy_tech:compressed_yunkuang_9x',
+                H: 'entropy_tech:compressed_yunkuang_9x',
+                I: 'entropy_tech:compressed_yunkuang_9x'
+            }
+    ).id('maixr:primordial_yunkuang');
 });
